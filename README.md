@@ -9,6 +9,7 @@ Sin build, sin frameworks: HTML, CSS y JavaScript vanilla servidos tal cual por 
 |---|---|
 | `index.html` | Portada / portfolio |
 | `cv.html` | Currículum |
+| `cv.pdf` | Currículum en PDF, descargable |
 | `proyecto-bot-dice.html` | Bot de estadísticas de tiradas |
 | `proyecto-bot-polls.html` | Bot de encuestas semanales |
 | `proyecto-bot-telegram.html` | Bot de recordatorios |
@@ -23,7 +24,7 @@ Comparten `styles.css`, `script.js` y `favicon.png`.
 
 ```
 .
-├── index.html, cv.html, proyecto-*.html
+├── index.html, cv.html, cv.pdf, proyecto-*.html
 ├── styles.css
 ├── script.js
 ├── favicon.png          # 512x512, emblemático
@@ -54,3 +55,4 @@ Al añadir una página nueva hay que incluir en el `<head>`:
 
 - `COPY .` publica todo lo que haya en la carpeta: `.dockerignore` excluye copias y ficheros temporales.
 - Los HTML son autocontenidos; no hay dependencias externas salvo tipografías vía CDN si aplica.
+- `cv.pdf` es el PDF oficial descargable; `cv.html` debe mantenerse sincronizado con él.
