@@ -25,12 +25,16 @@ Comparten `styles.css`, `script.js` y `favicon.png`.
 ```
 .
 ├── index.html, cv.html, cv.pdf, proyecto-*.html
+├── 404.html               # página de error personalizada
 ├── styles.css
 ├── script.js
-├── favicon.png          # 512x512, emblemático
+├── favicon.png            # 512x512, emblemático
+├── og-image.png           # 1200x630 para Open Graph / Twitter
+├── nginx.conf             # gzip, caché, cabeceras, 404 y 301 /index.html
+├── ce6eecaf2e564f7abc0508542b1ea766.txt  # clave IndexNow (Bing/Yandex)
 ├── robots.txt
 ├── sitemap.xml
-├── Dockerfile           # nginx:alpine + COPY . /usr/share/nginx/html
+├── Dockerfile
 └── .dockerignore
 ```
 
@@ -44,15 +48,22 @@ docker build -t portfolio . && docker run --rm -p 8080:80 portfolio
 
 ## Despliegue
 
-Imagen `nginx:alpine` con los ficheros copiados. Detrás de un reverse proxy con TLS.
-Al añadir una página nueva hay que incluir en el `<head>`:
+Imagen `nginx:alpine` con los ficheros copiados y `nginx.conf` como configuración del
+servidor. Detrás de Caddy, que termina el TLS. Al añadir una página nueva hay que incluir
+en el `<head>`:
 
 ```html
 <link rel="icon" type="image/png" href="favicon.png">
 ```
 
-## Notas
+## SEO
 
-- `COPY .` publica todo lo que haya en la carpeta: `.dockerignore` excluye copias y ficheros temporales.
-- Los HTML son autocontenidos; no hay dependencias externas salvo tipografías vía CDN si aplica.
+- Nombre completo (`Carlos Barba Herrador`) en `<title>`, H1, metadatos y JSON-LD.
+- `canonical`, Open Graph y Twitter Card con `og-image.png` en todas las páginas.
+- Schema.org: `Person`, `WebSite`, `ProfilePage`, `TechArticle` y `BreadcrumbList`.
+- `sitemap.xml` y `robots.txt`; `/index.html` redirige 301 a `/`.
+- gzip, caché de estáticos y cabeceras de seguridad en `nginx.conf`.
+- IndexNow: la clave está en el fichero `.txt`; al publicar cambios se puede avisar a
+  Bing/Yandex con `https://api.indexnow.org/indexnow`.
+- Pendiente: verificar el dominio en Google Search Console y subir el sitemap.
 - `cv.pdf` es el PDF oficial descargable; `cv.html` debe mantenerse sincronizado con él.

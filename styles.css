@@ -526,3 +526,13 @@ footer {
         grid-template-columns: 1fr;
     }
 }
+
+footer a {
+    color: var(--text-muted);
+    text-decoration: none;
+    transition: var(--transition);
+}
+
+footer a:hover {
+    color: var(--accent);
+}
