@@ -35,6 +35,7 @@
     <!-- Estilos -->
     <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
     <link rel="stylesheet" href="styles.css">
+    <script src="i18n.js?v=3"></script>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link rel="icon" type="image/png" href="favicon.png">
     <script type="application/ld+json">
@@ -263,90 +264,151 @@
                     <p>Haz clic en cualquier proyecto para consultar su arquitectura, diseño y especificaciones técnicas completas.</p>
                 </div>
 
-                <div class="projects-grid">
-                    <a href="proyecto-servidor.html" class="project-card-link">
-                        <div class="project-card">
-                            <div class="card-icon"><i class="fas fa-server"></i></div>
-                            <h3>Infraestructura & Servidor Casero</h3>
-                            <p>Servidor 24/7 en Lenovo ThinkCentre M710q (Ubuntu Server) orquestado con Docker Compose, proxy inverso Caddy y DuckDNS para acceso público seguro.</p>
-                            <div class="tags">
-                                <span>Docker</span><span>Linux</span><span>Caddy</span><span>DuckDNS</span>
+                <div class="projects-group">
+                    <h3 class="projects-group-title"><i class="fas fa-server"></i> Infraestructura y automatización</h3>
+                    <div class="projects-grid">
+                        <a href="proyecto-servidor.html" class="project-card-link">
+                            <div class="project-card">
+                                <div class="card-icon"><i class="fas fa-server"></i></div>
+                                <h3>Infraestructura & Servidor Casero</h3>
+                                <p>Once servicios en un mini PC con Ubuntu Server orquestados con Docker Compose: proxy inverso con certificados automáticos, dominios dinámicos, monitorización propia y copias cifradas.</p>
+                                <div class="tags">
+                                    <span>Docker</span><span>Linux</span><span>Caddy</span><span>DuckDNS</span>
+                                </div>
+                                <span class="card-action">Ver detalles <i class="fas fa-arrow-right"></i></span>
                             </div>
-                            <span class="card-action">Ver detalles <i class="fas fa-arrow-right"></i></span>
-                        </div>
-                    </a>
+                        </a>
 
-                    <a href="proyecto-rpg.html" class="project-card-link">
-                        <div class="project-card">
-                            <div class="card-icon"><i class="fas fa-gamepad"></i></div>
-                            <h3>Chronicles of Aethoria (RPG-IA)</h3>
-                            <p>Videojuego RPG de texto de jugador único impulsado por un Dungeon Master de Inteligencia Artificial (Llama vía Groq API) desarrollado en Tauri y React.</p>
-                            <div class="tags">
-                                <span>Tauri</span><span>React</span><span>TypeScript</span><span>Groq AI</span>
+                        <a href="proyecto-guardian.html" class="project-card-link">
+                            <div class="project-card">
+                                <div class="card-icon"><i class="fas fa-robot"></i></div>
+                                <h3>Guardián del Servidor con IA</h3>
+                                <p>Operación autónoma de la infraestructura: copias diarias verificadas, copias semanales cifradas, informes redactados por modelos de lenguaje, alertas de recursos y bot de Telegram.</p>
+                                <div class="tags">
+                                    <span>Python</span><span>IA</span><span>systemd</span><span>Telegram</span>
+                                </div>
+                                <span class="card-action">Ver detalles <i class="fas fa-arrow-right"></i></span>
                             </div>
-                            <span class="card-action">Ver detalles <i class="fas fa-arrow-right"></i></span>
-                        </div>
-                    </a>
+                        </a>
 
-                    <a href="proyecto-devops.html" class="project-card-link">
-                        <div class="project-card">
-                            <div class="card-icon"><i class="fas fa-shield-alt"></i></div>
-                            <h3>DevOps & Ciberseguridad Labs</h3>
-                            <p>Laboratorio integral de observabilidad y defensa con Prometheus, Grafana, Ansible, monitorización de integridad de archivos (FIM) y SecureVault.</p>
-                            <div class="tags">
-                                <span>Python</span><span>Ansible</span><span>Prometheus</span><span>Grafana</span>
+                        <a href="proyecto-devops.html" class="project-card-link">
+                            <div class="project-card">
+                                <div class="card-icon"><i class="fas fa-shield-alt"></i></div>
+                                <h3>DevOps & Ciberseguridad Labs</h3>
+                                <p>Laboratorio de observabilidad y defensa con Prometheus, Grafana y Ansible, monitorización de integridad de ficheros y un gestor de contraseñas propio con cifrado fuerte.</p>
+                                <div class="tags">
+                                    <span>Python</span><span>Ansible</span><span>Prometheus</span><span>Grafana</span>
+                                </div>
+                                <span class="card-action">Ver detalles <i class="fas fa-arrow-right"></i></span>
                             </div>
-                            <span class="card-action">Ver detalles <i class="fas fa-arrow-right"></i></span>
-                        </div>
-                    </a>
+                        </a>
+                    </div>
+                </div>
 
-                    <a href="proyecto-mapa.html" class="project-card-link">
-                        <div class="project-card">
-                            <div class="card-icon"><i class="fas fa-map-marked-alt"></i></div>
-                            <h3>Mapa Interactivo & Vectorización GIS</h3>
-                            <p>Aplicación cartográfica web con Leaflet y Supabase automatizada mediante scripts en Python con OpenCV para extracción vectorial de polígonos y capas.</p>
-                            <div class="tags">
-                                <span>Python</span><span>OpenCV</span><span>Supabase</span><span>Leaflet</span>
+                <div class="projects-group">
+                    <h3 class="projects-group-title"><i class="fas fa-layer-group"></i> Aplicaciones, APIs e IA</h3>
+                    <div class="projects-grid">
+                        <a href="proyecto-api-auditoria.html" class="project-card-link">
+                            <div class="project-card">
+                                <div class="card-icon"><i class="fas fa-shield-virus"></i></div>
+                                <h3>API de Auditoría Web</h3>
+                                <p>API REST publicada en RapidAPI que audita cualquier URL: estado, redirecciones, certificado TLS, cabeceras de seguridad y SEO, con defensa anti-SSRF, caché y límite de peticiones.</p>
+                                <div class="tags">
+                                    <span>FastAPI</span><span>Python</span><span>SQLite</span><span>RapidAPI</span>
+                                </div>
+                                <span class="card-action">Ver detalles <i class="fas fa-arrow-right"></i></span>
                             </div>
-                            <span class="card-action">Ver detalles <i class="fas fa-arrow-right"></i></span>
-                        </div>
-                    </a>
+                        </a>
 
-                    <a href="proyecto-bot-dice.html" class="project-card-link">
-                        <div class="project-card">
-                            <div class="card-icon"><i class="fas fa-dice-d20"></i></div>
-                            <h3>Bot de Registros TTRPG (Discord)</h3>
-                            <p>Bot especializado en Python y discord.py para la monitorización, registro en base de datos y estadísticas automatizadas de tiradas críticas y pifias.</p>
-                            <div class="tags">
-                                <span>Python</span><span>Discord.py</span><span>Render</span><span>MongoDB</span>
+                        <a href="proyecto-mapa.html" class="project-card-link">
+                            <div class="project-card">
+                                <div class="card-icon"><i class="fas fa-map-marked-alt"></i></div>
+                                <h3>Mapa Interactivo & Vectorización GIS</h3>
+                                <p>Mapa colaborativo con Leaflet y Supabase, vectorizado desde imágenes con OpenCV: regiones, puntos de interés, dibujo compartido y copia diaria de datos con restauración probada.</p>
+                                <div class="tags">
+                                    <span>Python</span><span>OpenCV</span><span>Supabase</span><span>Leaflet</span>
+                                </div>
+                                <span class="card-action">Ver detalles <i class="fas fa-arrow-right"></i></span>
                             </div>
-                            <span class="card-action">Ver detalles <i class="fas fa-arrow-right"></i></span>
-                        </div>
-                    </a>
+                        </a>
 
-                    <a href="proyecto-bot-polls.html" class="project-card-link">
-                        <div class="project-card">
-                            <div class="card-icon"><i class="fas fa-poll"></i></div>
-                            <h3>Bot de Encuestas Programadas (Discord)</h3>
-                            <p>Sistema autónomo de votaciones semanales para Discord programado en Python con tareas asíncronas, endpoints de health-check HTTP y despliegue en Render.</p>
-                            <div class="tags">
-                                <span>Python</span><span>Discord.py</span><span>Asyncio</span><span>Render</span>
+                        <a href="proyecto-mtg-sim.html" class="project-card-link">
+                            <div class="project-card">
+                                <div class="card-icon"><i class="fas fa-chess-knight"></i></div>
+                                <h3>Simulador de partidas de cartas (IA contra IA)</h3>
+                                <p>Simulador de Commander a cuatro jugadores solo con inteligencias artificiales: trescientas cuarenta partidas analizadas con intervalo de confianza, matriz entre mazos y ventaja de asiento.</p>
+                                <div class="tags">
+                                    <span>Java & Forge</span><span>Python</span><span>SQLite</span><span>Estadística</span>
+                                </div>
+                                <span class="card-action">Ver detalles <i class="fas fa-arrow-right"></i></span>
                             </div>
-                            <span class="card-action">Ver detalles <i class="fas fa-arrow-right"></i></span>
-                        </div>
-                    </a>
+                        </a>
 
-                    <a href="proyecto-bot-telegram.html" class="project-card-link">
-                        <div class="project-card">
-                            <div class="card-icon"><i class="telegram fab fa-telegram-plane"></i></div>
-                            <h3>Bot de Telegram (Recordatorios & Periodos)</h3>
-                            <p>Bot backend en Python con sondeo activo 24/7 conectado a Google Sheets y archivos locales para el envío automatizado de resúmenes y comandos interactivos.</p>
-                            <div class="tags">
-                                <span>Python</span><span>Telegram API</span><span>Pandas</span><span>Docker</span>
+                        <a href="proyecto-rpg.html" class="project-card-link">
+                            <div class="project-card">
+                                <div class="card-icon"><i class="fas fa-gamepad"></i></div>
+                                <h3>Chronicles of Aethoria (RPG-IA)</h3>
+                                <p>Juego de rol de texto para un jugador con un Dungeon Master de inteligencia artificial: narración en tiempo real, inventario y combates persistentes en una aplicación nativa con Tauri y React.</p>
+                                <div class="tags">
+                                    <span>Tauri</span><span>React</span><span>TypeScript</span><span>Groq AI</span>
+                                </div>
+                                <span class="card-action">Ver detalles <i class="fas fa-arrow-right"></i></span>
                             </div>
-                            <span class="card-action">Ver detalles <i class="fas fa-arrow-right"></i></span>
-                        </div>
-                    </a>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="projects-group">
+                    <h3 class="projects-group-title"><i class="fas fa-comments"></i> Bots de mensajería</h3>
+                    <div class="projects-grid">
+                        <a href="proyecto-bot-guardian.html" class="project-card-link">
+                            <div class="project-card">
+                                <div class="card-icon"><i class="fas fa-terminal"></i></div>
+                                <h3>Bot del Guardián (Telegram)</h3>
+                                <p>Bot de Telegram para operar el servidor desde el móvil: estado de contenedores y discos, informes redactados por IA, copias verificadas bajo demanda y avisos de consumo.</p>
+                                <div class="tags">
+                                    <span>Python</span><span>Telegram API</span><span>systemd</span><span>Docker</span>
+                                </div>
+                                <span class="card-action">Ver detalles <i class="fas fa-arrow-right"></i></span>
+                            </div>
+                        </a>
+
+                        <a href="proyecto-bot-dice.html" class="project-card-link">
+                            <div class="project-card">
+                                <div class="card-icon"><i class="fas fa-dice-d20"></i></div>
+                                <h3>Bot de Registros TTRPG (Discord)</h3>
+                                <p>Bot de Discord que interpreta las tiradas de otras herramientas y lleva marcador de críticos, pifias y estadísticas por jugador y dado, con los datos guardados en MongoDB.</p>
+                                <div class="tags">
+                                    <span>Python</span><span>Discord.py</span><span>MongoDB</span><span>Docker</span>
+                                </div>
+                                <span class="card-action">Ver detalles <i class="fas fa-arrow-right"></i></span>
+                            </div>
+                        </a>
+
+                        <a href="proyecto-bot-polls.html" class="project-card-link">
+                            <div class="project-card">
+                                <div class="card-icon"><i class="fas fa-poll"></i></div>
+                                <h3>Bot de Encuestas Programadas (Discord)</h3>
+                                <p>Sistema que lanza la encuesta de disponibilidad cada semana, avisa del pago mensual y se recupera solo tras un reinicio, con tareas asíncronas y healthcheck para el alojamiento.</p>
+                                <div class="tags">
+                                    <span>Python</span><span>Discord.py</span><span>Asyncio</span><span>Render</span>
+                                </div>
+                                <span class="card-action">Ver detalles <i class="fas fa-arrow-right"></i></span>
+                            </div>
+                        </a>
+
+                        <a href="proyecto-bot-telegram.html" class="project-card-link">
+                            <div class="project-card">
+                                <div class="card-icon"><i class="telegram fab fa-telegram-plane"></i></div>
+                                <h3>Bot de Telegram (Recordatorios)</h3>
+                                <p>Bot que transforma una hoja de cálculo en resúmenes legibles y los envía de forma programada o a petición, con vigilancia horaria del documento y comandos interactivos.</p>
+                                <div class="tags">
+                                    <span>Python</span><span>Telegram API</span><span>Pandas</span><span>Docker</span>
+                                </div>
+                                <span class="card-action">Ver detalles <i class="fas fa-arrow-right"></i></span>
+                            </div>
+                        </a>
+                    </div>
                 </div>
             </div>
         </section>

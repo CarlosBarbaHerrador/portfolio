@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bot del Guardián del Servidor (Telegram) | Carlos Barba Herrador</title>
+    <meta name="description" content="Bot de Telegram para operar y consultar el servidor desde el móvil: estado de contenedores, discos y memoria, informes redactados por IA, copias verificadas y alertas de consumo. Python, systemd y Docker.">
+    <meta name="author" content="Carlos Barba Herrador">
+    <meta name="robots" content="index, follow, max-image-preview:large">
+    <meta name="theme-color" content="#0b0f19">
+    <meta name="geo.region" content="ES-GR">
+    <meta name="geo.placename" content="Granada">
+    <meta property="profile:first_name" content="Carlos">
+    <meta property="profile:last_name" content="Barba Herrador">
+    <link rel="me" href="https://github.com/CarlosBarbaHerrador">
+    <link rel="me" href="https://www.linkedin.com/in/carlosbarbaherrador">
+    <link rel="canonical" href="https://portfolio-carlos-barba-herrador.duckdns.org/proyecto-bot-guardian.html">
+    <!-- Open Graph -->
+    <meta property="og:site_name" content="Carlos Barba Herrador">
+    <meta property="og:locale" content="es_ES">
+    <meta property="og:type" content="article">
+    <meta property="og:title" content="Bot del Guardián del Servidor (Telegram) | Carlos Barba Herrador">
+    <meta property="og:description" content="Bot de Telegram para operar y consultar el servidor desde el móvil: estado de contenedores, discos y memoria, informes redactados por IA, copias verificadas y alertas de consumo. Python, systemd y Docker.">
+    <meta property="og:url" content="https://portfolio-carlos-barba-herrador.duckdns.org/proyecto-bot-guardian.html">
+    <meta property="og:image" content="https://portfolio-carlos-barba-herrador.duckdns.org/og-image.png">
+    <meta property="og:image:type" content="image/png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Carlos Barba Herrador, desarrollador web full stack en Granada">
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Bot del Guardián del Servidor (Telegram) | Carlos Barba Herrador">
+    <meta name="twitter:description" content="Bot de Telegram para operar y consultar el servidor desde el móvil: estado de contenedores, discos y memoria, informes redactados por IA, copias verificadas y alertas de consumo. Python, systemd y Docker.">
+    <meta name="twitter:image" content="https://portfolio-carlos-barba-herrador.duckdns.org/og-image.png">
+    <!-- Estilos -->
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="stylesheet" href="styles.css">
+    <script src="i18n.js?v=3"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="icon" type="image/png" href="favicon.png">
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "TechArticle",
+      "@id": "https://portfolio-carlos-barba-herrador.duckdns.org/proyecto-bot-guardian.html#article",
+      "headline": "Bot del Guardián del Servidor",
+      "description": "Bot de Telegram para operar y consultar el servidor desde el móvil: estado de contenedores, discos y memoria, informes redactados por IA, copias verificadas y alertas de consumo. Python, systemd y Docker.",
+      "url": "https://portfolio-carlos-barba-herrador.duckdns.org/proyecto-bot-guardian.html",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://portfolio-carlos-barba-herrador.duckdns.org/proyecto-bot-guardian.html"
+      },
+      "inLanguage": "es-ES",
+      "dateModified": "2026-11-18",
+      "image": "https://portfolio-carlos-barba-herrador.duckdns.org/og-image.png",
+      "author": {
+        "@type": "Person",
+        "name": "Carlos Barba Herrador",
+        "url": "https://portfolio-carlos-barba-herrador.duckdns.org/",
+        "sameAs": [
+          "https://github.com/CarlosBarbaHerrador",
+          "https://www.linkedin.com/in/carlosbarbaherrador"
+        ]
+      },
+      "isPartOf": {
+        "@id": "https://portfolio-carlos-barba-herrador.duckdns.org/#website"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inicio",
+          "item": "https://portfolio-carlos-barba-herrador.duckdns.org/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Bot del Guardián del Servidor (Telegram)",
+          "item": "https://portfolio-carlos-barba-herrador.duckdns.org/proyecto-bot-guardian.html"
+        }
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://portfolio-carlos-barba-herrador.duckdns.org/#website",
+      "url": "https://portfolio-carlos-barba-herrador.duckdns.org/",
+      "name": "Carlos Barba Herrador",
+      "inLanguage": "es-ES",
+      "publisher": {
+        "@id": "https://portfolio-carlos-barba-herrador.duckdns.org/#person"
+      }
+    }
+  ]
+}
+    </script>
+</head>
+<body>
+    <header class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">CB<span>.</span></a>
+            <nav aria-label="Navegación del proyecto">
+                <ul class="nav-links">
+                    <li><a href="index.html#projects"><i class="fas fa-arrow-left"></i> Volver a Proyectos</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="section" style="padding-top: 8rem;">
+        <div class="container" style="max-width: 800px;">
+            <span class="badge">Python & Telegram | Operación remota</span>
+            <h1>Bot del Guardián del Servidor</h1>
+            <p class="hero-subtitle" style="font-size: 1.1rem; margin-bottom: 2rem;">
+                Bot de Telegram que convierte el servidor en algo que se consulta desde el móvil: estado de los contenedores, discos, memoria, informes redactados por modelos de lenguaje, lanzar una copia verificada y recibir avisos cuando el consumo se dispara, sin abrir una terminal.
+            </p>
+
+            <div style="background: var(--bg-secondary); border: 1px solid var(--border); border-radius: 12px; padding: 2rem; margin-bottom: 2rem;">
+                <h3 style="color: #a5b4fc; margin-bottom: 1rem;"><i class="fas fa-list-check"></i> Características Técnicas</h3>
+                <ul style="color: var(--text-muted); line-height: 1.8; padding-left: 1.2rem;">
+                    <li><strong>Panel visual de estado:</strong> El comando /estado devuelve un panel de texto con los contenedores en marcha, el uso de disco, la carga, la memoria y las cuotas de los modelos de IA, con barras para leerlo de un vistazo.</li>
+                    <li><strong>Informes a demanda:</strong> /informe seguido del número de días devuelve el resumen del periodo, redactado por el modelo de lenguaje que esté disponible en ese momento.</li>
+                    <li><strong>Copias desde el chat:</strong> /backup lanza la copia verificada al disco externo y responde con el resultado, sin necesidad de entrar por SSH.</li>
+                    <li><strong>Alertas de pico:</strong> Si la CPU o la memoria superan el noventa por ciento, el bot avisa al momento y después edita el mismo mensaje con el diagnóstico redactado por la IA.</li>
+                    <li><strong>Comandos que no se bloquean:</strong> Cada orden se ejecuta en su propio hilo y responde con un mensaje provisional que se edita al terminar, así un informe largo no deja el resto de comandos esperando.</li>
+                    <li><strong>Menú publicado:</strong> El menú de comandos se registra en Telegram al arrancar, de modo que aparecen con su descripción en cuanto se escribe la barra.</li>
+                    <li><strong>Servicio de usuario:</strong> Corre como servicio de systemd de usuario con linger y con el grupo de Docker heredado, así arranca con el sistema y puede leer los contenedores sin privilegios.</li>
+                </ul>
+            </div>
+
+            <div style="background: var(--bg-secondary); border: 1px solid var(--border); border-radius: 12px; padding: 2rem; margin-bottom: 2rem;">
+                <h3 style="color: #a5b4fc; margin-bottom: 1rem;"><i class="fas fa-lightbulb"></i> Retos y Soluciones</h3>
+                <ul style="color: var(--text-muted); line-height: 1.8; padding-left: 1.2rem;">
+                    <li><strong>Dos instancias a la vez:</strong> Arrancarlo a mano además del servicio provoca un conflicto de sondeo: la solución fue prohibirlo y dejarlo solo bajo systemd.</li>
+                    <li><strong>Permisos que no se heredan:</strong> El gestor de servicios de usuario no recibe el grupo de Docker, así que el proceso se lanza con el grupo adecuado y se comprueba el identificador.</li>
+                    <li><strong>Límites de los modelos gratuitos:</strong> Las cuotas diarias se agotan: el bot recuerda qué modelo falló y salta al siguiente en lugar de esperar.</li>
+                    <li><strong>Mensajes que tardan:</strong> Un informe puede tardar decenas de segundos; el mensaje provisional con el tiempo transcurrido evita que parezca colgado.</li>
+                </ul>
+            </div>
+
+            <div style="background: var(--bg-secondary); border: 1px solid var(--border); border-radius: 12px; padding: 2rem; margin-bottom: 2rem;">
+                <h3 style="color: #a5b4fc; margin-bottom: 1rem;"><i class="fas fa-chart-line"></i> Resultados</h3>
+                <ul style="color: var(--text-muted); line-height: 1.8; padding-left: 1.2rem;">
+                    <li><strong>Todo el servidor en el bolsillo:</strong> Estado, informes, copias y avisos desde Telegram, sin abrir una terminal.</li>
+                    <li><strong>Respuesta inmediata:</strong> El panel de estado se lee en segundos y los informes bajan a dos segundos cuando hay cuota disponible.</li>
+                    <li><strong>Cero intervención manual:</strong> Arranca con el sistema y se recupera solo si el proceso se cae.</li>
+                </ul>
+            </div>
+
+            <div style="background: var(--bg-secondary); border: 1px solid var(--border); border-radius: 12px; padding: 2rem;">
+                <h3 style="color: #a5b4fc; margin-bottom: 1rem;"><i class="fas fa-tools"></i> Stack Tecnológico</h3>
+                <div class="tags" style="display: flex; gap: 0.5rem; flex-wrap: wrap;">
+                    <span style="background: #1e293b; padding: 0.4rem 0.8rem; border-radius: 6px; border: 1px solid var(--border);">Python</span>
+                    <span style="background: #1e293b; padding: 0.4rem 0.8rem; border-radius: 6px; border: 1px solid var(--border);">Telegram API</span>
+                    <span style="background: #1e293b; padding: 0.4rem 0.8rem; border-radius: 6px; border: 1px solid var(--border);">systemd</span>
+                    <span style="background: #1e293b; padding: 0.4rem 0.8rem; border-radius: 6px; border: 1px solid var(--border);">Docker</span>
+                    <span style="background: #1e293b; padding: 0.4rem 0.8rem; border-radius: 6px; border: 1px solid var(--border);">LLMs</span>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container footer-content">
+            <p>&copy; 2026 Carlos Barba Herrador &middot; <a href="https://github.com/CarlosBarbaHerrador" target="_blank" rel="me noopener noreferrer">GitHub</a> &middot; <a href="https://www.linkedin.com/in/carlosbarbaherrador" target="_blank" rel="me noopener noreferrer">LinkedIn</a> &middot; <a href="index.html">Portfolio</a></p>
+        </div>
+    </footer>
+    <script src="script.js" defer></script>
+</body>
+</html>

@@ -536,3 +536,99 @@ footer a {
 footer a:hover {
     color: var(--accent);
 }
+
+/* ==========================================================================
+   SELECTOR DE IDIOMA (i18n.js) - ES por defecto, EN y FR bajo demanda
+   ========================================================================== */
+.navbar nav {
+    display: flex;
+    align-items: center;
+    gap: 1.25rem;
+}
+
+.lang-switch {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.15rem;
+    padding: 0.15rem;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    background-color: rgba(255, 255, 255, 0.03);
+}
+
+.lang-switch a {
+    display: inline-block;
+    padding: 0.3rem 0.5rem;
+    font-size: 0.78rem;
+    font-weight: 700;
+    letter-spacing: 0.03em;
+    line-height: 1;
+    color: var(--text-muted);
+    text-decoration: none;
+    border-radius: 6px;
+    transition: var(--transition);
+}
+
+.lang-switch a:hover {
+    color: var(--text);
+    background-color: rgba(255, 255, 255, 0.08);
+}
+
+.lang-switch a[aria-current="true"] {
+    color: #ffffff;
+    background-color: var(--accent);
+}
+
+.lang-switch.floating {
+    position: fixed;
+    top: 1rem;
+    right: 1.25rem;
+    z-index: 1001;
+    background-color: rgba(11, 15, 25, 0.9);
+    backdrop-filter: blur(10px);
+}
+
+/* Evita el parpadeo en espanol mientras se aplica el diccionario EN/FR */
+html.i18n-pending body {
+    visibility: hidden;
+}
+
+@media print {
+    .lang-switch { display: none !important; }
+}
+
+/* GRUPOS DE PROYECTOS */
+.projects-group {
+    margin-bottom: 3.5rem;
+}
+
+.projects-group:last-child {
+    margin-bottom: 0;
+}
+
+.projects-group-title {
+    display: flex;
+    align-items: center;
+    gap: 0.65rem;
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: var(--text);
+    margin: 0 0 1.5rem;
+    padding-bottom: 0.75rem;
+    border-bottom: 1px solid var(--border);
+}
+
+.projects-group-title i {
+    color: var(--accent);
+    font-size: 0.95rem;
+}
+
+@media (max-width: 768px) {
+    .projects-group {
+        margin-bottom: 2.5rem;
+    }
+
+    .projects-group-title {
+        font-size: 1rem;
+    }
+}

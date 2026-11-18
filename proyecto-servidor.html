@@ -35,6 +35,7 @@
     <!-- Estilos -->
     <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
     <link rel="stylesheet" href="styles.css">
+    <script src="i18n.js?v=3"></script>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link rel="icon" type="image/png" href="favicon.png">
     <script type="application/ld+json">
@@ -52,7 +53,7 @@
         "@id": "https://portfolio-carlos-barba-herrador.duckdns.org/proyecto-servidor.html"
       },
       "inLanguage": "es-ES",
-      "dateModified": "2026-11-14",
+      "dateModified": "2026-11-17",
       "image": "https://portfolio-carlos-barba-herrador.duckdns.org/og-image.png",
       "author": {
         "@type": "Person",
@@ -125,6 +126,24 @@
                     <li><strong>Sistema Operativo:</strong> Ubuntu Server configurado para gestión desatendida y despliegues optimizados en la ruta raíz <code>~/proyectos/</code>.</li>
                     <li><strong>Orquestación de Contenedores:</strong> Gestión centralizada mediante Docker y Docker Compose con políticas de reinicio automático (<code>restart: unless-stopped</code>).</li>
                     <li><strong>Redes y Seguridad Pública:</strong> Implementación de Caddy como proxy inverso de alto rendimiento y DuckDNS para resolución de DNS dinámico, gestionando certificados SSL/TLS automáticos (Let's Encrypt).</li>
+                </ul>
+            </div>
+
+            <div style="background: var(--bg-secondary); border: 1px solid var(--border); border-radius: 12px; padding: 2rem; margin-bottom: 2rem;">
+                <h3 style="color: #a5b4fc; margin-bottom: 1rem;"><i class="fas fa-lightbulb"></i> Retos y Soluciones</h3>
+                <ul style="color: var(--text-muted); line-height: 1.8; padding-left: 1.2rem;">
+                    <li><strong>Aislamiento entre servicios:</strong> Cada proyecto con su red, volumen y puerto, más tres compose independientes para que desplegar uno nunca afecte a los demás.</li>
+                    <li><strong>HTTPS sin abrir puertos a mano:</strong> El proxy gestiona los certificados y el DNS dinámico resuelve el dominio, con la configuración versionada como fuente de verdad.</li>
+                    <li><strong>Recuperación automática:</strong> Un guardián reinstala la configuración del proxy si se desvía y verifica los servicios cada cinco minutos.</li>
+                </ul>
+            </div>
+
+            <div style="background: var(--bg-secondary); border: 1px solid var(--border); border-radius: 12px; padding: 2rem; margin-bottom: 2rem;">
+                <h3 style="color: #a5b4fc; margin-bottom: 1rem;"><i class="fas fa-chart-line"></i> Resultados</h3>
+                <ul style="color: var(--text-muted); line-height: 1.8; padding-left: 1.2rem;">
+                    <li><strong>Once servicios en marcha:</strong> Todo el stack convive en siete gigabytes de memoria con monitorización propia de hardware y contenedores.</li>
+                    <li><strong>Seis dominios con TLS automático:</strong> Los cuatro principales se comprueban periódicamente por HTTP.</li>
+                    <li><strong>Copias semanales cifradas:</strong> Ciento ocho megabytes comprimidos, con hash y verificación de contenido antes de darlo por bueno.</li>
                 </ul>
             </div>
 

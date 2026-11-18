@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simulador de partidas de cartas (IA contra IA) | Carlos Barba Herrador</title>
+    <meta name="description" content="Simulador de Commander a cuatro jugadores solo con inteligencias artificiales sobre el motor Forge: 340 partidas analizadas con intervalos de confianza, matriz entre mazos y ventaja de asiento.">
+    <meta name="author" content="Carlos Barba Herrador">
+    <meta name="robots" content="index, follow, max-image-preview:large">
+    <meta name="theme-color" content="#0b0f19">
+    <meta name="geo.region" content="ES-GR">
+    <meta name="geo.placename" content="Granada">
+    <meta property="profile:first_name" content="Carlos">
+    <meta property="profile:last_name" content="Barba Herrador">
+    <link rel="me" href="https://github.com/CarlosBarbaHerrador">
+    <link rel="me" href="https://www.linkedin.com/in/carlosbarbaherrador">
+    <link rel="canonical" href="https://portfolio-carlos-barba-herrador.duckdns.org/proyecto-mtg-sim.html">
+    <!-- Open Graph -->
+    <meta property="og:site_name" content="Carlos Barba Herrador">
+    <meta property="og:locale" content="es_ES">
+    <meta property="og:type" content="article">
+    <meta property="og:title" content="Simulador de partidas de cartas (IA contra IA) | Carlos Barba Herrador">
+    <meta property="og:description" content="Simulador de Commander a cuatro jugadores solo con inteligencias artificiales sobre el motor Forge: 340 partidas analizadas con intervalos de confianza, matriz entre mazos y ventaja de asiento.">
+    <meta property="og:url" content="https://portfolio-carlos-barba-herrador.duckdns.org/proyecto-mtg-sim.html">
+    <meta property="og:image" content="https://portfolio-carlos-barba-herrador.duckdns.org/og-image.png">
+    <meta property="og:image:type" content="image/png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Carlos Barba Herrador, desarrollador web full stack en Granada">
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Simulador de partidas de cartas (IA contra IA) | Carlos Barba Herrador">
+    <meta name="twitter:description" content="Simulador de Commander a cuatro jugadores solo con inteligencias artificiales sobre el motor Forge: 340 partidas analizadas con intervalos de confianza, matriz entre mazos y ventaja de asiento.">
+    <meta name="twitter:image" content="https://portfolio-carlos-barba-herrador.duckdns.org/og-image.png">
+    <!-- Estilos -->
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="stylesheet" href="styles.css">
+    <script src="i18n.js?v=3"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="icon" type="image/png" href="favicon.png">
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "TechArticle",
+      "@id": "https://portfolio-carlos-barba-herrador.duckdns.org/proyecto-mtg-sim.html#article",
+      "headline": "Simulador de partidas de cartas: IA contra IA",
+      "description": "Simulador de Commander a cuatro jugadores solo con inteligencias artificiales sobre el motor Forge: 340 partidas analizadas con intervalos de confianza, matriz entre mazos y ventaja de asiento.",
+      "url": "https://portfolio-carlos-barba-herrador.duckdns.org/proyecto-mtg-sim.html",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://portfolio-carlos-barba-herrador.duckdns.org/proyecto-mtg-sim.html"
+      },
+      "inLanguage": "es-ES",
+      "dateModified": "2026-11-18",
+      "image": "https://portfolio-carlos-barba-herrador.duckdns.org/og-image.png",
+      "author": {
+        "@type": "Person",
+        "name": "Carlos Barba Herrador",
+        "url": "https://portfolio-carlos-barba-herrador.duckdns.org/",
+        "sameAs": [
+          "https://github.com/CarlosBarbaHerrador",
+          "https://www.linkedin.com/in/carlosbarbaherrador"
+        ]
+      },
+      "isPartOf": {
+        "@id": "https://portfolio-carlos-barba-herrador.duckdns.org/#website"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inicio",
+          "item": "https://portfolio-carlos-barba-herrador.duckdns.org/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Simulador de partidas de cartas (IA contra IA)",
+          "item": "https://portfolio-carlos-barba-herrador.duckdns.org/proyecto-mtg-sim.html"
+        }
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://portfolio-carlos-barba-herrador.duckdns.org/#website",
+      "url": "https://portfolio-carlos-barba-herrador.duckdns.org/",
+      "name": "Carlos Barba Herrador",
+      "inLanguage": "es-ES",
+      "publisher": {
+        "@id": "https://portfolio-carlos-barba-herrador.duckdns.org/#person"
+      }
+    }
+  ]
+}
+    </script>
+</head>
+<body>
+    <header class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">CB<span>.</span></a>
+            <nav aria-label="Navegación del proyecto">
+                <ul class="nav-links">
+                    <li><a href="index.html#projects"><i class="fas fa-arrow-left"></i> Volver a Proyectos</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="section" style="padding-top: 8rem;">
+        <div class="container" style="max-width: 800px;">
+            <span class="badge">Simulación & Estadística | IA contra IA</span>
+            <h1>Simulador de partidas de cartas: IA contra IA</h1>
+            <p class="hero-subtitle" style="font-size: 1.1rem; margin-bottom: 2rem;">
+                Motor que juega partidas de Commander a cuatro jugadores sin intervención humana para medir mazos con datos en lugar de opiniones: porcentaje de victoria con intervalo de confianza, matriz entre mazos, duración, turno medio, motivos de derrota y ventaja de asiento.
+            </p>
+
+            <div style="background: var(--bg-secondary); border: 1px solid var(--border); border-radius: 12px; padding: 2rem; margin-bottom: 2rem;">
+                <h3 style="color: #a5b4fc; margin-bottom: 1rem;"><i class="fas fa-list-check"></i> Características Técnicas</h3>
+                <ul style="color: var(--text-muted); line-height: 1.8; padding-left: 1.2rem;">
+                    <li><strong>Motor Forge headless:</strong> Forge en modo simulación sobre un catálogo de más de treinta y cuatro mil cartas, sin interfaz gráfica y con las reglas completas de Commander.</li>
+                    <li><strong>Dos workers en paralelo:</strong> Dos máquinas virtuales Java con un gigabyte de memoria cada una procesando trozos de diez partidas para que la memoria no se acumule.</li>
+                    <li><strong>Planificador equilibrado:</strong> El mismo número de mesas por combinación de mazos y rotación de asientos, para que ningún mazo salga favorecido por su posición.</li>
+                    <li><strong>Reanudación sin duplicados:</strong> Al reiniciar, los trozos pendientes se reencolan descontando las partidas ya jugadas.</li>
+                    <li><strong>Partidas cortadas por reloj:</strong> Se marcan en una columna propia y quedan fuera de las estadísticas del panel y del CSV para no contaminar los resultados.</li>
+                    <li><strong>Reintentos automáticos:</strong> Un trozo que entrega menos partidas de las pedidas se reencola con las que faltan, hasta tres veces.</li>
+                    <li><strong>Importador de mazos:</strong> Convierte listas de Moxfield, Arena o Archidekt al formato del motor resolviendo los alias de arte contra el nombre real de la carta.</li>
+                    <li><strong>Panel de resultados:</strong> Porcentaje de victoria con intervalo del 95 %, prueba chi-cuadrado, matriz cara a cara, motivos de derrota, ventaja de asiento y exportación a CSV.</li>
+                </ul>
+            </div>
+
+            <div style="background: var(--bg-secondary); border: 1px solid var(--border); border-radius: 12px; padding: 2rem; margin-bottom: 2rem;">
+                <h3 style="color: #a5b4fc; margin-bottom: 1rem;"><i class="fas fa-lightbulb"></i> Retos y Soluciones</h3>
+                <ul style="color: var(--text-muted); line-height: 1.8; padding-left: 1.2rem;">
+                    <li><strong>Partidas que no son independientes:</strong> Las partidas de una misma mesa comparten mazos, así que el diseño equilibra combinaciones y asientos en vez de barajar al azar.</li>
+                    <li><strong>Distinguir señal de ruido:</strong> Una primera tanda de cien partidas daba un treinta y cuatro por ciento a un mazo que en trescientas cuarenta quedó en un veintiséis: el panel muestra intervalos y significación para no sacar conclusiones de más.</li>
+                    <li><strong>Artefactos del propio motor:</strong> El reloj de decisión corta partidas y casi siempre da la victoria a un mismo asiento, un sesgo que había que detectar y separar del análisis.</li>
+                </ul>
+            </div>
+
+            <div style="background: var(--bg-secondary); border: 1px solid var(--border); border-radius: 12px; padding: 2rem; margin-bottom: 2rem;">
+                <h3 style="color: #a5b4fc; margin-bottom: 1rem;"><i class="fas fa-chart-line"></i> Resultados</h3>
+                <ul style="color: var(--text-muted); line-height: 1.8; padding-left: 1.2rem;">
+                    <li><strong>Tanda de referencia:</strong> Trescientas cuarenta partidas limpias: 40,4 % para el mejor mazo frente a 26,1 %, 22,8 %, 20,8 % y 14,9 %, con una significación en torno a 4·10⁻⁸.</li>
+                    <li><strong>Rendimiento:</strong> Entre setenta y una y ochenta y nueve partidas por hora, con una mediana de setenta y cuatro segundos por partida.</li>
+                    <li><strong>Fiabilidad:</strong> La última tanda cerró cien de cien partidas gracias a los reintentos de los trozos incompletos.</li>
+                </ul>
+            </div>
+
+            <div style="background: var(--bg-secondary); border: 1px solid var(--border); border-radius: 12px; padding: 2rem;">
+                <h3 style="color: #a5b4fc; margin-bottom: 1rem;"><i class="fas fa-tools"></i> Stack Tecnológico</h3>
+                <div class="tags" style="display: flex; gap: 0.5rem; flex-wrap: wrap;">
+                    <span style="background: #1e293b; padding: 0.4rem 0.8rem; border-radius: 6px; border: 1px solid var(--border);">Java & Forge</span>
+                    <span style="background: #1e293b; padding: 0.4rem 0.8rem; border-radius: 6px; border: 1px solid var(--border);">Python</span>
+                    <span style="background: #1e293b; padding: 0.4rem 0.8rem; border-radius: 6px; border: 1px solid var(--border);">SQLite</span>
+                    <span style="background: #1e293b; padding: 0.4rem 0.8rem; border-radius: 6px; border: 1px solid var(--border);">Docker</span>
+                    <span style="background: #1e293b; padding: 0.4rem 0.8rem; border-radius: 6px; border: 1px solid var(--border);">Estadística</span>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container footer-content">
+            <p>&copy; 2026 Carlos Barba Herrador &middot; <a href="https://github.com/CarlosBarbaHerrador" target="_blank" rel="me noopener noreferrer">GitHub</a> &middot; <a href="https://www.linkedin.com/in/carlosbarbaherrador" target="_blank" rel="me noopener noreferrer">LinkedIn</a> &middot; <a href="index.html">Portfolio</a></p>
+        </div>
+    </footer>
+    <script src="script.js" defer></script>
+</body>
+</html>

@@ -35,6 +35,7 @@
     <!-- Estilos -->
     <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
     <link rel="stylesheet" href="styles.css">
+    <script src="i18n.js?v=3"></script>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link rel="icon" type="image/png" href="favicon.png">
     <script type="application/ld+json">
@@ -52,7 +53,7 @@
         "@id": "https://portfolio-carlos-barba-herrador.duckdns.org/proyecto-bot-dice.html"
       },
       "inLanguage": "es-ES",
-      "dateModified": "2026-11-14",
+      "dateModified": "2026-11-17",
       "image": "https://portfolio-carlos-barba-herrador.duckdns.org/og-image.png",
       "author": {
         "@type": "Person",
@@ -124,6 +125,24 @@
                     <li><strong>Procesamiento de Eventos:</strong> Escucha activa de comandos e interacciones para capturar tiradas de dados en tiempo real.</li>
                     <li><strong>Persistencia de Datos:</strong> Conectado a MongoDB Atlas para almacenar historiales y generar analíticas de jugadores a largo plazo.</li>
                     <li><strong>Despliegue Cloud:</strong> Contenedorizado y ejecutado en Render garantizando disponibilidad ininterrumpida 24/7.</li>
+                </ul>
+            </div>
+
+            <div style="background: var(--bg-secondary); border: 1px solid var(--border); border-radius: 12px; padding: 2rem; margin-bottom: 2rem;">
+                <h3 style="color: #a5b4fc; margin-bottom: 1rem;"><i class="fas fa-lightbulb"></i> Retos y Soluciones</h3>
+                <ul style="color: var(--text-muted); line-height: 1.8; padding-left: 1.2rem;">
+                    <li><strong>Leer tiradas ajenas:</strong> Se interpretan los mensajes de otras herramientas sin tocar su código ni pedir permisos especiales.</li>
+                    <li><strong>Estado duradero:</strong> El marcador vive en una base de datos en la nube y el fichero local queda solo como respaldo.</li>
+                    <li><strong>Migración segura:</strong> La carga inicial desde el fichero a la base de datos solo ocurre si el documento no existe.</li>
+                </ul>
+            </div>
+
+            <div style="background: var(--bg-secondary); border: 1px solid var(--border); border-radius: 12px; padding: 2rem; margin-bottom: 2rem;">
+                <h3 style="color: #a5b4fc; margin-bottom: 1rem;"><i class="fas fa-chart-line"></i> Resultados</h3>
+                <ul style="color: var(--text-muted); line-height: 1.8; padding-left: 1.2rem;">
+                    <li><strong>Marcador de siete jugadores:</strong> Críticos, pifias y desglose por dado, consultables con comandos.</li>
+                    <li><strong>Histórico permanente:</strong> Los datos sobreviven a reinicios y despliegues.</li>
+                    <li><strong>Servicio siempre despierto:</strong> Un endpoint de keep-alive evita que el alojamiento lo apague.</li>
                 </ul>
             </div>
 
