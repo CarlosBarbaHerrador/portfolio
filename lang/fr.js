@@ -594,4 +594,5 @@ window.I18N_DICT = {
   "Bots de mensajería": "Bots de messagerie",
   "Alertas de pico:": "Alertes de pic :",
   "Menú publicado:": "Menu publié :",
+  "Carlos Barba Herrador, técnico de sistemas y DevOps en Granada": "Carlos Barba Herrador, technicien systèmes et DevOps à Grenade",
 };
