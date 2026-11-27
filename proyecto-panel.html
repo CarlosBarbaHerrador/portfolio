@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Panel de Estado del Servidor y PWA con Control de Contenedores | Carlos Barba Herrador</title>
+    <meta name="description" content="Panel web en Python sin dependencias que muestra CPU, memoria, discos, temperaturas y 17 contenedores por grupos, con botones de encendido, apagado y reinicio, e instalable como PWA.">
+    <meta name="author" content="Carlos Barba Herrador">
+    <meta name="robots" content="index, follow, max-image-preview:large">
+    <meta name="theme-color" content="#0b0f19">
+    <meta name="geo.region" content="ES-GR">
+    <meta name="geo.placename" content="Granada">
+    <meta property="profile:first_name" content="Carlos">
+    <meta property="profile:last_name" content="Barba Herrador">
+    <link rel="me" href="https://github.com/CarlosBarbaHerrador">
+    <link rel="me" href="https://www.linkedin.com/in/carlosbarbaherrador">
+    <link rel="canonical" href="https://portfolio-carlos-barba-herrador.duckdns.org/proyecto-panel.html">
+    <!-- Open Graph -->
+    <meta property="og:site_name" content="Carlos Barba Herrador">
+    <meta property="og:locale" content="es_ES">
+    <meta property="og:type" content="article">
+    <meta property="og:title" content="Panel de Estado del Servidor y PWA con Control de Contenedores | Carlos Barba Herrador">
+    <meta property="og:description" content="Panel web en Python sin dependencias que muestra CPU, memoria, discos, temperaturas y 17 contenedores por grupos, con botones de encendido, apagado y reinicio, e instalable como PWA.">
+    <meta property="og:url" content="https://portfolio-carlos-barba-herrador.duckdns.org/proyecto-panel.html">
+    <meta property="og:image" content="https://portfolio-carlos-barba-herrador.duckdns.org/og-image.png">
+    <meta property="og:image:type" content="image/png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Carlos Barba Herrador, tÃ©cnico de sistemas y DevOps en Granada">
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Panel de Estado del Servidor y PWA con Control de Contenedores | Carlos Barba Herrador">
+    <meta name="twitter:description" content="Panel web en Python sin dependencias que muestra CPU, memoria, discos, temperaturas y 17 contenedores por grupos, con botones de encendido, apagado y reinicio, e instalable como PWA.">
+    <meta name="twitter:image" content="https://portfolio-carlos-barba-herrador.duckdns.org/og-image.png">
+    <!-- Estilos -->
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="stylesheet" href="styles.css">
+    <script src="i18n.js?v=3"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="icon" type="image/png" href="favicon.png">
+    <script type="application/ld+json">
+{
+    "@context":  "https://schema.org",
+    "@graph":  [
+                   {
+                       "@type":  "TechArticle",
+                       "@id":  "https://portfolio-carlos-barba-herrador.duckdns.org/proyecto-panel.html#article",
+                       "headline":  "Panel de Estado y Control del Servidor",
+                       "description":  "Panel web en Python sin dependencias que muestra CPU, memoria, discos, temperaturas y 17 contenedores por grupos, con botones de encendido, apagado y reinicio, e instalable como PWA.",
+                       "url":  "https://portfolio-carlos-barba-herrador.duckdns.org/proyecto-panel.html",
+                       "mainEntityOfPage":  {
+                                                "@type":  "WebPage",
+                                                "@id":  "https://portfolio-carlos-barba-herrador.duckdns.org/proyecto-panel.html"
+                                            },
+                       "inLanguage":  "es-ES",
+                       "dateModified":  "2026-11-26",
+                       "image":  "https://portfolio-carlos-barba-herrador.duckdns.org/og-image.png",
+                       "author":  {
+                                      "@type":  "Person",
+                                      "name":  "Carlos Barba Herrador",
+                                      "url":  "https://portfolio-carlos-barba-herrador.duckdns.org/",
+                                      "sameAs":  [
+                                                     "https://github.com/CarlosBarbaHerrador",
+                                                     "https://www.linkedin.com/in/carlosbarbaherrador"
+                                                 ]
+                                  },
+                       "isPartOf":  {
+                                        "@id":  "https://portfolio-carlos-barba-herrador.duckdns.org/#website"
+                                    }
+                   },
+                   {
+                       "@type":  "BreadcrumbList",
+                       "itemListElement":  [
+                                               {
+                                                   "@type":  "ListItem",
+                                                   "position":  1,
+                                                   "name":  "Inicio",
+                                                   "item":  "https://portfolio-carlos-barba-herrador.duckdns.org/"
+                                               },
+                                               {
+                                                   "@type":  "ListItem",
+                                                   "position":  2,
+                                                   "name":  "Panel de Estado y Control del Servidor",
+                                                   "item":  "https://portfolio-carlos-barba-herrador.duckdns.org/proyecto-panel.html"
+                                               }
+                                           ]
+                   },
+                   {
+                       "@type":  "WebSite",
+                       "@id":  "https://portfolio-carlos-barba-herrador.duckdns.org/#website",
+                       "url":  "https://portfolio-carlos-barba-herrador.duckdns.org/",
+                       "name":  "Carlos Barba Herrador",
+                       "inLanguage":  "es-ES",
+                       "publisher":  {
+                                         "@id":  "https://portfolio-carlos-barba-herrador.duckdns.org/#person"
+                                     }
+                   }
+               ]
+}
+    </script>
+</head>
+<body>
+    <header class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">CB<span>.</span></a>
+            <nav aria-label="NavegaciÃ³n del proyecto">
+                <ul class="nav-links">
+                    <li><a href="index.html#projects"><i class="fas fa-arrow-left"></i> Volver a Proyectos</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="section" style="padding-top: 8rem;">
+        <div class="container" style="max-width: 800px;">
+            <span class="badge">Python & PWA | Panel de control</span>
+            <h1>Panel de Estado y Control del Servidor</h1>
+            <p class="hero-subtitle" style="font-size: 1.1rem; margin-bottom: 2rem;">
+                Panel web autohospedado que resume el estado del servidor en tiempo real, agrupa los contenedores por función y permite encenderlos, reiniciarlos o apagarlos desde el móvil. Instalable como aplicación.
+            </p>
+
+            <div style="background: var(--bg-secondary); border: 1px solid var(--border); border-radius: 12px; padding: 2rem; margin-bottom: 2rem;">
+                <h3 style="color: #a5b4fc; margin-bottom: 1rem;"><i class="fas fa-gauge-high"></i> Qué muestra</h3>
+                <ul style="color: var(--text-muted); line-height: 1.8; padding-left: 1.2rem;">
+                    <li><strong>CPU y memoria:</strong> uso instantáneo, núcleos, carga media y sparklines de los últimos 30 minutos.</li>
+                    <li><strong>Discos:</strong> espacio y porcentaje usado del NVMe del sistema y del disco USB de copias.</li>
+                    <li><strong>Temperaturas:</strong> sensores de los núcleos y del SSD, con semáforo de color.</li>
+                    <li><strong>Contenedores:</strong> los 17 servicios agrupados por función (Nube, Servidores de juego, Bots, Webs, Monitorización, Panel, Aparcados) con estado y RAM real de cada uno.</li>
+                    <li><strong>Copias:</strong> fecha y hora de la última copia semanal encontrada en el disco externo.</li>
+                    <li><strong>Enlaces directos:</strong> cada servicio con interfaz web enlaza a su dominio o a su panel local.</li>
+                    <li><strong>Detalle al clicar:</strong> CPU, memoria, discos y temperaturas abren un modal con el ranking de contenedores, los 15 procesos que más consumen y las carpetas más pesadas.</li>
+                </ul>
+            </div>
+            <div style="background: var(--bg-secondary); border: 1px solid var(--border); border-radius: 12px; padding: 2rem; margin-bottom: 2rem;">
+                <h3 style="color: #a5b4fc; margin-bottom: 1rem;"><i class="fas fa-code"></i> Cómo está construido</h3>
+                <ul style="color: var(--text-muted); line-height: 1.8; padding-left: 1.2rem;">
+                    <li><strong>Python 3.12 Alpine, solo biblioteca estándar:</strong> un servidor HTTP multihilo sin Flask ni FastAPI, para mantener la imagen mínima.</li>
+                    <li><strong>Lectura del sistema:</strong> /proc y /sys se montan en solo lectura; los discos se calculan con los bloques libres reales y no con los disponibles para evitar el sesgo de la reserva de ext4.</li>
+                    <li><strong>RAM por contenedor:</strong> se lee del cgroup v2 y se resta la memoria inactiva para que el número cuadre con docker stats.</li>
+                    <li><strong>Docker API:</strong> el socket se monta en solo lectura para listar y, con token, para ejecutar acciones sobre los contenedores.</li>
+                    <li><strong>Frontend sin build:</strong> HTML, CSS y JavaScript servidos desde el propio contenedor; editar la interfaz no exige reconstruir la imagen.</li>
+                    <li><strong>PWA instalable:</strong> manifest, service worker e iconos de 180, 192 y 512 píxeles; se instala en Windows, Android e iOS.</li>
+                    <li><strong>Service worker selectivo:</strong> cachea la interfaz pero nunca las rutas de API, para que los datos siempre sean frescos.</li>
+                </ul>
+            </div>
+            <div style="background: var(--bg-secondary); border: 1px solid var(--border); border-radius: 12px; padding: 2rem; margin-bottom: 2rem;">
+                <h3 style="color: #a5b4fc; margin-bottom: 1rem;"><i class="fas fa-lock"></i> Control y seguridad</h3>
+                <ul style="color: var(--text-muted); line-height: 1.8; padding-left: 1.2rem;">
+                    <li><strong>Botones por contenedor:</strong> encender, reiniciar y apagar, con tiempo de espera ampliado para bases de datos y servicios lentos.</li>
+                    <li><strong>Token de control:</strong> las acciones exigen una cabecera secreta que el navegador guarda tras el primer uso; sin token los botones no aparecen.</li>
+                    <li><strong>Límite de fallos:</strong> diez intentos incorrectos por IP bloquean el control durante diez minutos.</li>
+                    <li><strong>El panel no se apaga a sí mismo:</strong> el propio contenedor queda excluido del control para no perder el acceso.</li>
+                    <li><strong>Rutas en lista blanca:</strong> solo se sirven la interfaz, el manifest, el service worker y los iconos; pedir el .env o el código devuelve 404.</li>
+                    <li><strong>Sin exposición directa:</strong> el panel escucha solo en localhost y es el proxy quien publica el dominio con HTTPS.</li>
+                </ul>
+            </div>
+            <div style="background: var(--bg-secondary); border: 1px solid var(--border); border-radius: 12px; padding: 2rem; margin-bottom: 2rem;">
+                <h3 style="color: #a5b4fc; margin-bottom: 1rem;"><i class="fas fa-chart-line"></i> Resultados</h3>
+                <ul style="color: var(--text-muted); line-height: 1.8; padding-left: 1.2rem;">
+                    <li><strong>12 MB de RAM</strong> para un panel que vigila 17 contenedores.</li>
+                    <li><strong>Control verificado:</strong> apagado y arranque real de servicios, incluido Minecraft, que vuelve a estar sano en menos de un minuto.</li>
+                    <li><strong>Instalable:</strong> manifest, service worker e iconos servidos con el tipo correcto y verificados por HTTPS.</li>
+                    <li><strong>Sin dependencias externas:</strong> ni CDN ni framework; funciona aunque falle la red externa.</li>
+                </ul>
+            </div>
+            <div style="background: var(--bg-secondary); border: 1px solid var(--border); border-radius: 12px; padding: 2rem;">
+                <h3 style="color: #a5b4fc; margin-bottom: 1rem;"><i class="fas fa-tools"></i> Stack TecnolÃ³gico</h3>
+                <div class="tags" style="display: flex; gap: 0.5rem; flex-wrap: wrap;">
+                    <span style="background: #1e293b; padding: 0.4rem 0.8rem; border-radius: 6px; border: 1px solid var(--border);">Python</span>
+                    <span style="background: #1e293b; padding: 0.4rem 0.8rem; border-radius: 6px; border: 1px solid var(--border);">HTTP estándar</span>
+                    <span style="background: #1e293b; padding: 0.4rem 0.8rem; border-radius: 6px; border: 1px solid var(--border);">Docker API</span>
+                    <span style="background: #1e293b; padding: 0.4rem 0.8rem; border-radius: 6px; border: 1px solid var(--border);">cgroup v2</span>
+                    <span style="background: #1e293b; padding: 0.4rem 0.8rem; border-radius: 6px; border: 1px solid var(--border);">PWA</span>
+                    <span style="background: #1e293b; padding: 0.4rem 0.8rem; border-radius: 6px; border: 1px solid var(--border);">Service Worker</span>
+                    <span style="background: #1e293b; padding: 0.4rem 0.8rem; border-radius: 6px; border: 1px solid var(--border);">JavaScript</span>
+                    <span style="background: #1e293b; padding: 0.4rem 0.8rem; border-radius: 6px; border: 1px solid var(--border);">Caddy</span>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container footer-content">
+            <p>&copy; 2026 Carlos Barba Herrador &middot; <a href="https://github.com/CarlosBarbaHerrador" target="_blank" rel="me noopener noreferrer">GitHub</a> &middot; <a href="https://www.linkedin.com/in/carlosbarbaherrador" target="_blank" rel="me noopener noreferrer">LinkedIn</a> &middot; <a href="index.html">Portfolio</a></p>
+        </div>
+    </footer>
+</body>
+</html>

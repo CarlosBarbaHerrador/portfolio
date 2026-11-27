@@ -3,8 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Bot de Encuestas Semanales en Discord | Carlos Barba Herrador</title>
-    <meta name="description" content="Bot de Discord que lanza encuestas semanales de disponibilidad con discord.py: tareas asíncronas, health-check HTTP y despliegue en Docker.">
+    <title>Bot de Encuestas Semanales para Discord | Carlos Barba Herrador</title>
+    <meta name="description" content="Bot de Discord que lanza encuestas semanales de disponibilidad con discord.py: tareas asíncronas, recuperación tras reinicio, aviso de pago mensual y health-check HTTP.">
     <meta name="author" content="Carlos Barba Herrador">
     <meta name="robots" content="index, follow, max-image-preview:large">
     <meta name="theme-color" content="#0b0f19">
@@ -19,18 +19,18 @@
     <meta property="og:site_name" content="Carlos Barba Herrador">
     <meta property="og:locale" content="es_ES">
     <meta property="og:type" content="article">
-    <meta property="og:title" content="Bot de Encuestas Semanales en Discord | Carlos Barba Herrador">
-    <meta property="og:description" content="Bot de Discord que lanza encuestas semanales de disponibilidad con discord.py: tareas asíncronas, health-check HTTP y despliegue en Docker.">
+    <meta property="og:title" content="Bot de Encuestas Semanales para Discord | Carlos Barba Herrador">
+    <meta property="og:description" content="Bot de Discord que lanza encuestas semanales de disponibilidad con discord.py: tareas asíncronas, recuperación tras reinicio, aviso de pago mensual y health-check HTTP.">
     <meta property="og:url" content="https://portfolio-carlos-barba-herrador.duckdns.org/proyecto-bot-polls.html">
     <meta property="og:image" content="https://portfolio-carlos-barba-herrador.duckdns.org/og-image.png">
     <meta property="og:image:type" content="image/png">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
-    <meta property="og:image:alt" content="Carlos Barba Herrador, desarrollador web full stack en Granada">
+    <meta property="og:image:alt" content="Carlos Barba Herrador, tÃ©cnico de sistemas y DevOps en Granada">
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Bot de Encuestas Semanales en Discord | Carlos Barba Herrador">
-    <meta name="twitter:description" content="Bot de Discord que lanza encuestas semanales de disponibilidad con discord.py: tareas asíncronas, health-check HTTP y despliegue en Docker.">
+    <meta name="twitter:title" content="Bot de Encuestas Semanales para Discord | Carlos Barba Herrador">
+    <meta name="twitter:description" content="Bot de Discord que lanza encuestas semanales de disponibilidad con discord.py: tareas asíncronas, recuperación tras reinicio, aviso de pago mensual y health-check HTTP.">
     <meta name="twitter:image" content="https://portfolio-carlos-barba-herrador.duckdns.org/og-image.png">
     <!-- Estilos -->
     <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
@@ -40,62 +40,62 @@
     <link rel="icon" type="image/png" href="favicon.png">
     <script type="application/ld+json">
 {
-  "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "TechArticle",
-      "@id": "https://portfolio-carlos-barba-herrador.duckdns.org/proyecto-bot-polls.html#article",
-      "headline": "Bot de Encuestas Programadas (Bot-Encuestas)",
-      "description": "Bot de Discord que lanza encuestas semanales de disponibilidad con discord.py: tareas asíncronas, health-check HTTP y despliegue en Docker.",
-      "url": "https://portfolio-carlos-barba-herrador.duckdns.org/proyecto-bot-polls.html",
-      "mainEntityOfPage": {
-        "@type": "WebPage",
-        "@id": "https://portfolio-carlos-barba-herrador.duckdns.org/proyecto-bot-polls.html"
-      },
-      "inLanguage": "es-ES",
-      "dateModified": "2026-11-17",
-      "image": "https://portfolio-carlos-barba-herrador.duckdns.org/og-image.png",
-      "author": {
-        "@type": "Person",
-        "name": "Carlos Barba Herrador",
-        "url": "https://portfolio-carlos-barba-herrador.duckdns.org/",
-        "sameAs": [
-          "https://github.com/CarlosBarbaHerrador",
-          "https://www.linkedin.com/in/carlosbarbaherrador"
-        ]
-      },
-      "isPartOf": {
-        "@id": "https://portfolio-carlos-barba-herrador.duckdns.org/#website"
-      }
-    },
-    {
-      "@type": "BreadcrumbList",
-      "itemListElement": [
-        {
-          "@type": "ListItem",
-          "position": 1,
-          "name": "Inicio",
-          "item": "https://portfolio-carlos-barba-herrador.duckdns.org/"
-        },
-        {
-          "@type": "ListItem",
-          "position": 2,
-          "name": "Bot de Encuestas Semanales en Discord",
-          "item": "https://portfolio-carlos-barba-herrador.duckdns.org/proyecto-bot-polls.html"
-        }
-      ]
-    },
-    {
-      "@type": "WebSite",
-      "@id": "https://portfolio-carlos-barba-herrador.duckdns.org/#website",
-      "url": "https://portfolio-carlos-barba-herrador.duckdns.org/",
-      "name": "Carlos Barba Herrador",
-      "inLanguage": "es-ES",
-      "publisher": {
-        "@id": "https://portfolio-carlos-barba-herrador.duckdns.org/#person"
-      }
-    }
-  ]
+    "@context":  "https://schema.org",
+    "@graph":  [
+                   {
+                       "@type":  "TechArticle",
+                       "@id":  "https://portfolio-carlos-barba-herrador.duckdns.org/proyecto-bot-polls.html#article",
+                       "headline":  "Bot de Encuestas Programadas (Bot-Encuestas)",
+                       "description":  "Bot de Discord que lanza encuestas semanales de disponibilidad con discord.py: tareas asíncronas, recuperación tras reinicio, aviso de pago mensual y health-check HTTP.",
+                       "url":  "https://portfolio-carlos-barba-herrador.duckdns.org/proyecto-bot-polls.html",
+                       "mainEntityOfPage":  {
+                                                "@type":  "WebPage",
+                                                "@id":  "https://portfolio-carlos-barba-herrador.duckdns.org/proyecto-bot-polls.html"
+                                            },
+                       "inLanguage":  "es-ES",
+                       "dateModified":  "2026-11-26",
+                       "image":  "https://portfolio-carlos-barba-herrador.duckdns.org/og-image.png",
+                       "author":  {
+                                      "@type":  "Person",
+                                      "name":  "Carlos Barba Herrador",
+                                      "url":  "https://portfolio-carlos-barba-herrador.duckdns.org/",
+                                      "sameAs":  [
+                                                     "https://github.com/CarlosBarbaHerrador",
+                                                     "https://www.linkedin.com/in/carlosbarbaherrador"
+                                                 ]
+                                  },
+                       "isPartOf":  {
+                                        "@id":  "https://portfolio-carlos-barba-herrador.duckdns.org/#website"
+                                    }
+                   },
+                   {
+                       "@type":  "BreadcrumbList",
+                       "itemListElement":  [
+                                               {
+                                                   "@type":  "ListItem",
+                                                   "position":  1,
+                                                   "name":  "Inicio",
+                                                   "item":  "https://portfolio-carlos-barba-herrador.duckdns.org/"
+                                               },
+                                               {
+                                                   "@type":  "ListItem",
+                                                   "position":  2,
+                                                   "name":  "Bot de Encuestas Semanales en Discord",
+                                                   "item":  "https://portfolio-carlos-barba-herrador.duckdns.org/proyecto-bot-polls.html"
+                                               }
+                                           ]
+                   },
+                   {
+                       "@type":  "WebSite",
+                       "@id":  "https://portfolio-carlos-barba-herrador.duckdns.org/#website",
+                       "url":  "https://portfolio-carlos-barba-herrador.duckdns.org/",
+                       "name":  "Carlos Barba Herrador",
+                       "inLanguage":  "es-ES",
+                       "publisher":  {
+                                         "@id":  "https://portfolio-carlos-barba-herrador.duckdns.org/#person"
+                                     }
+                   }
+               ]
 }
     </script>
 </head>
@@ -103,7 +103,7 @@
     <header class="navbar">
         <div class="nav-container">
             <a href="index.html" class="logo">CB<span>.</span></a>
-            <nav aria-label="Navegación del proyecto">
+            <nav aria-label="NavegaciÃ³n del proyecto">
                 <ul class="nav-links">
                     <li><a href="index.html#projects"><i class="fas fa-arrow-left"></i> Volver a Proyectos</a></li>
                 </ul>
@@ -116,43 +116,60 @@
             <span class="badge">Automatización & Bot Discord</span>
             <h1>Bot de Encuestas Programadas (Bot-Encuestas)</h1>
             <p class="hero-subtitle" style="font-size: 1.1rem; margin-bottom: 2rem;">
-                Sistema automatizado en Python para la creación, envío y recuento periódico de encuestas de disponibilidad semanal dentro de servidores de Discord.
+                Sistema automatizado en Python para crear, enviar y recountar encuestas de disponibilidad semanal dentro de servidores de Discord, con aviso de pago mensual y recuperación automática tras una caída.
             </p>
 
             <div style="background: var(--bg-secondary); border: 1px solid var(--border); border-radius: 12px; padding: 2rem; margin-bottom: 2rem;">
-                <h3 style="color: #a5b4fc; margin-bottom: 1rem;"><i class="fas fa-cogs"></i> Arquitectura y Funcionalidades</h3>
+                <h3 style="color: #a5b4fc; margin-bottom: 1rem;"><i class="fas fa-cogs"></i> Arquitectura y funcionalidades</h3>
                 <ul style="color: var(--text-muted); line-height: 1.8; padding-left: 1.2rem;">
-                    <li><strong>Tareas Asíncronas y Cron:</strong> Programación temporal robusta para la publicación automatizada de cuestionarios sin intervención manual.</li>
-                    <li><strong>Health-Check HTTP:</strong> Servidor integrado en el puerto 8080 para monitorización de estado y validación de disponibilidad en la plataforma cloud.</li>
-                    <li><strong>Despliegue Cloud:</strong> Integración continua y alojamiento en Render para asegurar estabilidad constante.</li>
+                    <li><strong>Encuesta semanal:</strong> se lanza los domingos a las 17:00 hora de Madrid, dura siete días y permite multiselección entre los días laborables y la opción Ninguno.</li>
+                    <li><strong>Recuperación tras caída:</strong> al arrancar comprueba si la encuesta del día ya se envió y la lanza si llega tarde.</li>
+                    <li><strong>Aviso mensual:</strong> el día 1 a las 17:00 recuerda el pago del servidor, con el texto y el importe exactos, y también se recupera si el proceso estaba caído.</li>
+                    <li><strong>Deduplicación:</strong> el aviso mensual se controla por año y mes para no repetirlo dentro del mismo día.</li>
+                    <li><strong>Recordatorio de periodo:</strong> existió una tarea para martes, viernes y domingo, desactivada con un interruptor para no solapar con el bot de Telegram.</li>
+                    <li><strong>Comandos manuales:</strong> prueba de vida, lanzar encuesta, enviar aviso de pago y reenviar el aviso de periodo sin esperar a la fecha.</li>
+                    <li><strong>Healthcheck HTTP:</strong> servidor mínimo en el puerto 8080 para que el orquestador compruebe disponibilidad.</li>
                 </ul>
             </div>
-
             <div style="background: var(--bg-secondary); border: 1px solid var(--border); border-radius: 12px; padding: 2rem; margin-bottom: 2rem;">
-                <h3 style="color: #a5b4fc; margin-bottom: 1rem;"><i class="fas fa-lightbulb"></i> Retos y Soluciones</h3>
+                <h3 style="color: #a5b4fc; margin-bottom: 1rem;"><i class="fas fa-clock"></i> Tiempo y fiabilidad</h3>
                 <ul style="color: var(--text-muted); line-height: 1.8; padding-left: 1.2rem;">
-                    <li><strong>Zona horaria:</strong> Las publicaciones se programan en hora de Madrid y se recuperan si el proceso arranca tarde.</li>
-                    <li><strong>Sin avisos duplicados:</strong> El recordatorio mensual deduplica por año y mes, también después de un reinicio.</li>
-                    <li><strong>Convivencia con el alojamiento:</strong> Un servidor HTTP mínimo hace de healthcheck para la plataforma.</li>
+                    <li><strong>Zona horaria:</strong> las publicaciones se programan en Europe/Madrid y se recuperan si el proceso arranca tarde.</li>
+                    <li><strong>Tareas asíncronas:</strong> discord.py gestiona la programación dentro del bucle de eventos, sin cron externo.</li>
+                    <li><strong>Interruptores:</strong> el aviso de pago y la hora se controlan con constantes en el código para poder desactivarlos sin borrar lógica.</li>
+                    <li><strong>Deduplicación en memoria:</strong> el control por año y mes evita duplicados dentro de una ejecución; un reinicio justo después de enviarlo podría repetirlo.</li>
+                    <li><strong>Contenedor propio:</strong> imagen mínima de Python con salida sin buffer y reinicio automático.</li>
+                    <li><strong>Sin dependencias de alojamiento externo:</strong> corre en el servidor propio, junto al resto de bots.</li>
                 </ul>
             </div>
-
+            <div style="background: var(--bg-secondary); border: 1px solid var(--border); border-radius: 12px; padding: 2rem; margin-bottom: 2rem;">
+                <h3 style="color: #a5b4fc; margin-bottom: 1rem;"><i class="fas fa-lightbulb"></i> Retos y soluciones</h3>
+                <ul style="color: var(--text-muted); line-height: 1.8; padding-left: 1.2rem;">
+                    <li><strong>Zona horaria:</strong> las publicaciones se programan en hora de Madrid y se recuperan si el proceso arranca tarde.</li>
+                    <li><strong>Sin avisos duplicados:</strong> el recordatorio mensual deduplica por año y mes, también después de un reinicio.</li>
+                    <li><strong>Convivencia con el alojamiento:</strong> un servidor HTTP mínimo hace de healthcheck para la plataforma.</li>
+                    <li><strong>Catch-up:</strong> si el bot estaba apagado a la hora exacta, al arrancar comprueba la fecha y lanza la tarea pendiente.</li>
+                    <li><strong>Separación de responsabilidades:</strong> el aviso de periodo se delegó al bot de Telegram para no tener dos sistemas enviando lo mismo.</li>
+                </ul>
+            </div>
             <div style="background: var(--bg-secondary); border: 1px solid var(--border); border-radius: 12px; padding: 2rem; margin-bottom: 2rem;">
                 <h3 style="color: #a5b4fc; margin-bottom: 1rem;"><i class="fas fa-chart-line"></i> Resultados</h3>
                 <ul style="color: var(--text-muted); line-height: 1.8; padding-left: 1.2rem;">
-                    <li><strong>Encuesta semanal automática:</strong> Siete días con multiselección, lanzada sin intervención manual.</li>
-                    <li><strong>Aviso mensual:</strong> Recordatorio de pago el día uno y envíos manuales por comando cuando hace falta.</li>
-                    <li><strong>Recuperación tras caída:</strong> Al arrancar se comprueba si la tarea del día ya estaba hecha.</li>
+                    <li><strong>Encuesta semanal automática:</strong> siete días con multiselección, lanzada sin intervención manual.</li>
+                    <li><strong>Aviso mensual:</strong> recordatorio de pago el día uno y envíos manuales por comando cuando hace falta.</li>
+                    <li><strong>Recuperación tras caída:</strong> al arrancar se comprueba si la tarea del día ya estaba hecha.</li>
+                    <li><strong>Un solo contenedor</strong> y un servidor HTTP interno para el healthcheck.</li>
                 </ul>
             </div>
-
             <div style="background: var(--bg-secondary); border: 1px solid var(--border); border-radius: 12px; padding: 2rem;">
-                <h3 style="color: #a5b4fc; margin-bottom: 1rem;"><i class="fas fa-tools"></i> Stack Tecnológico</h3>
+                <h3 style="color: #a5b4fc; margin-bottom: 1rem;"><i class="fas fa-tools"></i> Stack TecnolÃ³gico</h3>
                 <div class="tags" style="display: flex; gap: 0.5rem; flex-wrap: wrap;">
                     <span style="background: #1e293b; padding: 0.4rem 0.8rem; border-radius: 6px; border: 1px solid var(--border);">Python</span>
-                    <span style="background: #1e293b; padding: 0.4rem 0.8rem; border-radius: 6px; border: 1px solid var(--border);">Discord.py</span>
-                    <span style="background: #1e293b; padding: 0.4rem 0.8rem; border-radius: 6px; border: 1px solid var(--border);">Asyncio / HTTP Server</span>
-                    <span style="background: #1e293b; padding: 0.4rem 0.8rem; border-radius: 6px; border: 1px solid var(--border);">Render Cloud</span>
+                    <span style="background: #1e293b; padding: 0.4rem 0.8rem; border-radius: 6px; border: 1px solid var(--border);">discord.py</span>
+                    <span style="background: #1e293b; padding: 0.4rem 0.8rem; border-radius: 6px; border: 1px solid var(--border);">asyncio</span>
+                    <span style="background: #1e293b; padding: 0.4rem 0.8rem; border-radius: 6px; border: 1px solid var(--border);">Docker</span>
+                    <span style="background: #1e293b; padding: 0.4rem 0.8rem; border-radius: 6px; border: 1px solid var(--border);">HTTP</span>
+                    <span style="background: #1e293b; padding: 0.4rem 0.8rem; border-radius: 6px; border: 1px solid var(--border);">systemd</span>
                 </div>
             </div>
         </div>

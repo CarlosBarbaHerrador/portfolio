@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Monitorización con Beszel y Dozzle | Carlos Barba Herrador</title>
+    <meta name="description" content="Observabilidad del servidor con Beszel Hub y agente para métricas de CPU, RAM, discos y temperaturas, y Dozzle para logs de contenedores en vivo.">
+    <meta name="author" content="Carlos Barba Herrador">
+    <meta name="robots" content="index, follow, max-image-preview:large">
+    <meta name="theme-color" content="#0b0f19">
+    <meta name="geo.region" content="ES-GR">
+    <meta name="geo.placename" content="Granada">
+    <meta property="profile:first_name" content="Carlos">
+    <meta property="profile:last_name" content="Barba Herrador">
+    <link rel="me" href="https://github.com/CarlosBarbaHerrador">
+    <link rel="me" href="https://www.linkedin.com/in/carlosbarbaherrador">
+    <link rel="canonical" href="https://portfolio-carlos-barba-herrador.duckdns.org/proyecto-monitorizacion.html">
+    <!-- Open Graph -->
+    <meta property="og:site_name" content="Carlos Barba Herrador">
+    <meta property="og:locale" content="es_ES">
+    <meta property="og:type" content="article">
+    <meta property="og:title" content="Monitorización con Beszel y Dozzle | Carlos Barba Herrador">
+    <meta property="og:description" content="Observabilidad del servidor con Beszel Hub y agente para métricas de CPU, RAM, discos y temperaturas, y Dozzle para logs de contenedores en vivo.">
+    <meta property="og:url" content="https://portfolio-carlos-barba-herrador.duckdns.org/proyecto-monitorizacion.html">
+    <meta property="og:image" content="https://portfolio-carlos-barba-herrador.duckdns.org/og-image.png">
+    <meta property="og:image:type" content="image/png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Carlos Barba Herrador, tÃ©cnico de sistemas y DevOps en Granada">
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Monitorización con Beszel y Dozzle | Carlos Barba Herrador">
+    <meta name="twitter:description" content="Observabilidad del servidor con Beszel Hub y agente para métricas de CPU, RAM, discos y temperaturas, y Dozzle para logs de contenedores en vivo.">
+    <meta name="twitter:image" content="https://portfolio-carlos-barba-herrador.duckdns.org/og-image.png">
+    <!-- Estilos -->
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="stylesheet" href="styles.css">
+    <script src="i18n.js?v=3"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="icon" type="image/png" href="favicon.png">
+    <script type="application/ld+json">
+{
+    "@context":  "https://schema.org",
+    "@graph":  [
+                   {
+                       "@type":  "TechArticle",
+                       "@id":  "https://portfolio-carlos-barba-herrador.duckdns.org/proyecto-monitorizacion.html#article",
+                       "headline":  "Monitorización: Beszel \u0026 Dozzle",
+                       "description":  "Observabilidad del servidor con Beszel Hub y agente para métricas de CPU, RAM, discos y temperaturas, y Dozzle para logs de contenedores en vivo.",
+                       "url":  "https://portfolio-carlos-barba-herrador.duckdns.org/proyecto-monitorizacion.html",
+                       "mainEntityOfPage":  {
+                                                "@type":  "WebPage",
+                                                "@id":  "https://portfolio-carlos-barba-herrador.duckdns.org/proyecto-monitorizacion.html"
+                                            },
+                       "inLanguage":  "es-ES",
+                       "dateModified":  "2026-11-26",
+                       "image":  "https://portfolio-carlos-barba-herrador.duckdns.org/og-image.png",
+                       "author":  {
+                                      "@type":  "Person",
+                                      "name":  "Carlos Barba Herrador",
+                                      "url":  "https://portfolio-carlos-barba-herrador.duckdns.org/",
+                                      "sameAs":  [
+                                                     "https://github.com/CarlosBarbaHerrador",
+                                                     "https://www.linkedin.com/in/carlosbarbaherrador"
+                                                 ]
+                                  },
+                       "isPartOf":  {
+                                        "@id":  "https://portfolio-carlos-barba-herrador.duckdns.org/#website"
+                                    }
+                   },
+                   {
+                       "@type":  "BreadcrumbList",
+                       "itemListElement":  [
+                                               {
+                                                   "@type":  "ListItem",
+                                                   "position":  1,
+                                                   "name":  "Inicio",
+                                                   "item":  "https://portfolio-carlos-barba-herrador.duckdns.org/"
+                                               },
+                                               {
+                                                   "@type":  "ListItem",
+                                                   "position":  2,
+                                                   "name":  "Monitorización con Beszel y Dozzle",
+                                                   "item":  "https://portfolio-carlos-barba-herrador.duckdns.org/proyecto-monitorizacion.html"
+                                               }
+                                           ]
+                   },
+                   {
+                       "@type":  "WebSite",
+                       "@id":  "https://portfolio-carlos-barba-herrador.duckdns.org/#website",
+                       "url":  "https://portfolio-carlos-barba-herrador.duckdns.org/",
+                       "name":  "Carlos Barba Herrador",
+                       "inLanguage":  "es-ES",
+                       "publisher":  {
+                                         "@id":  "https://portfolio-carlos-barba-herrador.duckdns.org/#person"
+                                     }
+                   }
+               ]
+}
+    </script>
+</head>
+<body>
+    <header class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">CB<span>.</span></a>
+            <nav aria-label="NavegaciÃ³n del proyecto">
+                <ul class="nav-links">
+                    <li><a href="index.html#projects"><i class="fas fa-arrow-left"></i> Volver a Proyectos</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="section" style="padding-top: 8rem;">
+        <div class="container" style="max-width: 800px;">
+            <span class="badge">Observabilidad | Beszel & Dozzle</span>
+            <h1>Monitorización: Beszel & Dozzle</h1>
+            <p class="hero-subtitle" style="font-size: 1.1rem; margin-bottom: 2rem;">
+                Stack de observabilidad para vigilar el servidor y sus contenedores: métricas de hardware con Beszel, logs en vivo con Dozzle y ambos publicados por HTTPS con el proxy inverso.
+            </p>
+
+            <div style="background: var(--bg-secondary); border: 1px solid var(--border); border-radius: 12px; padding: 2rem; margin-bottom: 2rem;">
+                <h3 style="color: #a5b4fc; margin-bottom: 1rem;"><i class="fas fa-chart-area"></i> Componentes</h3>
+                <ul style="color: var(--text-muted); line-height: 1.8; padding-left: 1.2rem;">
+                    <li><strong>Beszel Hub:</strong> panel web con histórico de CPU, memoria, discos, red y temperaturas de cada equipo monitorizado.</li>
+                    <li><strong>Agente Beszel:</strong> se ejecuta en la misma máquina con red de host y envía métricas al hub por una clave pública, sin abrir puertos a Internet.</li>
+                    <li><strong>Dozzle:</strong> visor de logs de contenedores en tiempo real, con filtro por servicio y búsqueda, útil para depurar sin entrar por SSH.</li>
+                    <li><strong>Proxy inverso:</strong> los dos paneles se publican en subdominios propios con certificados automáticos; Dozzle añade autenticación básica en el proxy.</li>
+                    <li><strong>Consumo:</strong> el hub ronda los 13 MB de RAM, el agente 8 MB y Dozzle 11 MB.</li>
+                </ul>
+            </div>
+            <div style="background: var(--bg-secondary); border: 1px solid var(--border); border-radius: 12px; padding: 2rem; margin-bottom: 2rem;">
+                <h3 style="color: #a5b4fc; margin-bottom: 1rem;"><i class="fas fa-heart-pulse"></i> Qué se vigila</h3>
+                <ul style="color: var(--text-muted); line-height: 1.8; padding-left: 1.2rem;">
+                    <li><strong>Hardware:</strong> carga y uso de CPU, memoria, swap, discos NVMe y USB, y temperaturas de núcleos y del SSD.</li>
+                    <li><strong>Contenedores:</strong> estado, reinicios y consumo de cada servicio, con histórico para detectar fugas de memoria.</li>
+                    <li><strong>Red:</strong> tráfico de entrada y salida del servidor.</li>
+                    <li><strong>Alertas visuales:</strong> umbrales de color en los paneles para detectar un disco lleno o una temperatura alta antes de que sea un problema.</li>
+                    <li><strong>Logs:</strong> acceso a la salida de cualquier contenedor desde el navegador, con el filtro de las últimas horas.</li>
+                </ul>
+            </div>
+            <div style="background: var(--bg-secondary); border: 1px solid var(--border); border-radius: 12px; padding: 2rem; margin-bottom: 2rem;">
+                <h3 style="color: #a5b4fc; margin-bottom: 1rem;"><i class="fas fa-lightbulb"></i> Decisiones y aprendizajes</h3>
+                <ul style="color: var(--text-muted); line-height: 1.8; padding-left: 1.2rem;">
+                    <li><strong>Agente en red de host:</strong> evita problemas de resolución y permite leer métricas reales del equipo sin privilegios extra.</li>
+                    <li><strong>Clave pública en lugar de token:</strong> el hub y el agente se emparejan con una clave, así no hay secretos compartidos en texto plano.</li>
+                    <li><strong>Dozzle detrás del proxy:</strong> el acceso directo en la red local queda para diagnóstico y la publicación externa exige autenticación.</li>
+                    <li><strong>Consumo mínimo:</strong> tres contenedores ligeros que no compiten con Minecraft ni con la nube.</li>
+                    <li><strong>Pendiente sano:</strong> el volumen del hub todavía no entra en la copia periódica, una mejora identificada y acotada.</li>
+                </ul>
+            </div>
+            <div style="background: var(--bg-secondary); border: 1px solid var(--border); border-radius: 12px; padding: 2rem; margin-bottom: 2rem;">
+                <h3 style="color: #a5b4fc; margin-bottom: 1rem;"><i class="fas fa-chart-line"></i> Resultados</h3>
+                <ul style="color: var(--text-muted); line-height: 1.8; padding-left: 1.2rem;">
+                    <li><strong>Dos paneles</strong> publicados con HTTPS y verificación de salud de la API del hub.</li>
+                    <li><strong>Histórico continuo</strong> de CPU, memoria, discos y temperaturas del servidor.</li>
+                    <li><strong>Depuración sin SSH:</strong> los logs de cualquier contenedor se consultan desde el navegador.</li>
+                    <li><strong>Menos de 35 MB de RAM</strong> para todo el stack de observabilidad.</li>
+                </ul>
+            </div>
+            <div style="background: var(--bg-secondary); border: 1px solid var(--border); border-radius: 12px; padding: 2rem;">
+                <h3 style="color: #a5b4fc; margin-bottom: 1rem;"><i class="fas fa-tools"></i> Stack TecnolÃ³gico</h3>
+                <div class="tags" style="display: flex; gap: 0.5rem; flex-wrap: wrap;">
+                    <span style="background: #1e293b; padding: 0.4rem 0.8rem; border-radius: 6px; border: 1px solid var(--border);">Beszel</span>
+                    <span style="background: #1e293b; padding: 0.4rem 0.8rem; border-radius: 6px; border: 1px solid var(--border);">Dozzle</span>
+                    <span style="background: #1e293b; padding: 0.4rem 0.8rem; border-radius: 6px; border: 1px solid var(--border);">Docker</span>
+                    <span style="background: #1e293b; padding: 0.4rem 0.8rem; border-radius: 6px; border: 1px solid var(--border);">Caddy</span>
+                    <span style="background: #1e293b; padding: 0.4rem 0.8rem; border-radius: 6px; border: 1px solid var(--border);">Ubuntu Server</span>
+                    <span style="background: #1e293b; padding: 0.4rem 0.8rem; border-radius: 6px; border: 1px solid var(--border);">systemd</span>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container footer-content">
+            <p>&copy; 2026 Carlos Barba Herrador &middot; <a href="https://github.com/CarlosBarbaHerrador" target="_blank" rel="me noopener noreferrer">GitHub</a> &middot; <a href="https://www.linkedin.com/in/carlosbarbaherrador" target="_blank" rel="me noopener noreferrer">LinkedIn</a> &middot; <a href="index.html">Portfolio</a></p>
+        </div>
+    </footer>
+</body>
+</html>

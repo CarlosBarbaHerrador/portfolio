@@ -3,8 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Bot de Registros TTRPG en Discord | Carlos Barba Herrador</title>
-    <meta name="description" content="Bot de Discord en Python que registra las tiradas de Dice Maiden y Avrae, con marcador de críticos, pifias y estadísticas por jugador y dado.">
+    <title>Bot de Estadísticas de Tiradas para Discord | Carlos Barba Herrador</title>
+    <meta name="description" content="Bot de Discord en Python que registra las tiradas de Dice Maiden y Avrae, con marcador de críticos, pifias y estadísticas por jugador y dado en MongoDB Atlas.">
     <meta name="author" content="Carlos Barba Herrador">
     <meta name="robots" content="index, follow, max-image-preview:large">
     <meta name="theme-color" content="#0b0f19">
@@ -19,18 +19,18 @@
     <meta property="og:site_name" content="Carlos Barba Herrador">
     <meta property="og:locale" content="es_ES">
     <meta property="og:type" content="article">
-    <meta property="og:title" content="Bot de Registros TTRPG en Discord | Carlos Barba Herrador">
-    <meta property="og:description" content="Bot de Discord en Python que registra las tiradas de Dice Maiden y Avrae, con marcador de críticos, pifias y estadísticas por jugador y dado.">
+    <meta property="og:title" content="Bot de Estadísticas de Tiradas para Discord | Carlos Barba Herrador">
+    <meta property="og:description" content="Bot de Discord en Python que registra las tiradas de Dice Maiden y Avrae, con marcador de críticos, pifias y estadísticas por jugador y dado en MongoDB Atlas.">
     <meta property="og:url" content="https://portfolio-carlos-barba-herrador.duckdns.org/proyecto-bot-dice.html">
     <meta property="og:image" content="https://portfolio-carlos-barba-herrador.duckdns.org/og-image.png">
     <meta property="og:image:type" content="image/png">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
-    <meta property="og:image:alt" content="Carlos Barba Herrador, desarrollador web full stack en Granada">
+    <meta property="og:image:alt" content="Carlos Barba Herrador, tÃ©cnico de sistemas y DevOps en Granada">
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Bot de Registros TTRPG en Discord | Carlos Barba Herrador">
-    <meta name="twitter:description" content="Bot de Discord en Python que registra las tiradas de Dice Maiden y Avrae, con marcador de críticos, pifias y estadísticas por jugador y dado.">
+    <meta name="twitter:title" content="Bot de Estadísticas de Tiradas para Discord | Carlos Barba Herrador">
+    <meta name="twitter:description" content="Bot de Discord en Python que registra las tiradas de Dice Maiden y Avrae, con marcador de críticos, pifias y estadísticas por jugador y dado en MongoDB Atlas.">
     <meta name="twitter:image" content="https://portfolio-carlos-barba-herrador.duckdns.org/og-image.png">
     <!-- Estilos -->
     <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
@@ -40,62 +40,62 @@
     <link rel="icon" type="image/png" href="favicon.png">
     <script type="application/ld+json">
 {
-  "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "TechArticle",
-      "@id": "https://portfolio-carlos-barba-herrador.duckdns.org/proyecto-bot-dice.html#article",
-      "headline": "Bot de Registros TTRPG (Dice-bot)",
-      "description": "Bot de Discord en Python que registra las tiradas de Dice Maiden y Avrae, con marcador de críticos, pifias y estadísticas por jugador y dado.",
-      "url": "https://portfolio-carlos-barba-herrador.duckdns.org/proyecto-bot-dice.html",
-      "mainEntityOfPage": {
-        "@type": "WebPage",
-        "@id": "https://portfolio-carlos-barba-herrador.duckdns.org/proyecto-bot-dice.html"
-      },
-      "inLanguage": "es-ES",
-      "dateModified": "2026-11-17",
-      "image": "https://portfolio-carlos-barba-herrador.duckdns.org/og-image.png",
-      "author": {
-        "@type": "Person",
-        "name": "Carlos Barba Herrador",
-        "url": "https://portfolio-carlos-barba-herrador.duckdns.org/",
-        "sameAs": [
-          "https://github.com/CarlosBarbaHerrador",
-          "https://www.linkedin.com/in/carlosbarbaherrador"
-        ]
-      },
-      "isPartOf": {
-        "@id": "https://portfolio-carlos-barba-herrador.duckdns.org/#website"
-      }
-    },
-    {
-      "@type": "BreadcrumbList",
-      "itemListElement": [
-        {
-          "@type": "ListItem",
-          "position": 1,
-          "name": "Inicio",
-          "item": "https://portfolio-carlos-barba-herrador.duckdns.org/"
-        },
-        {
-          "@type": "ListItem",
-          "position": 2,
-          "name": "Bot de Registros TTRPG en Discord",
-          "item": "https://portfolio-carlos-barba-herrador.duckdns.org/proyecto-bot-dice.html"
-        }
-      ]
-    },
-    {
-      "@type": "WebSite",
-      "@id": "https://portfolio-carlos-barba-herrador.duckdns.org/#website",
-      "url": "https://portfolio-carlos-barba-herrador.duckdns.org/",
-      "name": "Carlos Barba Herrador",
-      "inLanguage": "es-ES",
-      "publisher": {
-        "@id": "https://portfolio-carlos-barba-herrador.duckdns.org/#person"
-      }
-    }
-  ]
+    "@context":  "https://schema.org",
+    "@graph":  [
+                   {
+                       "@type":  "TechArticle",
+                       "@id":  "https://portfolio-carlos-barba-herrador.duckdns.org/proyecto-bot-dice.html#article",
+                       "headline":  "Bot de Registros TTRPG (Dice-bot)",
+                       "description":  "Bot de Discord en Python que registra las tiradas de Dice Maiden y Avrae, con marcador de críticos, pifias y estadísticas por jugador y dado en MongoDB Atlas.",
+                       "url":  "https://portfolio-carlos-barba-herrador.duckdns.org/proyecto-bot-dice.html",
+                       "mainEntityOfPage":  {
+                                                "@type":  "WebPage",
+                                                "@id":  "https://portfolio-carlos-barba-herrador.duckdns.org/proyecto-bot-dice.html"
+                                            },
+                       "inLanguage":  "es-ES",
+                       "dateModified":  "2026-11-26",
+                       "image":  "https://portfolio-carlos-barba-herrador.duckdns.org/og-image.png",
+                       "author":  {
+                                      "@type":  "Person",
+                                      "name":  "Carlos Barba Herrador",
+                                      "url":  "https://portfolio-carlos-barba-herrador.duckdns.org/",
+                                      "sameAs":  [
+                                                     "https://github.com/CarlosBarbaHerrador",
+                                                     "https://www.linkedin.com/in/carlosbarbaherrador"
+                                                 ]
+                                  },
+                       "isPartOf":  {
+                                        "@id":  "https://portfolio-carlos-barba-herrador.duckdns.org/#website"
+                                    }
+                   },
+                   {
+                       "@type":  "BreadcrumbList",
+                       "itemListElement":  [
+                                               {
+                                                   "@type":  "ListItem",
+                                                   "position":  1,
+                                                   "name":  "Inicio",
+                                                   "item":  "https://portfolio-carlos-barba-herrador.duckdns.org/"
+                                               },
+                                               {
+                                                   "@type":  "ListItem",
+                                                   "position":  2,
+                                                   "name":  "Bot de Registros TTRPG en Discord",
+                                                   "item":  "https://portfolio-carlos-barba-herrador.duckdns.org/proyecto-bot-dice.html"
+                                               }
+                                           ]
+                   },
+                   {
+                       "@type":  "WebSite",
+                       "@id":  "https://portfolio-carlos-barba-herrador.duckdns.org/#website",
+                       "url":  "https://portfolio-carlos-barba-herrador.duckdns.org/",
+                       "name":  "Carlos Barba Herrador",
+                       "inLanguage":  "es-ES",
+                       "publisher":  {
+                                         "@id":  "https://portfolio-carlos-barba-herrador.duckdns.org/#person"
+                                     }
+                   }
+               ]
 }
     </script>
 </head>
@@ -103,7 +103,7 @@
     <header class="navbar">
         <div class="nav-container">
             <a href="index.html" class="logo">CB<span>.</span></a>
-            <nav aria-label="Navegación del proyecto">
+            <nav aria-label="NavegaciÃ³n del proyecto">
                 <ul class="nav-links">
                     <li><a href="index.html#projects"><i class="fas fa-arrow-left"></i> Volver a Proyectos</a></li>
                 </ul>
@@ -116,43 +116,62 @@
             <span class="badge">Automatización & Bot Discord</span>
             <h1>Bot de Registros TTRPG (Dice-bot)</h1>
             <p class="hero-subtitle" style="font-size: 1.1rem; margin-bottom: 2rem;">
-                Herramienta backend en Python desarrollada para la monitorización automática, cálculo de rankings y almacenamiento estadístico de tiradas críticas y pifias en comunidades de rol.
+                Herramienta backend en Python para monitorizar, calcular rankings y guardar estadísticas de tiradas críticas y pifias en comunidades de rol, leyendo los mensajes de otras herramientas sin modificarlas.
             </p>
 
             <div style="background: var(--bg-secondary); border: 1px solid var(--border); border-radius: 12px; padding: 2rem; margin-bottom: 2rem;">
-                <h3 style="color: #a5b4fc; margin-bottom: 1rem;"><i class="fas fa-cogs"></i> Arquitectura y Funcionalidades</h3>
+                <h3 style="color: #a5b4fc; margin-bottom: 1rem;"><i class="fas fa-cogs"></i> Arquitectura y funcionalidades</h3>
                 <ul style="color: var(--text-muted); line-height: 1.8; padding-left: 1.2rem;">
-                    <li><strong>Procesamiento de Eventos:</strong> Escucha activa de comandos e interacciones para capturar tiradas de dados en tiempo real.</li>
-                    <li><strong>Persistencia de Datos:</strong> Conectado a MongoDB Atlas para almacenar historiales y generar analíticas de jugadores a largo plazo.</li>
-                    <li><strong>Despliegue Cloud:</strong> Contenedorizado y ejecutado en Render garantizando disponibilidad ininterrumpida 24/7.</li>
+                    <li><strong>Procesamiento de eventos:</strong> escucha activa de los mensajes de Dice Maiden y Avrae para capturar tiradas en tiempo real.</li>
+                    <li><strong>Marcador:</strong> críticos, pifias y totales por jugador, con desglose por tipo de dado.</li>
+                    <li><strong>Comandos:</strong> marcador general, estadísticas por jugador, alta y baja manual de jugadores.</li>
+                    <li><strong>Persistencia en MongoDB Atlas:</strong> documento único con el marcador global, siete jugadores y histórico a largo plazo.</li>
+                    <li><strong>Respaldo local:</strong> un stats.json se reescribe al arrancar y sirve como copia de seguridad, pero la fuente de verdad es la base de datos.</li>
+                    <li><strong>Keep-alive:</strong> un servidor HTTP mínimo responde para que la plataforma de alojamiento sepa que el proceso está vivo.</li>
+                    <li><strong>Contenedor:</strong> imagen propia con salida sin buffer para que los logs lleguen íntegros a docker logs.</li>
                 </ul>
             </div>
-
             <div style="background: var(--bg-secondary); border: 1px solid var(--border); border-radius: 12px; padding: 2rem; margin-bottom: 2rem;">
-                <h3 style="color: #a5b4fc; margin-bottom: 1rem;"><i class="fas fa-lightbulb"></i> Retos y Soluciones</h3>
+                <h3 style="color: #a5b4fc; margin-bottom: 1rem;"><i class="fas fa-database"></i> Datos y migración</h3>
                 <ul style="color: var(--text-muted); line-height: 1.8; padding-left: 1.2rem;">
-                    <li><strong>Leer tiradas ajenas:</strong> Se interpretan los mensajes de otras herramientas sin tocar su código ni pedir permisos especiales.</li>
-                    <li><strong>Estado duradero:</strong> El marcador vive en una base de datos en la nube y el fichero local queda solo como respaldo.</li>
-                    <li><strong>Migración segura:</strong> La carga inicial desde el fichero a la base de datos solo ocurre si el documento no existe.</li>
+                    <li><strong>Fuente de verdad:</strong> MongoDB Atlas, base de datos DB-DICE, colección stats, documento global_stats.</li>
+                    <li><strong>Compatibilidad de variables:</strong> el código acepta tanto MONGO_URI como MONGODB_URI para no romper despliegues antiguos.</li>
+                    <li><strong>Migración segura:</strong> la carga inicial desde el fichero a la base de datos solo ocurre si el documento no existe.</li>
+                    <li><strong>Lectura al arrancar:</strong> primero Mongo y después el JSON local, con lo que un reinicio nunca pisa el marcador bueno.</li>
+                    <li><strong>Sin volumen para el JSON:</strong> el fichero vive dentro del contenedor y se regenera desde Mongo, así que no se pierde nada al reconstruir.</li>
+                    <li><strong>Credenciales fuera del código:</strong> la cadena de conexión se inyecta por entorno y nunca se versiona.</li>
                 </ul>
             </div>
-
+            <div style="background: var(--bg-secondary); border: 1px solid var(--border); border-radius: 12px; padding: 2rem; margin-bottom: 2rem;">
+                <h3 style="color: #a5b4fc; margin-bottom: 1rem;"><i class="fas fa-lightbulb"></i> Retos y soluciones</h3>
+                <ul style="color: var(--text-muted); line-height: 1.8; padding-left: 1.2rem;">
+                    <li><strong>Leer tiradas ajenas:</strong> se interpretan los mensajes de otras herramientas sin tocar su código ni pedir permisos especiales.</li>
+                    <li><strong>Estado duradero:</strong> el marcador vive en una base de datos en la nube y el fichero local queda solo como respaldo.</li>
+                    <li><strong>Migración segura:</strong> la carga inicial desde el fichero a la base de datos solo ocurre si el documento no existe.</li>
+                    <li><strong>Nombre de variable heredado:</strong> la mezcla entre MONGO_URI y MONGODB_URI hacía que el bot cayera al JSON en silencio; ahora acepta las dos.</li>
+                    <li><strong>Logs invisibles:</strong> sin salida sin buffer los print no aparecían en docker logs; se corrigió en la imagen.</li>
+                    <li><strong>Documentación engañosa:</strong> el README hablaba de PostgreSQL y de un monorepo TypeScript, pero en producción es Python con PyMongo; el andamiaje TS no lo usa el contenedor.</li>
+                </ul>
+            </div>
             <div style="background: var(--bg-secondary); border: 1px solid var(--border); border-radius: 12px; padding: 2rem; margin-bottom: 2rem;">
                 <h3 style="color: #a5b4fc; margin-bottom: 1rem;"><i class="fas fa-chart-line"></i> Resultados</h3>
                 <ul style="color: var(--text-muted); line-height: 1.8; padding-left: 1.2rem;">
-                    <li><strong>Marcador de siete jugadores:</strong> Críticos, pifias y desglose por dado, consultables con comandos.</li>
-                    <li><strong>Histórico permanente:</strong> Los datos sobreviven a reinicios y despliegues.</li>
-                    <li><strong>Servicio siempre despierto:</strong> Un endpoint de keep-alive evita que el alojamiento lo apague.</li>
+                    <li><strong>Marcador de siete jugadores:</strong> críticos, pifias y desglose por dado, consultables con comandos.</li>
+                    <li><strong>Histórico permanente:</strong> los datos sobreviven a reinicios y despliegues.</li>
+                    <li><strong>Servicio siempre despierto:</strong> un endpoint de keep-alive evita que el alojamiento lo apague.</li>
+                    <li><strong>Rollback disponible:</strong> repositorio en GitHub con la versión de producción identificada.</li>
                 </ul>
             </div>
-
             <div style="background: var(--bg-secondary); border: 1px solid var(--border); border-radius: 12px; padding: 2rem;">
-                <h3 style="color: #a5b4fc; margin-bottom: 1rem;"><i class="fas fa-tools"></i> Stack Tecnológico</h3>
+                <h3 style="color: #a5b4fc; margin-bottom: 1rem;"><i class="fas fa-tools"></i> Stack TecnolÃ³gico</h3>
                 <div class="tags" style="display: flex; gap: 0.5rem; flex-wrap: wrap;">
                     <span style="background: #1e293b; padding: 0.4rem 0.8rem; border-radius: 6px; border: 1px solid var(--border);">Python</span>
-                    <span style="background: #1e293b; padding: 0.4rem 0.8rem; border-radius: 6px; border: 1px solid var(--border);">Discord.py</span>
+                    <span style="background: #1e293b; padding: 0.4rem 0.8rem; border-radius: 6px; border: 1px solid var(--border);">discord.py</span>
                     <span style="background: #1e293b; padding: 0.4rem 0.8rem; border-radius: 6px; border: 1px solid var(--border);">MongoDB Atlas</span>
-                    <span style="background: #1e293b; padding: 0.4rem 0.8rem; border-radius: 6px; border: 1px solid var(--border);">Render Cloud</span>
+                    <span style="background: #1e293b; padding: 0.4rem 0.8rem; border-radius: 6px; border: 1px solid var(--border);">PyMongo</span>
+                    <span style="background: #1e293b; padding: 0.4rem 0.8rem; border-radius: 6px; border: 1px solid var(--border);">Flask</span>
+                    <span style="background: #1e293b; padding: 0.4rem 0.8rem; border-radius: 6px; border: 1px solid var(--border);">Docker</span>
+                    <span style="background: #1e293b; padding: 0.4rem 0.8rem; border-radius: 6px; border: 1px solid var(--border);">Git</span>
                 </div>
             </div>
         </div>

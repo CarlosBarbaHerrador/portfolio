@@ -3,8 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Servidor Casero 24/7 con Docker y Caddy | Carlos Barba Herrador</title>
-    <meta name="description" content="Servidor casero 24/7 con Ubuntu Server, Docker Compose, Caddy y DuckDNS. Arquitectura, hardware, TLS automático y stack tecnológico explicados.">
+    <title>Servidor Casero 24/7 con Docker, Caddy y 17 Contenedores | Carlos Barba Herrador</title>
+    <meta name="description" content="Servidor casero 24/7 sobre Ubuntu Server: 17 contenedores Docker, 7 dominios con TLS automático, proxy Caddy, monitorización, copias cifradas y recuperación automática.">
     <meta name="author" content="Carlos Barba Herrador">
     <meta name="robots" content="index, follow, max-image-preview:large">
     <meta name="theme-color" content="#0b0f19">
@@ -19,18 +19,18 @@
     <meta property="og:site_name" content="Carlos Barba Herrador">
     <meta property="og:locale" content="es_ES">
     <meta property="og:type" content="article">
-    <meta property="og:title" content="Servidor Casero 24/7 con Docker y Caddy | Carlos Barba Herrador">
-    <meta property="og:description" content="Servidor casero 24/7 con Ubuntu Server, Docker Compose, Caddy y DuckDNS. Arquitectura, hardware, TLS automático y stack tecnológico explicados.">
+    <meta property="og:title" content="Servidor Casero 24/7 con Docker, Caddy y 17 Contenedores | Carlos Barba Herrador">
+    <meta property="og:description" content="Servidor casero 24/7 sobre Ubuntu Server: 17 contenedores Docker, 7 dominios con TLS automático, proxy Caddy, monitorización, copias cifradas y recuperación automática.">
     <meta property="og:url" content="https://portfolio-carlos-barba-herrador.duckdns.org/proyecto-servidor.html">
     <meta property="og:image" content="https://portfolio-carlos-barba-herrador.duckdns.org/og-image.png">
     <meta property="og:image:type" content="image/png">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
-    <meta property="og:image:alt" content="Carlos Barba Herrador, desarrollador web full stack en Granada">
+    <meta property="og:image:alt" content="Carlos Barba Herrador, tÃ©cnico de sistemas y DevOps en Granada">
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Servidor Casero 24/7 con Docker y Caddy | Carlos Barba Herrador">
-    <meta name="twitter:description" content="Servidor casero 24/7 con Ubuntu Server, Docker Compose, Caddy y DuckDNS. Arquitectura, hardware, TLS automático y stack tecnológico explicados.">
+    <meta name="twitter:title" content="Servidor Casero 24/7 con Docker, Caddy y 17 Contenedores | Carlos Barba Herrador">
+    <meta name="twitter:description" content="Servidor casero 24/7 sobre Ubuntu Server: 17 contenedores Docker, 7 dominios con TLS automático, proxy Caddy, monitorización, copias cifradas y recuperación automática.">
     <meta name="twitter:image" content="https://portfolio-carlos-barba-herrador.duckdns.org/og-image.png">
     <!-- Estilos -->
     <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
@@ -40,62 +40,62 @@
     <link rel="icon" type="image/png" href="favicon.png">
     <script type="application/ld+json">
 {
-  "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "TechArticle",
-      "@id": "https://portfolio-carlos-barba-herrador.duckdns.org/proyecto-servidor.html#article",
-      "headline": "Infraestructura & Servidor Casero (24/7)",
-      "description": "Servidor casero 24/7 con Ubuntu Server, Docker Compose, Caddy y DuckDNS. Arquitectura, hardware, TLS automático y stack tecnológico explicados.",
-      "url": "https://portfolio-carlos-barba-herrador.duckdns.org/proyecto-servidor.html",
-      "mainEntityOfPage": {
-        "@type": "WebPage",
-        "@id": "https://portfolio-carlos-barba-herrador.duckdns.org/proyecto-servidor.html"
-      },
-      "inLanguage": "es-ES",
-      "dateModified": "2026-11-17",
-      "image": "https://portfolio-carlos-barba-herrador.duckdns.org/og-image.png",
-      "author": {
-        "@type": "Person",
-        "name": "Carlos Barba Herrador",
-        "url": "https://portfolio-carlos-barba-herrador.duckdns.org/",
-        "sameAs": [
-          "https://github.com/CarlosBarbaHerrador",
-          "https://www.linkedin.com/in/carlosbarbaherrador"
-        ]
-      },
-      "isPartOf": {
-        "@id": "https://portfolio-carlos-barba-herrador.duckdns.org/#website"
-      }
-    },
-    {
-      "@type": "BreadcrumbList",
-      "itemListElement": [
-        {
-          "@type": "ListItem",
-          "position": 1,
-          "name": "Inicio",
-          "item": "https://portfolio-carlos-barba-herrador.duckdns.org/"
-        },
-        {
-          "@type": "ListItem",
-          "position": 2,
-          "name": "Servidor Casero 24/7 con Docker y Caddy",
-          "item": "https://portfolio-carlos-barba-herrador.duckdns.org/proyecto-servidor.html"
-        }
-      ]
-    },
-    {
-      "@type": "WebSite",
-      "@id": "https://portfolio-carlos-barba-herrador.duckdns.org/#website",
-      "url": "https://portfolio-carlos-barba-herrador.duckdns.org/",
-      "name": "Carlos Barba Herrador",
-      "inLanguage": "es-ES",
-      "publisher": {
-        "@id": "https://portfolio-carlos-barba-herrador.duckdns.org/#person"
-      }
-    }
-  ]
+    "@context":  "https://schema.org",
+    "@graph":  [
+                   {
+                       "@type":  "TechArticle",
+                       "@id":  "https://portfolio-carlos-barba-herrador.duckdns.org/proyecto-servidor.html#article",
+                       "headline":  "Infraestructura \u0026 Servidor Casero (24/7)",
+                       "description":  "Servidor casero 24/7 sobre Ubuntu Server: 17 contenedores Docker, 7 dominios con TLS automático, proxy Caddy, monitorización, copias cifradas y recuperación automática.",
+                       "url":  "https://portfolio-carlos-barba-herrador.duckdns.org/proyecto-servidor.html",
+                       "mainEntityOfPage":  {
+                                                "@type":  "WebPage",
+                                                "@id":  "https://portfolio-carlos-barba-herrador.duckdns.org/proyecto-servidor.html"
+                                            },
+                       "inLanguage":  "es-ES",
+                       "dateModified":  "2026-11-26",
+                       "image":  "https://portfolio-carlos-barba-herrador.duckdns.org/og-image.png",
+                       "author":  {
+                                      "@type":  "Person",
+                                      "name":  "Carlos Barba Herrador",
+                                      "url":  "https://portfolio-carlos-barba-herrador.duckdns.org/",
+                                      "sameAs":  [
+                                                     "https://github.com/CarlosBarbaHerrador",
+                                                     "https://www.linkedin.com/in/carlosbarbaherrador"
+                                                 ]
+                                  },
+                       "isPartOf":  {
+                                        "@id":  "https://portfolio-carlos-barba-herrador.duckdns.org/#website"
+                                    }
+                   },
+                   {
+                       "@type":  "BreadcrumbList",
+                       "itemListElement":  [
+                                               {
+                                                   "@type":  "ListItem",
+                                                   "position":  1,
+                                                   "name":  "Inicio",
+                                                   "item":  "https://portfolio-carlos-barba-herrador.duckdns.org/"
+                                               },
+                                               {
+                                                   "@type":  "ListItem",
+                                                   "position":  2,
+                                                   "name":  "Servidor Casero 24/7 con Docker y Caddy",
+                                                   "item":  "https://portfolio-carlos-barba-herrador.duckdns.org/proyecto-servidor.html"
+                                               }
+                                           ]
+                   },
+                   {
+                       "@type":  "WebSite",
+                       "@id":  "https://portfolio-carlos-barba-herrador.duckdns.org/#website",
+                       "url":  "https://portfolio-carlos-barba-herrador.duckdns.org/",
+                       "name":  "Carlos Barba Herrador",
+                       "inLanguage":  "es-ES",
+                       "publisher":  {
+                                         "@id":  "https://portfolio-carlos-barba-herrador.duckdns.org/#person"
+                                     }
+                   }
+               ]
 }
     </script>
 </head>
@@ -103,7 +103,7 @@
     <header class="navbar">
         <div class="nav-container">
             <a href="index.html" class="logo">CB<span>.</span></a>
-            <nav aria-label="Navegación del proyecto">
+            <nav aria-label="NavegaciÃ³n del proyecto">
                 <ul class="nav-links">
                     <li><a href="index.html#projects"><i class="fas fa-arrow-left"></i> Volver a Proyectos</a></li>
                 </ul>
@@ -116,44 +116,63 @@
             <span class="badge">SysAdmin & DevOps</span>
             <h1>Infraestructura & Servidor Casero (24/7)</h1>
             <p class="hero-subtitle" style="font-size: 1.1rem; margin-bottom: 2rem;">
-                Plataforma de servidores autohospedada sobre hardware dedicado Lenovo ThinkCentre M710q, configurada para orquestar microservicios, bots de mensajería y aplicaciones web con alta disponibilidad.
+                Plataforma autohospedada sobre un Lenovo ThinkCentre M710q con Ubuntu Server: 17 contenedores, siete dominios con TLS automático, monitorización propia, copias verificadas y reparación automática de la configuración.
             </p>
 
             <div style="background: var(--bg-secondary); border: 1px solid var(--border); border-radius: 12px; padding: 2rem; margin-bottom: 2rem;">
-                <h3 style="color: #a5b4fc; margin-bottom: 1rem;"><i class="fas fa-server"></i> Arquitectura y Hardware</h3>
+                <h3 style="color: #a5b4fc; margin-bottom: 1rem;"><i class="fas fa-server"></i> Arquitectura y hardware</h3>
                 <ul style="color: var(--text-muted); line-height: 1.8; padding-left: 1.2rem;">
-                    <li><strong>Hardware Base:</strong> Lenovo ThinkCentre M710q equipada con procesador Intel Core i5-7400, 8 GB de memoria RAM DDR4 y almacenamiento SSD NVMe de 256 GB.</li>
-                    <li><strong>Sistema Operativo:</strong> Ubuntu Server configurado para gestión desatendida y despliegues optimizados en la ruta raíz <code>~/proyectos/</code>.</li>
-                    <li><strong>Orquestación de Contenedores:</strong> Gestión centralizada mediante Docker y Docker Compose con políticas de reinicio automático (<code>restart: unless-stopped</code>).</li>
-                    <li><strong>Redes y Seguridad Pública:</strong> Implementación de Caddy como proxy inverso de alto rendimiento y DuckDNS para resolución de DNS dinámico, gestionando certificados SSL/TLS automáticos (Let's Encrypt).</li>
+                    <li><strong>Hardware:</strong> Lenovo ThinkCentre M710q con Intel Core i5-7400, 16 GB de RAM DDR4 (ampliados desde 8 GB en noviembre de 2026) y SSD NVMe de 197 GB, con un 18 % ocupado.</li>
+                    <li><strong>Sistema operativo:</strong> Ubuntu Server con kernel 7.0, IP fija configurada por netplan y acceso por clave SSH, sin entorno gráfico.</li>
+                    <li><strong>Orquestación:</strong> Docker 29.1 y Docker Compose 2.40. Un compose raíz para los servicios principales y seis composes independientes para los proyectos que necesitan su propio ciclo de vida.</li>
+                    <li><strong>Política de arranque:</strong> reinicio automático en todos los servicios, healthchecks propios y dependencias declaradas entre contenedores.</li>
+                    <li><strong>Proxy y TLS:</strong> Caddy 2.11 como proxy inverso con certificados Let's Encrypt automáticos y DuckDNS para resolver la IP pública dinámica. Siete dominios publicados.</li>
+                    <li><strong>Almacenamiento externo:</strong> disco USB de 466 GB en ext4 para las copias y para los datos de la nube privada, montado por UUID en el arranque.</li>
                 </ul>
             </div>
-
             <div style="background: var(--bg-secondary); border: 1px solid var(--border); border-radius: 12px; padding: 2rem; margin-bottom: 2rem;">
-                <h3 style="color: #a5b4fc; margin-bottom: 1rem;"><i class="fas fa-lightbulb"></i> Retos y Soluciones</h3>
+                <h3 style="color: #a5b4fc; margin-bottom: 1rem;"><i class="fas fa-layer-group"></i> Organización y aislamiento</h3>
                 <ul style="color: var(--text-muted); line-height: 1.8; padding-left: 1.2rem;">
-                    <li><strong>Aislamiento entre servicios:</strong> Cada proyecto con su red, volumen y puerto, más tres compose independientes para que desplegar uno nunca afecte a los demás.</li>
-                    <li><strong>HTTPS sin abrir puertos a mano:</strong> El proxy gestiona los certificados y el DNS dinámico resuelve el dominio, con la configuración versionada como fuente de verdad.</li>
-                    <li><strong>Recuperación automática:</strong> Un guardián reinstala la configuración del proxy si se desvía y verifica los servicios cada cinco minutos.</li>
+                    <li><strong>Un proyecto, una carpeta:</strong> todo vive bajo ~/proyectos, clasificado en Server-rol, Server-casa, Webs e Infraestructura, con un README que explica la estructura.</li>
+                    <li><strong>Cero interferencias:</strong> cada servicio tiene su red, volumen, puerto y nombre de contenedor; desplegar uno nunca reinicia ni rompe otro.</li>
+                    <li><strong>Exposición mínima:</strong> solo el proxy y los servicios que lo necesitan escuchan fuera de la máquina; las APIs internas se publican únicamente en localhost.</li>
+                    <li><strong>Configuración como fuente de verdad:</strong> el Caddyfile vive en el repositorio y un instalador lo valida, hace copia, recarga y comprueba. El de /etc nunca se edita a mano.</li>
+                    <li><strong>Recuperación automática:</strong> si la configuración del proxy se desvía, el guardián la reinstala en menos de cinco minutos con dos órdenes privilegiadas acotadas.</li>
+                    <li><strong>Documentación viva:</strong> un AGENTS.md mantiene el mapa de servicios, puertos, rutas y trampas conocido por cualquier persona o IA que trabaje en el servidor.</li>
                 </ul>
             </div>
-
+            <div style="background: var(--bg-secondary); border: 1px solid var(--border); border-radius: 12px; padding: 2rem; margin-bottom: 2rem;">
+                <h3 style="color: #a5b4fc; margin-bottom: 1rem;"><i class="fas fa-box-archive"></i> Copias y continuidad</h3>
+                <ul style="color: var(--text-muted); line-height: 1.8; padding-left: 1.2rem;">
+                    <li><strong>Copia diaria:</strong> tar de ~/proyectos y del guardián al USB, unos 14 MB y 320 entradas, con retención de 7 días.</li>
+                    <li><strong>Copias de las que fiarse:</strong> el script aborta si el disco no está montado y rechaza cualquier .env, token o clave dentro del archivo.</li>
+                    <li><strong>Copia semanal cifrada:</strong> 7z con AES-256 y nombres de fichero cifrados, hash SHA-256 y verificación de contenido; retención de 26 semanales y 12 mensuales.</li>
+                    <li><strong>Restauración probada:</strong> el script de recuperación del mapa borra, reinyecta y compara conteos antes de darla por buena.</li>
+                    <li><strong>Volumen real:</strong> la última copia completa ocupó 9,8 GB e incluyó el mundo de Minecraft, los .env y los volúmenes de datos.</li>
+                </ul>
+            </div>
             <div style="background: var(--bg-secondary); border: 1px solid var(--border); border-radius: 12px; padding: 2rem; margin-bottom: 2rem;">
                 <h3 style="color: #a5b4fc; margin-bottom: 1rem;"><i class="fas fa-chart-line"></i> Resultados</h3>
                 <ul style="color: var(--text-muted); line-height: 1.8; padding-left: 1.2rem;">
-                    <li><strong>Once servicios en marcha:</strong> Todo el stack convive en siete gigabytes de memoria con monitorización propia de hardware y contenedores.</li>
-                    <li><strong>Seis dominios con TLS automático:</strong> Los cuatro principales se comprueban periódicamente por HTTP.</li>
-                    <li><strong>Copias semanales cifradas:</strong> Ciento ocho megabytes comprimidos, con hash y verificación de contenido antes de darlo por bueno.</li>
+                    <li><strong>17 contenedores</strong> desplegados y arranque automático de los servicios permanentes.</li>
+                    <li><strong>Siete dominios</strong> con HTTPS automático y comprobación periódica de los cinco principales.</li>
+                    <li><strong>Servicios verificados:</strong> cada despliegue termina con curl al puerto, comprobación del healthcheck y revisión de logs.</li>
+                    <li><strong>Un solo equipo:</strong> web, bots, nube privada, Minecraft, simulador y monitorización conviven en un mini PC de sobremesa.</li>
                 </ul>
             </div>
-
             <div style="background: var(--bg-secondary); border: 1px solid var(--border); border-radius: 12px; padding: 2rem;">
-                <h3 style="color: #a5b4fc; margin-bottom: 1rem;"><i class="fas fa-tools"></i> Stack Tecnológico</h3>
+                <h3 style="color: #a5b4fc; margin-bottom: 1rem;"><i class="fas fa-tools"></i> Stack TecnolÃ³gico</h3>
                 <div class="tags" style="display: flex; gap: 0.5rem; flex-wrap: wrap;">
                     <span style="background: #1e293b; padding: 0.4rem 0.8rem; border-radius: 6px; border: 1px solid var(--border);">Ubuntu Server</span>
-                    <span style="background: #1e293b; padding: 0.4rem 0.8rem; border-radius: 6px; border: 1px solid var(--border);">Docker & Docker Compose</span>
-                    <span style="background: #1e293b; padding: 0.4rem 0.8rem; border-radius: 6px; border: 1px solid var(--border);">Caddy Web Server</span>
+                    <span style="background: #1e293b; padding: 0.4rem 0.8rem; border-radius: 6px; border: 1px solid var(--border);">Docker</span>
+                    <span style="background: #1e293b; padding: 0.4rem 0.8rem; border-radius: 6px; border: 1px solid var(--border);">Docker Compose</span>
+                    <span style="background: #1e293b; padding: 0.4rem 0.8rem; border-radius: 6px; border: 1px solid var(--border);">Caddy</span>
                     <span style="background: #1e293b; padding: 0.4rem 0.8rem; border-radius: 6px; border: 1px solid var(--border);">DuckDNS</span>
+                    <span style="background: #1e293b; padding: 0.4rem 0.8rem; border-radius: 6px; border: 1px solid var(--border);">Let's Encrypt</span>
+                    <span style="background: #1e293b; padding: 0.4rem 0.8rem; border-radius: 6px; border: 1px solid var(--border);">systemd</span>
+                    <span style="background: #1e293b; padding: 0.4rem 0.8rem; border-radius: 6px; border: 1px solid var(--border);">Bash</span>
+                    <span style="background: #1e293b; padding: 0.4rem 0.8rem; border-radius: 6px; border: 1px solid var(--border);">Netplan</span>
+                    <span style="background: #1e293b; padding: 0.4rem 0.8rem; border-radius: 6px; border: 1px solid var(--border);">7-Zip</span>
                 </div>
             </div>
         </div>

@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Servidor de Minecraft NeoForge con 136 Mods | Carlos Barba Herrador</title>
+    <meta name="description" content="Servidor de Minecraft 1.21.1 con NeoForge y 136 mods: ajuste de memoria, diagnóstico de OOM del cgroup, límites de distancia y 20.000 TPS estables.">
+    <meta name="author" content="Carlos Barba Herrador">
+    <meta name="robots" content="index, follow, max-image-preview:large">
+    <meta name="theme-color" content="#0b0f19">
+    <meta name="geo.region" content="ES-GR">
+    <meta name="geo.placename" content="Granada">
+    <meta property="profile:first_name" content="Carlos">
+    <meta property="profile:last_name" content="Barba Herrador">
+    <link rel="me" href="https://github.com/CarlosBarbaHerrador">
+    <link rel="me" href="https://www.linkedin.com/in/carlosbarbaherrador">
+    <link rel="canonical" href="https://portfolio-carlos-barba-herrador.duckdns.org/proyecto-minecraft.html">
+    <!-- Open Graph -->
+    <meta property="og:site_name" content="Carlos Barba Herrador">
+    <meta property="og:locale" content="es_ES">
+    <meta property="og:type" content="article">
+    <meta property="og:title" content="Servidor de Minecraft NeoForge con 136 Mods | Carlos Barba Herrador">
+    <meta property="og:description" content="Servidor de Minecraft 1.21.1 con NeoForge y 136 mods: ajuste de memoria, diagnóstico de OOM del cgroup, límites de distancia y 20.000 TPS estables.">
+    <meta property="og:url" content="https://portfolio-carlos-barba-herrador.duckdns.org/proyecto-minecraft.html">
+    <meta property="og:image" content="https://portfolio-carlos-barba-herrador.duckdns.org/og-image.png">
+    <meta property="og:image:type" content="image/png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Carlos Barba Herrador, tÃ©cnico de sistemas y DevOps en Granada">
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Servidor de Minecraft NeoForge con 136 Mods | Carlos Barba Herrador">
+    <meta name="twitter:description" content="Servidor de Minecraft 1.21.1 con NeoForge y 136 mods: ajuste de memoria, diagnóstico de OOM del cgroup, límites de distancia y 20.000 TPS estables.">
+    <meta name="twitter:image" content="https://portfolio-carlos-barba-herrador.duckdns.org/og-image.png">
+    <!-- Estilos -->
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="stylesheet" href="styles.css">
+    <script src="i18n.js?v=3"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="icon" type="image/png" href="favicon.png">
+    <script type="application/ld+json">
+{
+    "@context":  "https://schema.org",
+    "@graph":  [
+                   {
+                       "@type":  "TechArticle",
+                       "@id":  "https://portfolio-carlos-barba-herrador.duckdns.org/proyecto-minecraft.html#article",
+                       "headline":  "Servidor de Minecraft con 136 Mods",
+                       "description":  "Servidor de Minecraft 1.21.1 con NeoForge y 136 mods: ajuste de memoria, diagnóstico de OOM del cgroup, límites de distancia y 20.000 TPS estables.",
+                       "url":  "https://portfolio-carlos-barba-herrador.duckdns.org/proyecto-minecraft.html",
+                       "mainEntityOfPage":  {
+                                                "@type":  "WebPage",
+                                                "@id":  "https://portfolio-carlos-barba-herrador.duckdns.org/proyecto-minecraft.html"
+                                            },
+                       "inLanguage":  "es-ES",
+                       "dateModified":  "2026-11-26",
+                       "image":  "https://portfolio-carlos-barba-herrador.duckdns.org/og-image.png",
+                       "author":  {
+                                      "@type":  "Person",
+                                      "name":  "Carlos Barba Herrador",
+                                      "url":  "https://portfolio-carlos-barba-herrador.duckdns.org/",
+                                      "sameAs":  [
+                                                     "https://github.com/CarlosBarbaHerrador",
+                                                     "https://www.linkedin.com/in/carlosbarbaherrador"
+                                                 ]
+                                  },
+                       "isPartOf":  {
+                                        "@id":  "https://portfolio-carlos-barba-herrador.duckdns.org/#website"
+                                    }
+                   },
+                   {
+                       "@type":  "BreadcrumbList",
+                       "itemListElement":  [
+                                               {
+                                                   "@type":  "ListItem",
+                                                   "position":  1,
+                                                   "name":  "Inicio",
+                                                   "item":  "https://portfolio-carlos-barba-herrador.duckdns.org/"
+                                               },
+                                               {
+                                                   "@type":  "ListItem",
+                                                   "position":  2,
+                                                   "name":  "Servidor de Minecraft con NeoForge",
+                                                   "item":  "https://portfolio-carlos-barba-herrador.duckdns.org/proyecto-minecraft.html"
+                                               }
+                                           ]
+                   },
+                   {
+                       "@type":  "WebSite",
+                       "@id":  "https://portfolio-carlos-barba-herrador.duckdns.org/#website",
+                       "url":  "https://portfolio-carlos-barba-herrador.duckdns.org/",
+                       "name":  "Carlos Barba Herrador",
+                       "inLanguage":  "es-ES",
+                       "publisher":  {
+                                         "@id":  "https://portfolio-carlos-barba-herrador.duckdns.org/#person"
+                                     }
+                   }
+               ]
+}
+    </script>
+</head>
+<body>
+    <header class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">CB<span>.</span></a>
+            <nav aria-label="NavegaciÃ³n del proyecto">
+                <ul class="nav-links">
+                    <li><a href="index.html#projects"><i class="fas fa-arrow-left"></i> Volver a Proyectos</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="section" style="padding-top: 8rem;">
+        <div class="container" style="max-width: 800px;">
+            <span class="badge">Game server | NeoForge</span>
+            <h1>Servidor de Minecraft con 136 Mods</h1>
+            <p class="hero-subtitle" style="font-size: 1.1rem; margin-bottom: 2rem;">
+                Servidor de Minecraft Java con el pack HTTYA: NeoForge 21.1.267 sobre 1.21.1, 136 mods y 297 configuraciones, ajustado para mantener 20.000 TPS en un equipo de 16 GB compartido con otros diecisiete contenedores.
+            </p>
+
+            <div style="background: var(--bg-secondary); border: 1px solid var(--border); border-radius: 12px; padding: 2rem; margin-bottom: 2rem;">
+                <h3 style="color: #a5b4fc; margin-bottom: 1rem;"><i class="fas fa-cubes"></i> Arquitectura</h3>
+                <ul style="color: var(--text-muted); line-height: 1.8; padding-left: 1.2rem;">
+                    <li><strong>Motor:</strong> NeoForge 21.1.267 sobre Minecraft 1.21.1, con las reglas y el protocolo oficiales.</li>
+                    <li><strong>Modpack:</strong> 136 mods (407 MB) y 297 configuraciones, con mundos que usan Terralith, Continents, Nullscape, Aether y Deeper Darker.</li>
+                    <li><strong>Contenedor:</strong> imagen itzg/minecraft-server:java21 con el servidor y el runner en el mismo volumen de datos.</li>
+                    <li><strong>Memoria:</strong> heap de 9 GB con flags de Aikar y un límite de 13 GB para el contenedor, que deja margen al off-heap de Java.</li>
+                    <li><strong>Mundo persistente:</strong> el directorio data se monta desde el host, de modo que reconstruir la imagen no toca el mundo.</li>
+                    <li><strong>Acceso:</strong> online-mode, lista blanca de dos jugadores y un máximo de cinco, con RCON interno para administración.</li>
+                </ul>
+            </div>
+            <div style="background: var(--bg-secondary); border: 1px solid var(--border); border-radius: 12px; padding: 2rem; margin-bottom: 2rem;">
+                <h3 style="color: #a5b4fc; margin-bottom: 1rem;"><i class="fas fa-gauge-high"></i> Rendimiento y ajuste</h3>
+                <ul style="color: var(--text-muted); line-height: 1.8; padding-left: 1.2rem;">
+                    <li><strong>20.000 TPS sostenidos</strong> en los cinco mundos, con un tick de aproximadamente un milisegundo.</li>
+                    <li><strong>Arranque:</strong> servidor sano en 54 segundos con el pack completo.</li>
+                    <li><strong>Consumo:</strong> 10,15 GiB de los 13 GiB del contenedor (78 %) y unos 4,3 GB libres en el host.</li>
+                    <li><strong>Distancia recortada:</strong> view-distance 6 y simulation-distance 4; con 8 y 6 el servidor se ahogaba al explorar.</li>
+                    <li><strong>Distant Horizons limitado por configuración:</strong> generación bajo demanda reducida y actualizaciones en tiempo real desactivadas, sin quitar el mod para no romper la lista del cliente.</li>
+                    <li><strong>Flags de JVM:</strong> Aikar para recolector, regiones y pausas, con heap fijo para evitar reasignaciones.</li>
+                </ul>
+            </div>
+            <div style="background: var(--bg-secondary); border: 1px solid var(--border); border-radius: 12px; padding: 2rem; margin-bottom: 2rem;">
+                <h3 style="color: #a5b4fc; margin-bottom: 1rem;"><i class="fas fa-bug"></i> El problema que costó encontrar</h3>
+                <ul style="color: var(--text-muted); line-height: 1.8; padding-left: 1.2rem;">
+                    <li><strong>Síntoma:</strong> el servidor caía sin crash de Java, el contenedor se reiniciaba solo y Docker informaba de una salida limpia.</li>
+                    <li><strong>Diagnóstico:</strong> el kernel mataba el proceso hijo de Java por falta de memoria del cgroup, no al proceso principal del contenedor.</li>
+                    <li><strong>Por qué engaña:</strong> la inspección del contenedor daba OOMKilled falso y código de salida cero; el log de Java simplemente se cortaba.</li>
+                    <li><strong>Prueba:</strong> el registro del kernel mostraba el proceso java con 13,59 GB frente a un límite de 13,96 GB.</li>
+                    <li><strong>Solución:</strong> bajar el heap de 11 a 9 GB y mantener el límite del contenedor, lo que dejó margen para metaspace, buffers e hilos.</li>
+                    <li><strong>Lección:</strong> en contenedores, el OOM del cgroup no siempre aparece donde uno lo busca.</li>
+                </ul>
+            </div>
+            <div style="background: var(--bg-secondary); border: 1px solid var(--border); border-radius: 12px; padding: 2rem; margin-bottom: 2rem;">
+                <h3 style="color: #a5b4fc; margin-bottom: 1rem;"><i class="fas fa-chart-line"></i> Resultados</h3>
+                <ul style="color: var(--text-muted); line-height: 1.8; padding-left: 1.2rem;">
+                    <li><strong>Estable:</strong> 20.000 TPS y cero swap tras el ajuste, con el servidor accesible por dominio público.</li>
+                    <li><strong>Verificado por fuera:</strong> estado en línea, versión 1.21.1 y 0 de 5 jugadores comprobados con servicios externos de consulta.</li>
+                    <li><strong>Reproducible:</strong> script propio que vuelve a descargar los 136 mods desde CurseForge si hay que reconstruir el pack.</li>
+                    <li><strong>Documentado:</strong> las trampas del pack (mods solo de cliente, versiones distintas) quedaron escritas para no repetirlas.</li>
+                </ul>
+            </div>
+            <div style="background: var(--bg-secondary); border: 1px solid var(--border); border-radius: 12px; padding: 2rem;">
+                <h3 style="color: #a5b4fc; margin-bottom: 1rem;"><i class="fas fa-tools"></i> Stack TecnolÃ³gico</h3>
+                <div class="tags" style="display: flex; gap: 0.5rem; flex-wrap: wrap;">
+                    <span style="background: #1e293b; padding: 0.4rem 0.8rem; border-radius: 6px; border: 1px solid var(--border);">NeoForge</span>
+                    <span style="background: #1e293b; padding: 0.4rem 0.8rem; border-radius: 6px; border: 1px solid var(--border);">Minecraft 1.21.1</span>
+                    <span style="background: #1e293b; padding: 0.4rem 0.8rem; border-radius: 6px; border: 1px solid var(--border);">Java 21</span>
+                    <span style="background: #1e293b; padding: 0.4rem 0.8rem; border-radius: 6px; border: 1px solid var(--border);">Docker</span>
+                    <span style="background: #1e293b; padding: 0.4rem 0.8rem; border-radius: 6px; border: 1px solid var(--border);">Aikar Flags</span>
+                    <span style="background: #1e293b; padding: 0.4rem 0.8rem; border-radius: 6px; border: 1px solid var(--border);">RCON</span>
+                    <span style="background: #1e293b; padding: 0.4rem 0.8rem; border-radius: 6px; border: 1px solid var(--border);">Bash</span>
+                    <span style="background: #1e293b; padding: 0.4rem 0.8rem; border-radius: 6px; border: 1px solid var(--border);">CurseForge API</span>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container footer-content">
+            <p>&copy; 2026 Carlos Barba Herrador &middot; <a href="https://github.com/CarlosBarbaHerrador" target="_blank" rel="me noopener noreferrer">GitHub</a> &middot; <a href="https://www.linkedin.com/in/carlosbarbaherrador" target="_blank" rel="me noopener noreferrer">LinkedIn</a> &middot; <a href="index.html">Portfolio</a></p>
+        </div>
+    </footer>
+</body>
+</html>

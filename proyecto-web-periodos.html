@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gestor de Invocaciones con Node.js y Express | Carlos Barba Herrador</title>
+    <meta name="description" content="Aplicación web para una campaña de rol: calcula la capacidad de invocación, gestiona nigromantes y no muertos, con API REST en Node.js y Express y frontend sin build.">
+    <meta name="author" content="Carlos Barba Herrador">
+    <meta name="robots" content="index, follow, max-image-preview:large">
+    <meta name="theme-color" content="#0b0f19">
+    <meta name="geo.region" content="ES-GR">
+    <meta name="geo.placename" content="Granada">
+    <meta property="profile:first_name" content="Carlos">
+    <meta property="profile:last_name" content="Barba Herrador">
+    <link rel="me" href="https://github.com/CarlosBarbaHerrador">
+    <link rel="me" href="https://www.linkedin.com/in/carlosbarbaherrador">
+    <link rel="canonical" href="https://portfolio-carlos-barba-herrador.duckdns.org/proyecto-web-periodos.html">
+    <!-- Open Graph -->
+    <meta property="og:site_name" content="Carlos Barba Herrador">
+    <meta property="og:locale" content="es_ES">
+    <meta property="og:type" content="article">
+    <meta property="og:title" content="Gestor de Invocaciones con Node.js y Express | Carlos Barba Herrador">
+    <meta property="og:description" content="Aplicación web para una campaña de rol: calcula la capacidad de invocación, gestiona nigromantes y no muertos, con API REST en Node.js y Express y frontend sin build.">
+    <meta property="og:url" content="https://portfolio-carlos-barba-herrador.duckdns.org/proyecto-web-periodos.html">
+    <meta property="og:image" content="https://portfolio-carlos-barba-herrador.duckdns.org/og-image.png">
+    <meta property="og:image:type" content="image/png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Carlos Barba Herrador, tÃ©cnico de sistemas y DevOps en Granada">
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Gestor de Invocaciones con Node.js y Express | Carlos Barba Herrador">
+    <meta name="twitter:description" content="Aplicación web para una campaña de rol: calcula la capacidad de invocación, gestiona nigromantes y no muertos, con API REST en Node.js y Express y frontend sin build.">
+    <meta name="twitter:image" content="https://portfolio-carlos-barba-herrador.duckdns.org/og-image.png">
+    <!-- Estilos -->
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="stylesheet" href="styles.css">
+    <script src="i18n.js?v=3"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="icon" type="image/png" href="favicon.png">
+    <script type="application/ld+json">
+{
+    "@context":  "https://schema.org",
+    "@graph":  [
+                   {
+                       "@type":  "TechArticle",
+                       "@id":  "https://portfolio-carlos-barba-herrador.duckdns.org/proyecto-web-periodos.html#article",
+                       "headline":  "Gestor de Invocaciones de Nigromancia",
+                       "description":  "Aplicación web para una campaña de rol: calcula la capacidad de invocación, gestiona nigromantes y no muertos, con API REST en Node.js y Express y frontend sin build.",
+                       "url":  "https://portfolio-carlos-barba-herrador.duckdns.org/proyecto-web-periodos.html",
+                       "mainEntityOfPage":  {
+                                                "@type":  "WebPage",
+                                                "@id":  "https://portfolio-carlos-barba-herrador.duckdns.org/proyecto-web-periodos.html"
+                                            },
+                       "inLanguage":  "es-ES",
+                       "dateModified":  "2026-11-26",
+                       "image":  "https://portfolio-carlos-barba-herrador.duckdns.org/og-image.png",
+                       "author":  {
+                                      "@type":  "Person",
+                                      "name":  "Carlos Barba Herrador",
+                                      "url":  "https://portfolio-carlos-barba-herrador.duckdns.org/",
+                                      "sameAs":  [
+                                                     "https://github.com/CarlosBarbaHerrador",
+                                                     "https://www.linkedin.com/in/carlosbarbaherrador"
+                                                 ]
+                                  },
+                       "isPartOf":  {
+                                        "@id":  "https://portfolio-carlos-barba-herrador.duckdns.org/#website"
+                                    }
+                   },
+                   {
+                       "@type":  "BreadcrumbList",
+                       "itemListElement":  [
+                                               {
+                                                   "@type":  "ListItem",
+                                                   "position":  1,
+                                                   "name":  "Inicio",
+                                                   "item":  "https://portfolio-carlos-barba-herrador.duckdns.org/"
+                                               },
+                                               {
+                                                   "@type":  "ListItem",
+                                                   "position":  2,
+                                                   "name":  "Gestor de Invocaciones de Nigromancia",
+                                                   "item":  "https://portfolio-carlos-barba-herrador.duckdns.org/proyecto-web-periodos.html"
+                                               }
+                                           ]
+                   },
+                   {
+                       "@type":  "WebSite",
+                       "@id":  "https://portfolio-carlos-barba-herrador.duckdns.org/#website",
+                       "url":  "https://portfolio-carlos-barba-herrador.duckdns.org/",
+                       "name":  "Carlos Barba Herrador",
+                       "inLanguage":  "es-ES",
+                       "publisher":  {
+                                         "@id":  "https://portfolio-carlos-barba-herrador.duckdns.org/#person"
+                                     }
+                   }
+               ]
+}
+    </script>
+</head>
+<body>
+    <header class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">CB<span>.</span></a>
+            <nav aria-label="NavegaciÃ³n del proyecto">
+                <ul class="nav-links">
+                    <li><a href="index.html#projects"><i class="fas fa-arrow-left"></i> Volver a Proyectos</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="section" style="padding-top: 8rem;">
+        <div class="container" style="max-width: 800px;">
+            <span class="badge">Node.js & Express</span>
+            <h1>Gestor de Invocaciones de Nigromancia</h1>
+            <p class="hero-subtitle" style="font-size: 1.1rem; margin-bottom: 2rem;">
+                Herramienta web para la campaña de rol: calcula cuántos no muertos puede mantener cada nigromante, reparte la capacidad entre hechizos y permite añadir unidades en bloque, con persistencia en JSON.
+            </p>
+
+            <div style="background: var(--bg-secondary); border: 1px solid var(--border); border-radius: 12px; padding: 2rem; margin-bottom: 2rem;">
+                <h3 style="color: #a5b4fc; margin-bottom: 1rem;"><i class="fas fa-wand-sparkles"></i> Qué resuelve</h3>
+                <ul style="color: var(--text-muted); line-height: 1.8; padding-left: 1.2rem;">
+                    <li><strong>Capacidad de invocación:</strong> suma los niveles de los nigromantes y calcula cuántos no muertos caben, distinguiendo entre Animar no muertos e Incubar Muerte.</li>
+                    <li><strong>Gestión de nigromantes:</strong> alta, edición y borrado con su nivel y sus datos de campaña.</li>
+                    <li><strong>Gestión de no muertos:</strong> alta individual y carga en bloque pegando una lista, una unidad por línea.</li>
+                    <li><strong>Reparto automático:</strong> muestra huecos libres, máximo disponible y total general para saber de un vistazo si la mesa se pasa de capacidad.</li>
+                    <li><strong>Categorías:</strong> cuerpo a cuerpo, a distancia y casters, con el hechizo asignado a cada unidad.</li>
+                </ul>
+            </div>
+            <div style="background: var(--bg-secondary); border: 1px solid var(--border); border-radius: 12px; padding: 2rem; margin-bottom: 2rem;">
+                <h3 style="color: #a5b4fc; margin-bottom: 1rem;"><i class="fas fa-code"></i> Arquitectura</h3>
+                <ul style="color: var(--text-muted); line-height: 1.8; padding-left: 1.2rem;">
+                    <li><strong>Backend:</strong> Node.js 20 con Express 4 y un único server.js de unos 5 KB; API REST para leer y modificar el estado.</li>
+                    <li><strong>Endpoints:</strong> consulta general, CRUD de nigromantes, alta individual y masiva de no muertos y borrado por identificador.</li>
+                    <li><strong>Persistencia:</strong> data.json montado como volumen, de modo que reconstruir la imagen conserva los datos de la campaña.</li>
+                    <li><strong>Frontend sin build:</strong> un solo index.html con CSS y JavaScript en línea, sin framework ni paso de compilación.</li>
+                    <li><strong>Interfaz:</strong> dos columnas, modales flotantes y secciones plegables generadas por JavaScript a partir de los datos.</li>
+                    <li><strong>Saneamiento:</strong> al arrancar y en cada guardado se deduplican nombres, se corrigen categorías vacías y se fuerza el hechizo según el nombre de la unidad.</li>
+                </ul>
+            </div>
+            <div style="background: var(--bg-secondary); border: 1px solid var(--border); border-radius: 12px; padding: 2rem; margin-bottom: 2rem;">
+                <h3 style="color: #a5b4fc; margin-bottom: 1rem;"><i class="fas fa-lightbulb"></i> Retos y soluciones</h3>
+                <ul style="color: var(--text-muted); line-height: 1.8; padding-left: 1.2rem;">
+                    <li><strong>Cálculo en el cliente:</strong> la capacidad se recalcula en el navegador para que la interfaz responda al instante sin ida y vuelta al servidor.</li>
+                    <li><strong>Datos sucios:</strong> la carga en bloque permitía duplicados y categorías vacías; el saneamiento los corrige sin pedir al usuario que limpie la lista.</li>
+                    <li><strong>Fichero compartido:</strong> el contenedor escribe el JSON como root, así que las ediciones desde el host exigen permisos elevados; quedó documentado.</li>
+                    <li><strong>Reparto voraz:</strong> el orden del array influye en qué unidad entra primero; se asumió como regla de la mesa y se explicó en la interfaz.</li>
+                    <li><strong>Sin paso de compilación:</strong> editar la interfaz es abrir el HTML y recargar, lo que hace el mantenimiento trivial.</li>
+                </ul>
+            </div>
+            <div style="background: var(--bg-secondary); border: 1px solid var(--border); border-radius: 12px; padding: 2rem; margin-bottom: 2rem;">
+                <h3 style="color: #a5b4fc; margin-bottom: 1rem;"><i class="fas fa-chart-line"></i> Resultados</h3>
+                <ul style="color: var(--text-muted); line-height: 1.8; padding-left: 1.2rem;">
+                    <li><strong>En uso real:</strong> la campaña gestiona seis nigromantes y veintiún no muertos desde la web.</li>
+                    <li><strong>Publicada con HTTPS</strong> y verificada con respuesta 200 tras cada despliegue.</li>
+                    <li><strong>Sin build ni dependencias de frontend:</strong> una sola imagen de Node y un volumen de datos.</li>
+                    <li><strong>Mantenimiento mínimo:</strong> el backend son unas decenas de líneas y toda la lógica de presentación vive en el navegador.</li>
+                </ul>
+            </div>
+            <div style="background: var(--bg-secondary); border: 1px solid var(--border); border-radius: 12px; padding: 2rem;">
+                <h3 style="color: #a5b4fc; margin-bottom: 1rem;"><i class="fas fa-tools"></i> Stack TecnolÃ³gico</h3>
+                <div class="tags" style="display: flex; gap: 0.5rem; flex-wrap: wrap;">
+                    <span style="background: #1e293b; padding: 0.4rem 0.8rem; border-radius: 6px; border: 1px solid var(--border);">Node.js</span>
+                    <span style="background: #1e293b; padding: 0.4rem 0.8rem; border-radius: 6px; border: 1px solid var(--border);">Express</span>
+                    <span style="background: #1e293b; padding: 0.4rem 0.8rem; border-radius: 6px; border: 1px solid var(--border);">JavaScript</span>
+                    <span style="background: #1e293b; padding: 0.4rem 0.8rem; border-radius: 6px; border: 1px solid var(--border);">HTML5</span>
+                    <span style="background: #1e293b; padding: 0.4rem 0.8rem; border-radius: 6px; border: 1px solid var(--border);">CSS3</span>
+                    <span style="background: #1e293b; padding: 0.4rem 0.8rem; border-radius: 6px; border: 1px solid var(--border);">Docker</span>
+                    <span style="background: #1e293b; padding: 0.4rem 0.8rem; border-radius: 6px; border: 1px solid var(--border);">Caddy</span>
+                    <span style="background: #1e293b; padding: 0.4rem 0.8rem; border-radius: 6px; border: 1px solid var(--border);">JSON</span>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container footer-content">
+            <p>&copy; 2026 Carlos Barba Herrador &middot; <a href="https://github.com/CarlosBarbaHerrador" target="_blank" rel="me noopener noreferrer">GitHub</a> &middot; <a href="https://www.linkedin.com/in/carlosbarbaherrador" target="_blank" rel="me noopener noreferrer">LinkedIn</a> &middot; <a href="index.html">Portfolio</a></p>
+        </div>
+    </footer>
+</body>
+</html>

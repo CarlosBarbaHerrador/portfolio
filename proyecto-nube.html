@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nube Privada con Seafile CE, MariaDB y Redis | Carlos Barba Herrador</title>
+    <meta name="description" content="Nube privada tipo Drive con Seafile CE 14, MariaDB y Redis: sincronización, cuotas, HTTPS automático y datos alojados en un disco externo del propio servidor.">
+    <meta name="author" content="Carlos Barba Herrador">
+    <meta name="robots" content="index, follow, max-image-preview:large">
+    <meta name="theme-color" content="#0b0f19">
+    <meta name="geo.region" content="ES-GR">
+    <meta name="geo.placename" content="Granada">
+    <meta property="profile:first_name" content="Carlos">
+    <meta property="profile:last_name" content="Barba Herrador">
+    <link rel="me" href="https://github.com/CarlosBarbaHerrador">
+    <link rel="me" href="https://www.linkedin.com/in/carlosbarbaherrador">
+    <link rel="canonical" href="https://portfolio-carlos-barba-herrador.duckdns.org/proyecto-nube.html">
+    <!-- Open Graph -->
+    <meta property="og:site_name" content="Carlos Barba Herrador">
+    <meta property="og:locale" content="es_ES">
+    <meta property="og:type" content="article">
+    <meta property="og:title" content="Nube Privada con Seafile CE, MariaDB y Redis | Carlos Barba Herrador">
+    <meta property="og:description" content="Nube privada tipo Drive con Seafile CE 14, MariaDB y Redis: sincronización, cuotas, HTTPS automático y datos alojados en un disco externo del propio servidor.">
+    <meta property="og:url" content="https://portfolio-carlos-barba-herrador.duckdns.org/proyecto-nube.html">
+    <meta property="og:image" content="https://portfolio-carlos-barba-herrador.duckdns.org/og-image.png">
+    <meta property="og:image:type" content="image/png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Carlos Barba Herrador, tÃ©cnico de sistemas y DevOps en Granada">
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Nube Privada con Seafile CE, MariaDB y Redis | Carlos Barba Herrador">
+    <meta name="twitter:description" content="Nube privada tipo Drive con Seafile CE 14, MariaDB y Redis: sincronización, cuotas, HTTPS automático y datos alojados en un disco externo del propio servidor.">
+    <meta name="twitter:image" content="https://portfolio-carlos-barba-herrador.duckdns.org/og-image.png">
+    <!-- Estilos -->
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="stylesheet" href="styles.css">
+    <script src="i18n.js?v=3"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="icon" type="image/png" href="favicon.png">
+    <script type="application/ld+json">
+{
+    "@context":  "https://schema.org",
+    "@graph":  [
+                   {
+                       "@type":  "TechArticle",
+                       "@id":  "https://portfolio-carlos-barba-herrador.duckdns.org/proyecto-nube.html#article",
+                       "headline":  "Nube Privada con Seafile",
+                       "description":  "Nube privada tipo Drive con Seafile CE 14, MariaDB y Redis: sincronización, cuotas, HTTPS automático y datos alojados en un disco externo del propio servidor.",
+                       "url":  "https://portfolio-carlos-barba-herrador.duckdns.org/proyecto-nube.html",
+                       "mainEntityOfPage":  {
+                                                "@type":  "WebPage",
+                                                "@id":  "https://portfolio-carlos-barba-herrador.duckdns.org/proyecto-nube.html"
+                                            },
+                       "inLanguage":  "es-ES",
+                       "dateModified":  "2026-11-26",
+                       "image":  "https://portfolio-carlos-barba-herrador.duckdns.org/og-image.png",
+                       "author":  {
+                                      "@type":  "Person",
+                                      "name":  "Carlos Barba Herrador",
+                                      "url":  "https://portfolio-carlos-barba-herrador.duckdns.org/",
+                                      "sameAs":  [
+                                                     "https://github.com/CarlosBarbaHerrador",
+                                                     "https://www.linkedin.com/in/carlosbarbaherrador"
+                                                 ]
+                                  },
+                       "isPartOf":  {
+                                        "@id":  "https://portfolio-carlos-barba-herrador.duckdns.org/#website"
+                                    }
+                   },
+                   {
+                       "@type":  "BreadcrumbList",
+                       "itemListElement":  [
+                                               {
+                                                   "@type":  "ListItem",
+                                                   "position":  1,
+                                                   "name":  "Inicio",
+                                                   "item":  "https://portfolio-carlos-barba-herrador.duckdns.org/"
+                                               },
+                                               {
+                                                   "@type":  "ListItem",
+                                                   "position":  2,
+                                                   "name":  "Nube Privada con Seafile",
+                                                   "item":  "https://portfolio-carlos-barba-herrador.duckdns.org/proyecto-nube.html"
+                                               }
+                                           ]
+                   },
+                   {
+                       "@type":  "WebSite",
+                       "@id":  "https://portfolio-carlos-barba-herrador.duckdns.org/#website",
+                       "url":  "https://portfolio-carlos-barba-herrador.duckdns.org/",
+                       "name":  "Carlos Barba Herrador",
+                       "inLanguage":  "es-ES",
+                       "publisher":  {
+                                         "@id":  "https://portfolio-carlos-barba-herrador.duckdns.org/#person"
+                                     }
+                   }
+               ]
+}
+    </script>
+</head>
+<body>
+    <header class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">CB<span>.</span></a>
+            <nav aria-label="NavegaciÃ³n del proyecto">
+                <ul class="nav-links">
+                    <li><a href="index.html#projects"><i class="fas fa-arrow-left"></i> Volver a Proyectos</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="section" style="padding-top: 8rem;">
+        <div class="container" style="max-width: 800px;">
+            <span class="badge">Self-hosted | Seafile CE</span>
+            <h1>Nube Privada con Seafile</h1>
+            <p class="hero-subtitle" style="font-size: 1.1rem; margin-bottom: 2rem;">
+                Alternativa autoalojada a los servicios de almacenamiento en la nube: sincronización de ficheros, bibliotecas compartidas y cuotas por usuario, con los datos bajo control y publicada por HTTPS.
+            </p>
+
+            <div style="background: var(--bg-secondary); border: 1px solid var(--border); border-radius: 12px; padding: 2rem; margin-bottom: 2rem;">
+                <h3 style="color: #a5b4fc; margin-bottom: 1rem;"><i class="fas fa-cloud"></i> Arquitectura</h3>
+                <ul style="color: var(--text-muted); line-height: 1.8; padding-left: 1.2rem;">
+                    <li><strong>Seafile Community Edition 14.0.9:</strong> servidor de sincronización con cliente web, de escritorio y móvil, versionado de ficheros y bibliotecas compartidas.</li>
+                    <li><strong>MariaDB 10.11:</strong> base de datos con las cuentas, metadatos y permisos, en un contenedor independiente con volumen propio.</li>
+                    <li><strong>Redis:</strong> caché y cola de tareas para las operaciones pesadas del servidor.</li>
+                    <li><strong>Compose propio:</strong> los tres servicios se orquestan juntos con dependencias y healthchecks, separados del compose raíz.</li>
+                    <li><strong>Publicación:</strong> el proxy inverso termina el TLS y entrega al contenedor de Seafile por la red interna.</li>
+                    <li><strong>Almacenamiento:</strong> los datos viven en el disco USB de 466 GB, fuera del contenedor, con montaje declarado como obligatorio: si el disco no está presente, el servicio no arranca.</li>
+                </ul>
+            </div>
+            <div style="background: var(--bg-secondary); border: 1px solid var(--border); border-radius: 12px; padding: 2rem; margin-bottom: 2rem;">
+                <h3 style="color: #a5b4fc; margin-bottom: 1rem;"><i class="fas fa-user-shield"></i> Funciones y configuración</h3>
+                <ul style="color: var(--text-muted); line-height: 1.8; padding-left: 1.2rem;">
+                    <li><strong>Cuotas:</strong> límite de 200 GB por usuario configurado por la API de administración.</li>
+                    <li><strong>Bibliotecas:</strong> creación, compartición y borrado desde la interfaz web y desde la API.</li>
+                    <li><strong>Versionado:</strong> historial de cambios por fichero y recuperación de versiones anteriores.</li>
+                    <li><strong>Clientes:</strong> aplicación web, cliente de escritorio para Windows y Linux y aplicación móvil.</li>
+                    <li><strong>Administración por API:</strong> usuarios, cuotas y bibliotecas se gestionan con peticiones autenticadas, sin tocar la base de datos a mano.</li>
+                    <li><strong>Secretos aislados:</strong> las claves de la base de datos y del servidor viven en un .env con permisos 600, fuera del control de versiones.</li>
+                </ul>
+            </div>
+            <div style="background: var(--bg-secondary); border: 1px solid var(--border); border-radius: 12px; padding: 2rem; margin-bottom: 2rem;">
+                <h3 style="color: #a5b4fc; margin-bottom: 1rem;"><i class="fas fa-lightbulb"></i> Retos y soluciones</h3>
+                <ul style="color: var(--text-muted); line-height: 1.8; padding-left: 1.2rem;">
+                    <li><strong>Datos fuera del contenedor:</strong> el volumen apunta al disco externo y el arranque falla de forma controlada si no está montado, en lugar de crear una carpeta vacía y perder los ficheros de vista.</li>
+                    <li><strong>Monolito difícil de personalizar:</strong> Seafile no permite páginas propias con facilidad, así que cualquier panel adicional se publica aparte y se enlaza desde el proxy.</li>
+                    <li><strong>Subida por API:</strong> el endpoint de subida exige indicar el directorio destino en el formulario; descubrirlo y documentarlo evitó horas de pruebas.</li>
+                    <li><strong>Cuotas por API:</strong> la cuota se fija en megabytes y no en bytes, un detalle que obliga a convertir antes de enviar la petición.</li>
+                    <li><strong>Contraseñas fuera del repositorio:</strong> si se pierde el .env, la base de datos queda inaccesible aunque el volumen exista; por eso el proyecto y su configuración entran en la copia semanal.</li>
+                </ul>
+            </div>
+            <div style="background: var(--bg-secondary); border: 1px solid var(--border); border-radius: 12px; padding: 2rem; margin-bottom: 2rem;">
+                <h3 style="color: #a5b4fc; margin-bottom: 1rem;"><i class="fas fa-chart-line"></i> Resultados</h3>
+                <ul style="color: var(--text-muted); line-height: 1.8; padding-left: 1.2rem;">
+                    <li><strong>Servicio verificado:</strong> raíz con redirección 302, pantalla de login 200 y healthcheck en verde.</li>
+                    <li><strong>Prueba de extremo a extremo:</strong> subida y descarga de un fichero de 1 MiB, creación y borrado de una biblioteca de prueba.</li>
+                    <li><strong>200 GB de cuota</strong> por usuario y datos en el disco externo del servidor.</li>
+                    <li><strong>HTTPS automático</strong> y acceso desde cualquier red sin abrir puertos adicionales.</li>
+                </ul>
+            </div>
+            <div style="background: var(--bg-secondary); border: 1px solid var(--border); border-radius: 12px; padding: 2rem;">
+                <h3 style="color: #a5b4fc; margin-bottom: 1rem;"><i class="fas fa-tools"></i> Stack TecnolÃ³gico</h3>
+                <div class="tags" style="display: flex; gap: 0.5rem; flex-wrap: wrap;">
+                    <span style="background: #1e293b; padding: 0.4rem 0.8rem; border-radius: 6px; border: 1px solid var(--border);">Seafile CE</span>
+                    <span style="background: #1e293b; padding: 0.4rem 0.8rem; border-radius: 6px; border: 1px solid var(--border);">MariaDB</span>
+                    <span style="background: #1e293b; padding: 0.4rem 0.8rem; border-radius: 6px; border: 1px solid var(--border);">Redis</span>
+                    <span style="background: #1e293b; padding: 0.4rem 0.8rem; border-radius: 6px; border: 1px solid var(--border);">Docker Compose</span>
+                    <span style="background: #1e293b; padding: 0.4rem 0.8rem; border-radius: 6px; border: 1px solid var(--border);">Caddy</span>
+                    <span style="background: #1e293b; padding: 0.4rem 0.8rem; border-radius: 6px; border: 1px solid var(--border);">Linux</span>
+                    <span style="background: #1e293b; padding: 0.4rem 0.8rem; border-radius: 6px; border: 1px solid var(--border);">API REST</span>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container footer-content">
+            <p>&copy; 2026 Carlos Barba Herrador &middot; <a href="https://github.com/CarlosBarbaHerrador" target="_blank" rel="me noopener noreferrer">GitHub</a> &middot; <a href="https://www.linkedin.com/in/carlosbarbaherrador" target="_blank" rel="me noopener noreferrer">LinkedIn</a> &middot; <a href="index.html">Portfolio</a></p>
+        </div>
+    </footer>
+</body>
+</html>

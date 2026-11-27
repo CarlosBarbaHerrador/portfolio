@@ -3,8 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>CV de Carlos Barba Herrador | Desarrollador Web Full Stack Granada</title>
-    <meta name="description" content="CV de Carlos Barba Herrador, desarrollador web full stack en Granada. React, Node.js, PHP, WordPress y Máster en Ciberseguridad. Descarga en PDF.">
+    <title>CV de Carlos Barba Herrador | Técnico de Sistemas y DevOps Granada</title>
+    <meta name="description" content="CV de Carlos Barba Herrador, técnico de sistemas y DevOps en Granada. Linux, Docker, Git, Bash, monitorización, ciberseguridad y desarrollo web. Vista previa y descarga en PDF.">
     <meta name="author" content="Carlos Barba Herrador">
     <meta name="robots" content="index, follow, max-image-preview:large">
     <meta name="theme-color" content="#0b0f19">
@@ -15,58 +15,66 @@
     <link rel="me" href="https://github.com/CarlosBarbaHerrador">
     <link rel="me" href="https://www.linkedin.com/in/carlosbarbaherrador">
     <link rel="canonical" href="https://portfolio-carlos-barba-herrador.duckdns.org/cv.html">
+    <link rel="alternate" type="application/pdf" href="cv.pdf" title="CV de Carlos Barba Herrador (PDF)">
     <!-- Open Graph -->
     <meta property="og:site_name" content="Carlos Barba Herrador">
     <meta property="og:locale" content="es_ES">
     <meta property="og:type" content="profile">
-    <meta property="og:title" content="CV de Carlos Barba Herrador | Desarrollador Web Full Stack Granada">
-    <meta property="og:description" content="CV de Carlos Barba Herrador, desarrollador web full stack en Granada. React, Node.js, PHP, WordPress y Máster en Ciberseguridad. Descarga en PDF.">
+    <meta property="og:title" content="CV de Carlos Barba Herrador | Técnico de Sistemas y DevOps Granada">
+    <meta property="og:description" content="CV de Carlos Barba Herrador, técnico de sistemas y DevOps en Granada. Linux, Docker, Git, Bash, monitorización, ciberseguridad y desarrollo web. Vista previa y descarga en PDF.">
     <meta property="og:url" content="https://portfolio-carlos-barba-herrador.duckdns.org/cv.html">
     <meta property="og:image" content="https://portfolio-carlos-barba-herrador.duckdns.org/og-image.png">
     <meta property="og:image:type" content="image/png">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
-    <meta property="og:image:alt" content="Carlos Barba Herrador, desarrollador web full stack en Granada">
+    <meta property="og:image:alt" content="Carlos Barba Herrador, técnico de sistemas y DevOps en Granada">
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="CV de Carlos Barba Herrador | Desarrollador Web Full Stack Granada">
-    <meta name="twitter:description" content="CV de Carlos Barba Herrador, desarrollador web full stack en Granada. React, Node.js, PHP, WordPress y Máster en Ciberseguridad. Descarga en PDF.">
+    <meta name="twitter:title" content="CV de Carlos Barba Herrador | Técnico de Sistemas y DevOps Granada">
+    <meta name="twitter:description" content="CV de Carlos Barba Herrador, técnico de sistemas y DevOps en Granada. Linux, Docker, Git, Bash, monitorización, ciberseguridad y desarrollo web. Vista previa y descarga en PDF.">
     <meta name="twitter:image" content="https://portfolio-carlos-barba-herrador.duckdns.org/og-image.png">
     <!-- Estilos -->
     <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
     <link rel="stylesheet" href="styles.css">
     <script src="i18n.js?v=3"></script>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="icon" type="image/png" href="favicon.png">
     <style>
-        body { background-color: #121824; color: #e2e8f0; padding: 3rem 1rem; }
-        .cv-container { max-width: 800px; margin: 0 auto; background: #1e293b; border: 1px solid #334155; border-radius: 12px; padding: 3rem; }
-        .cv-header { text-align: center; border-bottom: 2px solid #3b82f6; padding-bottom: 2rem; margin-bottom: 2rem; }
-        .cv-header h1 { font-size: 2.5rem; color: #f8fafc; }
-        .cv-header p { color: #94a3b8; font-size: 1.1rem; margin-top: 0.5rem; }
-        .cv-header a { color: #38bdf8; text-decoration: none; }
-        .cv-header a:hover { text-decoration: underline; }
-        .cv-section { margin-bottom: 2.5rem; }
-        .cv-section h2 { font-size: 1.4rem; color: #6366f1; border-bottom: 1px solid #334155; padding-bottom: 0.5rem; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem; }
-        .cv-item { margin-bottom: 1.25rem; }
-        .cv-item h3 { font-size: 1.1rem; color: #f8fafc; }
-        .cv-item span { font-size: 0.9rem; color: #38bdf8; }
-        .cv-item p { font-size: 0.95rem; color: #94a3b8; margin-top: 0.25rem; }
-        .cv-item ul { margin: 0.4rem 0 0 1.2rem; padding: 0; color: #94a3b8; font-size: 0.95rem; line-height: 1.55; }
-        .cv-item ul li { margin-bottom: 0.2rem; }
-        .cv-subheading { font-size: 1.05rem; color: #cbd5e1; margin: 1.5rem 0 1rem; padding-top: 1rem; border-top: 1px dashed #334155; }
-        .print-btn-container { text-align: center; margin-bottom: 2rem; }
+        .cv-page { padding-top: 5.5rem; }
+        .cv-head {
+            display: flex; flex-wrap: wrap; gap: 1.5rem 2rem;
+            align-items: flex-end; justify-content: space-between;
+            padding: 2rem 0 1.25rem;
+        }
+        .cv-head h1 { font-size: clamp(1.7rem, 3vw, 2.3rem); line-height: 1.15; margin: 0.75rem 0 0.35rem; }
+        .cv-head .cv-meta { color: var(--text-muted); font-size: 0.95rem; }
+        .cv-actions { display: flex; flex-wrap: wrap; gap: 0.75rem; }
+        .cv-actions .btn { display: inline-flex; align-items: center; gap: 0.5rem; }
+        .pdf-frame {
+            width: 100%; height: calc(100vh - 330px); min-height: 480px;
+            border: 1px solid var(--border); border-radius: 12px; overflow: hidden;
+            background: #1e293b;
+        }
+        .pdf-frame iframe { width: 100%; height: 100%; border: 0; display: block; }
+        .pdf-mobile {
+            display: none; text-align: center; padding: 2.5rem 1.5rem;
+            background: var(--bg-secondary); border: 1px solid var(--border); border-radius: 12px;
+        }
+        .pdf-mobile i.fa-file-pdf { font-size: 3rem; color: #f87171; margin-bottom: 1rem; }
+        .pdf-mobile h2 { font-size: 1.35rem; margin-bottom: 0.5rem; }
+        .pdf-mobile p { color: var(--text-muted); margin-bottom: 1.5rem; line-height: 1.6; }
+        .pdf-mobile .cv-actions { justify-content: center; }
+        @media (max-width: 820px) {
+            .pdf-frame { display: none; }
+            .pdf-mobile { display: block; }
+            .cv-head { padding-top: 1.25rem; }
+        }
         @media print {
-            body { background: white; color: black; padding: 0; }
-            .cv-container { border: none; background: white; padding: 0; box-shadow: none; color: black; }
-            .print-btn-container, .navbar { display: none; }
-            .cv-header h1 { color: black; }
-            .cv-section h2 { color: #2563eb; border-bottom: 2px solid #ccc; }
-            .cv-item h3 { color: black; }
-            .cv-item p, .cv-item ul { color: #333; }
-            .cv-subheading { color: #333; border-top-color: #ccc; }
+            .navbar, .cv-actions, .pdf-frame { display: none !important; }
+            .cv-page { padding-top: 0; }
+            .pdf-mobile { display: block; border: none; background: none; }
         }
     </style>
-    <link rel="icon" type="image/png" href="favicon.png">
     <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -75,7 +83,7 @@
       "@type": "ProfilePage",
       "@id": "https://portfolio-carlos-barba-herrador.duckdns.org/cv.html#profilepage",
       "url": "https://portfolio-carlos-barba-herrador.duckdns.org/cv.html",
-      "name": "CV de Carlos Barba Herrador | Desarrollador Web Full Stack Granada",
+      "name": "CV de Carlos Barba Herrador | Técnico de Sistemas y DevOps Granada",
       "inLanguage": "es-ES",
       "isPartOf": {
         "@id": "https://portfolio-carlos-barba-herrador.duckdns.org/#website"
@@ -88,16 +96,16 @@
         "familyName": "Barba Herrador",
         "url": "https://portfolio-carlos-barba-herrador.duckdns.org/",
         "image": "https://portfolio-carlos-barba-herrador.duckdns.org/favicon.png",
-        "jobTitle": "Desarrollador Web Full Stack",
-      "email": "mailto:carlillosbarba@gmail.com",
-      "telephone": "+34653664371",
-      "knowsLanguage": ["es", "en", "ja"],
-      "hasOccupation": {
-        "@type": "Occupation",
-        "name": "Desarrollador Web Full Stack",
-        "occupationalCategory": "15-1254.00"
-      },
-        "description": "Desarrollador web full stack en Granada, especializado en React, Node.js, PHP y WordPress, con Máster en Ciberseguridad y Grado Superior en DAW.",
+        "jobTitle": "Técnico de Sistemas y DevOps",
+        "email": "mailto:carlillosbarba@gmail.com",
+        "telephone": "+34653664371",
+        "knowsLanguage": ["es", "en", "ja"],
+        "hasOccupation": {
+          "@type": "Occupation",
+          "name": "Técnico de Sistemas y DevOps",
+          "occupationalCategory": "15-1244.00"
+        },
+        "description": "Técnico de sistemas y DevOps en Granada, con Máster en Ciberseguridad y Grado Superior en DAW. Linux, Docker, Git, Bash, monitorización, seguridad y desarrollo web.",
         "address": {
           "@type": "PostalAddress",
           "addressLocality": "Granada",
@@ -109,16 +117,24 @@
           "https://www.linkedin.com/in/carlosbarbaherrador"
         ],
         "knowsAbout": [
-          "Desarrollo web full stack",
+          "Administración de sistemas Linux",
+          "Windows",
+          "Docker",
+          "Docker Compose",
+          "Git",
+          "GitHub",
+          "Bash",
+          "CI/CD",
+          "Monitorización",
+          "Redes locales",
+          "Ciberseguridad",
+          "Análisis de vulnerabilidades",
           "React",
           "Node.js",
           "PHP",
-          "JavaScript",
-          "WordPress",
-          "Docker",
-          "Linux",
-          "Ciberseguridad",
-          "SQL"
+          "Python",
+          "SQL",
+          "WordPress"
         ],
         "alumniOf": [
           {
@@ -143,129 +159,61 @@
     </script>
 </head>
 <body>
-    <div class="print-btn-container">
-        <a href="cv.pdf" download class="btn primary" style="display: inline-flex; cursor: pointer;"><i class="fas fa-file-pdf"></i> Descargar CV en PDF</a>
-        <button onclick="window.print()" class="btn secondary" style="display: inline-flex; margin-left: 1rem; cursor: pointer;"><i class="fas fa-print"></i> Imprimir</button>
-        <a href="index.html" class="btn secondary" style="display: inline-flex; margin-left: 1rem;"><i class="fas fa-arrow-left"></i> Volver al inicio</a>
-    </div>
-
-    <div class="cv-container">
-        <div class="cv-header">
-            <h1>Carlos Barba Herrador</h1>
-            <p>Desarrollador Web Full Stack | React &middot; Node.js &middot; PHP &middot; WordPress | Ciberseguridad</p>
-            <p style="font-size: 0.95rem;"> Granada, Andalucía, España</p>
-            <p style="font-size: 0.95rem; margin-top: 0.75rem;">
-                <i class="fas fa-envelope"></i> <a href="mailto:carlillosbarba@gmail.com">carlillosbarba@gmail.com</a> &bull; 
-                <i class="fas fa-phone"></i> <a href="tel:+34653664371">653 66 43 71</a> &bull; 
-                <i class="fab fa-github"></i> <a href="https://github.com/CarlosBarbaHerrador" target="_blank" rel="me noopener noreferrer">CarlosBarbaHerrador</a> &bull; 
-                <i class="fab fa-linkedin"></i> <a href="https://www.linkedin.com/in/carlosbarbaherrador" target="_blank" rel="me noopener noreferrer">carlosbarbaherrador</a>
-                &bull; <i class="fas fa-globe"></i> <a href="https://portfolio-carlos-barba-herrador.duckdns.org/" target="_blank" rel="me noopener noreferrer">portfolio-carlos-barba-herrador.duckdns.org</a>
-            </p>
-        </div>
-
-        <div class="cv-section">
-            <h2><i class="fas fa-user"></i> Perfil Profesional</h2>
-            <p style="color: #cbd5e1; line-height: 1.6;">
-                Desarrollador web full stack con Máster en Ciberseguridad y Grado Superior en Desarrollo de Aplicaciones Web (DAW), especializado en React, Node.js, PHP y WordPress. Experiencia en prácticas desarrollando y optimizando sitios web profesionales, resolviendo incidencias técnicas críticas y trabajando con Git en equipos reales. Combino desarrollo y seguridad informática para construir aplicaciones robustas, seguras y escalables. Busco incorporarme como desarrollador web (full stack / frontend / WordPress). Incorporación inmediata.
-            </p>
-        </div>
-
-        <div class="cv-section">
-            <h2><i class="fas fa-briefcase"></i> Experiencia Profesional</h2>
-            
-            <div class="cv-item">
-                <h3>Desarrollador Web CMS (prácticas) &bull; Nazaries Intelligenia</h3>
-                <span>Granada, Andalucía (Mar 2025 - Jun 2025)</span>
-                <ul>
-                    <li>Desarrollé y personalicé sitios web profesionales con WordPress (CMS).</li>
-                    <li>Resolví incidencias técnicas críticas y apliqué estrategias de optimización del rendimiento web.</li>
-                    <li>Gestioné flujos de trabajo y control de versiones de código con Git.</li>
-                    <li>Colaboré en entornos de desarrollo reales para el despliegue de soluciones escalables y eficientes.</li>
+    <header class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">CB<span>.</span></a>
+            <nav aria-label="Navegación principal">
+                <ul class="nav-links">
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="index.html#projects">Proyectos</a></li>
+                    <li><a href="index.html#contact">Contacto</a></li>
                 </ul>
-            </div>
-
-            <div class="cv-item">
-                <h3>Técnico de Sistemas (prácticas) &bull; Nanobytes</h3>
-                <span>Granada, Andalucía (Mar 2023 - Jun 2023)</span>
-                <ul>
-                    <li>Presté soporte técnico integral y mantenimiento preventivo de sistemas informáticos empresariales.</li>
-                    <li>Instalé y configuré equipos y sistemas operativos Windows y distribuciones Linux.</li>
-                    <li>Resolví incidencias de hardware y software, garantizando la continuidad operativa.</li>
-                    <li>Monté y puse a punto infraestructuras microinformáticas y redes locales.</li>
-                </ul>
-            </div>
-
-            <h3 class="cv-subheading">Otra experiencia profesional</h3>
-
-            <div class="cv-item">
-                <h3>Camarero &bull; Tomás Pan y Café</h3>
-                <span>Alhendín (Granada) (Oct 2026 - Actualidad)</span>
-                <ul>
-                    <li>Atiendo a clientes en cafetería con un servicio ágil y cordial.</li>
-                    <li>Gestiono comandas y cobros en horas de alta afluencia.</li>
-                    <li>Trabajo en equipo con cocina y compañeros para mantener la calidad del servicio.</li>
-                    <li>Competencias transferibles: comunicación, resolución de problemas, gestión del tiempo bajo presión y orientación al cliente.</li>
-                </ul>
-            </div>
+                <a href="cv.pdf" download class="nav-cv-btn"><i class="fas fa-file-pdf"></i> Descargar CV</a>
+            </nav>
         </div>
+    </header>
 
-        <div class="cv-section">
-            <h2><i class="fas fa-graduation-cap"></i> Formación Académica</h2>
-            
-            <div class="cv-item">
-                <h3>Máster en Ciberseguridad &bull; Medac</h3>
-                <span>Granada, Andalucía (Sept 2023 - Jun 2025)</span>
-                <p>Análisis de vulnerabilidades y mitigación de riesgos, gestión y resolución de incidencias de seguridad y aplicación de buenas prácticas.</p>
+    <main class="cv-page">
+        <div class="container">
+            <div class="cv-head">
+                <div>
+                    <span class="badge">Curriculum Vitae &middot; PDF</span>
+                    <h1>Carlos Barba Herrador</h1>
+                    <p class="cv-meta">Técnico de Sistemas y DevOps &middot; Granada, Andalucía &middot; 1 página A4</p>
+                </div>
+                <div class="cv-actions">
+                    <a href="cv.pdf" download class="btn primary"><i class="fas fa-file-pdf"></i> Descargar PDF</a>
+                    <a href="cv.pdf" target="_blank" rel="noopener noreferrer" class="btn secondary"><i class="fas fa-up-right-from-square"></i> Abrir en pestaña nueva</a>
+                    <a href="index.html" class="btn secondary"><i class="fas fa-arrow-left"></i> Volver al inicio</a>
+                </div>
             </div>
 
-            <div class="cv-item">
-                <h3>Grado Superior en Desarrollo de Aplicaciones Web (DAW) &bull; Medac</h3>
-                <span>Granada, Andalucía (Sept 2023 - Jun 2025)</span>
-                <p>HTML5, CSS3 y JavaScript. Frontend con React y backend con Node.js, PHP, Python y Java. Control de versiones con Git y desarrollo con WordPress.</p>
+            <div class="pdf-frame">
+                <iframe src="cv.pdf#view=FitH" title="CV de Carlos Barba Herrador (PDF)"></iframe>
             </div>
 
-            <div class="cv-item">
-                <h3>Grado Medio en Sistemas Microinformáticos y Redes (SMR) &bull; Medac</h3>
-                <span>Granada, Andalucía (Sept 2021 - Jun 2023)</span>
-                <p>Montaje, mantenimiento y reparación de equipos informáticos. Diagnóstico de incidencias de hardware y software, soporte técnico a usuarios y gestión básica de redes.</p>
+            <div class="pdf-mobile">
+                <i class="fas fa-file-pdf" aria-hidden="true"></i>
+                <h2>El CV está en PDF</h2>
+                <p>Este navegador no muestra documentos PDF incrustados. Ábrelo en una pestaña nueva o descárgalo para verlo completo.</p>
+                <div class="cv-actions">
+                    <a href="cv.pdf" target="_blank" rel="noopener noreferrer" class="btn primary"><i class="fas fa-up-right-from-square"></i> Abrir CV</a>
+                    <a href="cv.pdf" download class="btn secondary"><i class="fas fa-download"></i> Descargar</a>
+                </div>
             </div>
+
+            <noscript>
+                <p style="margin-top: 1.5rem; color: var(--text-muted);">
+                    Tu navegador tiene JavaScript desactivado. <a href="cv.pdf" style="color: var(--accent);">Abre el CV en PDF</a> para verlo completo.
+                </p>
+            </noscript>
         </div>
+    </main>
 
-        <div class="cv-section">
-            <h2><i class="fas fa-certificate"></i> Formación Complementaria</h2>
-            <div class="cv-item">
-                <h3>Desarrollo Front-End con React</h3>
-            </div>
-            <div class="cv-item">
-                <h3>Diseño de Experiencia de Usuario (UX) y Diseño de Interfaces (UI)</h3>
-            </div>
-            <div class="cv-item">
-                <h3>Lengua y Cultura Japonesa (Nivel A1)</h3>
-            </div>
+    <footer>
+        <div class="container footer-content">
+            <p>&copy; 2026 Carlos Barba Herrador &middot; <a href="https://github.com/CarlosBarbaHerrador" target="_blank" rel="me noopener noreferrer">GitHub</a> &middot; <a href="https://www.linkedin.com/in/carlosbarbaherrador" target="_blank" rel="me noopener noreferrer">LinkedIn</a> &middot; <a href="index.html">Portfolio</a></p>
         </div>
-
-        <div class="cv-section">
-            <h2><i class="fas fa-tools"></i> Competencias Técnicas</h2>
-            <p style="color: #94a3b8; line-height: 1.6;">
-                &bull; <strong>Frontend:</strong> React, JavaScript, HTML5, CSS3, diseño de interfaces (UX/UI).<br>
-                &bull; <strong>Backend:</strong> Node.js, PHP, Python, Java.<br>
-                &bull; <strong>CMS:</strong> WordPress (desarrollo, personalización y optimización del rendimiento).<br>
-                &bull; <strong>Bases de datos:</strong> SQL.<br>
-                &bull; <strong>Control de versiones y DevOps:</strong> Git, GitHub, Docker, WSL.<br>
-                &bull; <strong>Sistemas y redes:</strong> Linux (Ubuntu), Windows, redes locales, soporte técnico.<br>
-                &bull; <strong>Ciberseguridad:</strong> análisis de vulnerabilidades, mitigación de riesgos, gestión de incidencias y buenas prácticas de seguridad.
-            </p>
-        </div>
-
-        <div class="cv-section">
-            <h2><i class="fas fa-globe"></i> Idiomas, Movilidad y Otros</h2>
-            <p style="color: #94a3b8; line-height: 1.6;">
-                &bull; <strong>Español:</strong> Nativo.<br>
-                &bull; <strong>Inglés:</strong> Nivel intermedio.<br>
-                &bull; <strong>Japonés:</strong> Nivel inicial (A1).<br>
-                &bull; <strong>Movilidad:</strong> Permiso de conducción tipo B (coche), disponibilidad de vehículo propio e incorporación inmediata.
-            </p>
-        </div>
-    </div>
+    </footer>
 </body>
 </html>

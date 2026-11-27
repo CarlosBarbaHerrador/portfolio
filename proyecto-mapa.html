@@ -3,8 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Mapa Interactivo GIS con Leaflet y Supabase | Carlos Barba Herrador</title>
-    <meta name="description" content="Mapa interactivo del mundo de rol con Leaflet y Supabase: vectorización GIS con Python y OpenCV, regiones, POIs y cursores multijugador en vivo.">
+    <title>Mapa Interactivo con Leaflet, Supabase y OpenCV | Carlos Barba Herrador</title>
+    <meta name="description" content="Mapa interactivo del mundo de rol con Leaflet y Supabase: vectorización GIS con Python y OpenCV, regiones, puntos de interés, dibujo compartido y cursores en vivo.">
     <meta name="author" content="Carlos Barba Herrador">
     <meta name="robots" content="index, follow, max-image-preview:large">
     <meta name="theme-color" content="#0b0f19">
@@ -19,18 +19,18 @@
     <meta property="og:site_name" content="Carlos Barba Herrador">
     <meta property="og:locale" content="es_ES">
     <meta property="og:type" content="article">
-    <meta property="og:title" content="Mapa Interactivo GIS con Leaflet y Supabase | Carlos Barba Herrador">
-    <meta property="og:description" content="Mapa interactivo del mundo de rol con Leaflet y Supabase: vectorización GIS con Python y OpenCV, regiones, POIs y cursores multijugador en vivo.">
+    <meta property="og:title" content="Mapa Interactivo con Leaflet, Supabase y OpenCV | Carlos Barba Herrador">
+    <meta property="og:description" content="Mapa interactivo del mundo de rol con Leaflet y Supabase: vectorización GIS con Python y OpenCV, regiones, puntos de interés, dibujo compartido y cursores en vivo.">
     <meta property="og:url" content="https://portfolio-carlos-barba-herrador.duckdns.org/proyecto-mapa.html">
     <meta property="og:image" content="https://portfolio-carlos-barba-herrador.duckdns.org/og-image.png">
     <meta property="og:image:type" content="image/png">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
-    <meta property="og:image:alt" content="Carlos Barba Herrador, desarrollador web full stack en Granada">
+    <meta property="og:image:alt" content="Carlos Barba Herrador, tÃ©cnico de sistemas y DevOps en Granada">
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Mapa Interactivo GIS con Leaflet y Supabase | Carlos Barba Herrador">
-    <meta name="twitter:description" content="Mapa interactivo del mundo de rol con Leaflet y Supabase: vectorización GIS con Python y OpenCV, regiones, POIs y cursores multijugador en vivo.">
+    <meta name="twitter:title" content="Mapa Interactivo con Leaflet, Supabase y OpenCV | Carlos Barba Herrador">
+    <meta name="twitter:description" content="Mapa interactivo del mundo de rol con Leaflet y Supabase: vectorización GIS con Python y OpenCV, regiones, puntos de interés, dibujo compartido y cursores en vivo.">
     <meta name="twitter:image" content="https://portfolio-carlos-barba-herrador.duckdns.org/og-image.png">
     <!-- Estilos -->
     <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
@@ -40,62 +40,62 @@
     <link rel="icon" type="image/png" href="favicon.png">
     <script type="application/ld+json">
 {
-  "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "TechArticle",
-      "@id": "https://portfolio-carlos-barba-herrador.duckdns.org/proyecto-mapa.html#article",
-      "headline": "Mapa Interactivo & Vectorización GIS",
-      "description": "Mapa interactivo del mundo de rol con Leaflet y Supabase: vectorización GIS con Python y OpenCV, regiones, POIs y cursores multijugador en vivo.",
-      "url": "https://portfolio-carlos-barba-herrador.duckdns.org/proyecto-mapa.html",
-      "mainEntityOfPage": {
-        "@type": "WebPage",
-        "@id": "https://portfolio-carlos-barba-herrador.duckdns.org/proyecto-mapa.html"
-      },
-      "inLanguage": "es-ES",
-      "dateModified": "2026-11-17",
-      "image": "https://portfolio-carlos-barba-herrador.duckdns.org/og-image.png",
-      "author": {
-        "@type": "Person",
-        "name": "Carlos Barba Herrador",
-        "url": "https://portfolio-carlos-barba-herrador.duckdns.org/",
-        "sameAs": [
-          "https://github.com/CarlosBarbaHerrador",
-          "https://www.linkedin.com/in/carlosbarbaherrador"
-        ]
-      },
-      "isPartOf": {
-        "@id": "https://portfolio-carlos-barba-herrador.duckdns.org/#website"
-      }
-    },
-    {
-      "@type": "BreadcrumbList",
-      "itemListElement": [
-        {
-          "@type": "ListItem",
-          "position": 1,
-          "name": "Inicio",
-          "item": "https://portfolio-carlos-barba-herrador.duckdns.org/"
-        },
-        {
-          "@type": "ListItem",
-          "position": 2,
-          "name": "Mapa Interactivo GIS con Leaflet y Supabase",
-          "item": "https://portfolio-carlos-barba-herrador.duckdns.org/proyecto-mapa.html"
-        }
-      ]
-    },
-    {
-      "@type": "WebSite",
-      "@id": "https://portfolio-carlos-barba-herrador.duckdns.org/#website",
-      "url": "https://portfolio-carlos-barba-herrador.duckdns.org/",
-      "name": "Carlos Barba Herrador",
-      "inLanguage": "es-ES",
-      "publisher": {
-        "@id": "https://portfolio-carlos-barba-herrador.duckdns.org/#person"
-      }
-    }
-  ]
+    "@context":  "https://schema.org",
+    "@graph":  [
+                   {
+                       "@type":  "TechArticle",
+                       "@id":  "https://portfolio-carlos-barba-herrador.duckdns.org/proyecto-mapa.html#article",
+                       "headline":  "Mapa Interactivo \u0026 Vectorización GIS",
+                       "description":  "Mapa interactivo del mundo de rol con Leaflet y Supabase: vectorización GIS con Python y OpenCV, regiones, puntos de interés, dibujo compartido y cursores en vivo.",
+                       "url":  "https://portfolio-carlos-barba-herrador.duckdns.org/proyecto-mapa.html",
+                       "mainEntityOfPage":  {
+                                                "@type":  "WebPage",
+                                                "@id":  "https://portfolio-carlos-barba-herrador.duckdns.org/proyecto-mapa.html"
+                                            },
+                       "inLanguage":  "es-ES",
+                       "dateModified":  "2026-11-26",
+                       "image":  "https://portfolio-carlos-barba-herrador.duckdns.org/og-image.png",
+                       "author":  {
+                                      "@type":  "Person",
+                                      "name":  "Carlos Barba Herrador",
+                                      "url":  "https://portfolio-carlos-barba-herrador.duckdns.org/",
+                                      "sameAs":  [
+                                                     "https://github.com/CarlosBarbaHerrador",
+                                                     "https://www.linkedin.com/in/carlosbarbaherrador"
+                                                 ]
+                                  },
+                       "isPartOf":  {
+                                        "@id":  "https://portfolio-carlos-barba-herrador.duckdns.org/#website"
+                                    }
+                   },
+                   {
+                       "@type":  "BreadcrumbList",
+                       "itemListElement":  [
+                                               {
+                                                   "@type":  "ListItem",
+                                                   "position":  1,
+                                                   "name":  "Inicio",
+                                                   "item":  "https://portfolio-carlos-barba-herrador.duckdns.org/"
+                                               },
+                                               {
+                                                   "@type":  "ListItem",
+                                                   "position":  2,
+                                                   "name":  "Mapa Interactivo GIS con Leaflet y Supabase",
+                                                   "item":  "https://portfolio-carlos-barba-herrador.duckdns.org/proyecto-mapa.html"
+                                               }
+                                           ]
+                   },
+                   {
+                       "@type":  "WebSite",
+                       "@id":  "https://portfolio-carlos-barba-herrador.duckdns.org/#website",
+                       "url":  "https://portfolio-carlos-barba-herrador.duckdns.org/",
+                       "name":  "Carlos Barba Herrador",
+                       "inLanguage":  "es-ES",
+                       "publisher":  {
+                                         "@id":  "https://portfolio-carlos-barba-herrador.duckdns.org/#person"
+                                     }
+                   }
+               ]
 }
     </script>
 </head>
@@ -103,7 +103,7 @@
     <header class="navbar">
         <div class="nav-container">
             <a href="index.html" class="logo">CB<span>.</span></a>
-            <nav aria-label="Navegación del proyecto">
+            <nav aria-label="NavegaciÃ³n del proyecto">
                 <ul class="nav-links">
                     <li><a href="index.html#projects"><i class="fas fa-arrow-left"></i> Volver a Proyectos</a></li>
                 </ul>
@@ -113,46 +113,65 @@
 
     <main class="section" style="padding-top: 8rem;">
         <div class="container" style="max-width: 800px;">
-            <span class="badge">GIS & Python Automatización</span>
+            <span class="badge">GIS & Python | Automatización</span>
             <h1>Mapa Interactivo & Vectorización GIS</h1>
             <p class="hero-subtitle" style="font-size: 1.1rem; margin-bottom: 2rem;">
-                Sistema cartográfico web interactivo conectado a base de datos en la nube y automatizado mediante scripts de procesamiento de imagen en Python para vectorización poligonal.
+                Sistema cartográfico web para la campaña de rol: un mapa dibujado a mano se vectoriza con Python, se guarda en Supabase y se comparte en vivo con regiones, puntos de interés, pintura y cursores.
             </p>
 
             <div style="background: var(--bg-secondary); border: 1px solid var(--border); border-radius: 12px; padding: 2rem; margin-bottom: 2rem;">
-                <h3 style="color: #a5b4fc; margin-bottom: 1rem;"><i class="fas fa-map"></i> Características Técnicas</h3>
+                <h3 style="color: #a5b4fc; margin-bottom: 1rem;"><i class="fas fa-map"></i> Características técnicas</h3>
                 <ul style="color: var(--text-muted); line-height: 1.8; padding-left: 1.2rem;">
-                    <li><strong>Procesamiento OpenCV (<code>vectorizar.py</code>):</strong> Extracción automatizada de polígonos vectoriales desde mapas ráster de alta resolución con auto-escalado proporcional.</li>
-                    <li><strong>Sincronización con Supabase:</strong> Inserción y actualización en tiempo real de geometrías, metadatos y categorías de elementos geográficos.</li>
-                    <li><strong>Infraestructura Servida:</strong> Desplegado en entorno local Ubuntu Server y publicado de forma pública y segura mediante proxy Caddy con DuckDNS (<code>https://mapa-interactivo.duckdns.org</code>).</li>
+                    <li><strong>Leaflet con coordenadas de imagen:</strong> el mapa no usa latitud y longitud reales, sino un sistema de coordenadas simple sobre la ilustración, con zoom y paneo.</li>
+                    <li><strong>Vectorización con OpenCV:</strong> script en Python que extrae polígonos de un mapa ráster de alta resolución, con escalado proporcional para que las capas encajen.</li>
+                    <li><strong>Supabase como backend:</strong> tablas de regiones, puntos de interés, pintura y cursores, con sincronización en tiempo real.</li>
+                    <li><strong>Multijugador sin servidor propio:</strong> la base de datos en la nube difunde los cambios y los cursores a todos los jugadores conectados.</li>
+                    <li><strong>Dibujo colaborativo:</strong> capa de pintura compartida para marcar rutas, zonas y anotaciones sobre el mapa.</li>
+                    <li><strong>Frontend vanilla:</strong> HTML, CSS y JavaScript en módulos IIFE, sin bundler ni framework.</li>
+                    <li><strong>Datos vivos:</strong> trece regiones, veintiún puntos de interés y una capa de pintura de 1,4 MB.</li>
                 </ul>
             </div>
-
             <div style="background: var(--bg-secondary); border: 1px solid var(--border); border-radius: 12px; padding: 2rem; margin-bottom: 2rem;">
-                <h3 style="color: #a5b4fc; margin-bottom: 1rem;"><i class="fas fa-lightbulb"></i> Retos y Soluciones</h3>
+                <h3 style="color: #a5b4fc; margin-bottom: 1rem;"><i class="fas fa-box-archive"></i> Copias y recuperación</h3>
                 <ul style="color: var(--text-muted); line-height: 1.8; padding-left: 1.2rem;">
-                    <li><strong>Vectorizar un mapa dibujado a mano:</strong> La extracción de polígonos mantiene las proporciones para que las capas encajen al superponerse.</li>
-                    <li><strong>Multijugador sin backend propio:</strong> La base de datos en la nube sincroniza regiones, puntos de interés y cursores en vivo.</li>
-                    <li><strong>Datos que no se pierdan:</strong> Copia diaria de la base de datos con retención de treinta días y restauración probada.</li>
+                    <li><strong>Copia diaria:</strong> volcado de regiones, puntos de interés y pintura a las 04:00, con retención de treinta días.</li>
+                    <li><strong>Restauración probada:</strong> el script borra, reinyecta y compara los conteos con los originales antes de dar la restauración por buena.</li>
+                    <li><strong>Copia semanal externa:</strong> los volcados se copian además al PC, fuera del servidor, con una tarea programada.</li>
+                    <li><strong>Vigilancia:</strong> una tarea comprueba cada diez minutos que el mecanismo de copia sigue vivo.</li>
+                    <li><strong>Independencia del frontend:</strong> los datos viven en la base de datos, no en el repositorio; el mapa se puede reconstruir sin perder la campaña.</li>
                 </ul>
             </div>
-
+            <div style="background: var(--bg-secondary); border: 1px solid var(--border); border-radius: 12px; padding: 2rem; margin-bottom: 2rem;">
+                <h3 style="color: #a5b4fc; margin-bottom: 1rem;"><i class="fas fa-lightbulb"></i> Retos y soluciones</h3>
+                <ul style="color: var(--text-muted); line-height: 1.8; padding-left: 1.2rem;">
+                    <li><strong>Vectorizar un mapa dibujado a mano:</strong> la extracción de polígonos mantiene las proporciones para que las capas encajen al superponerse.</li>
+                    <li><strong>Multijugador sin backend propio:</strong> la base de datos en la nube sincroniza regiones, puntos de interés y cursores en vivo sin escribir un servidor de websockets.</li>
+                    <li><strong>Datos que no se pierdan:</strong> copia diaria con retención y restauración verificada, además de una copia semanal fuera del servidor.</li>
+                    <li><strong>Rendimiento de la pintura:</strong> una sola fila de 1,4 MB se carga una vez y se actualiza por diferencias, en lugar de reenviar el lienzo completo.</li>
+                    <li><strong>Publicación:</strong> servido como contenido estático por el proxy con HTTPS y dominio propio.</li>
+                </ul>
+            </div>
             <div style="background: var(--bg-secondary); border: 1px solid var(--border); border-radius: 12px; padding: 2rem; margin-bottom: 2rem;">
                 <h3 style="color: #a5b4fc; margin-bottom: 1rem;"><i class="fas fa-chart-line"></i> Resultados</h3>
                 <ul style="color: var(--text-muted); line-height: 1.8; padding-left: 1.2rem;">
-                    <li><strong>Mapa vivo:</strong> Trece regiones y veintiún puntos de interés compartidos por la mesa.</li>
-                    <li><strong>Dibujo colaborativo:</strong> Pintura y cursores en tiempo real sobre el mapa.</li>
-                    <li><strong>Restauración verificada:</strong> El script de recuperación borra, reinyecta y comprueba que los conteos coinciden.</li>
+                    <li><strong>Mapa vivo:</strong> trece regiones y veintiún puntos de interés compartidos por la mesa.</li>
+                    <li><strong>Dibujo colaborativo:</strong> pintura y cursores en tiempo real sobre el mapa.</li>
+                    <li><strong>Restauración verificada:</strong> el script de recuperación reproduce los conteos originales.</li>
+                    <li><strong>Treinta días de histórico</strong> de copias y una copia semanal en el PC.</li>
                 </ul>
             </div>
-
             <div style="background: var(--bg-secondary); border: 1px solid var(--border); border-radius: 12px; padding: 2rem;">
-                <h3 style="color: #a5b4fc; margin-bottom: 1rem;"><i class="fas fa-tools"></i> Stack Tecnológico</h3>
+                <h3 style="color: #a5b4fc; margin-bottom: 1rem;"><i class="fas fa-tools"></i> Stack TecnolÃ³gico</h3>
                 <div class="tags" style="display: flex; gap: 0.5rem; flex-wrap: wrap;">
-                    <span style="background: #1e293b; padding: 0.4rem 0.8rem; border-radius: 6px; border: 1px solid var(--border);">Python & OpenCV</span>
-                    <span style="background: #1e293b; padding: 0.4rem 0.8rem; border-radius: 6px; border: 1px solid var(--border);">Supabase Cloud</span>
-                    <span style="background: #1e293b; padding: 0.4rem 0.8rem; border-radius: 6px; border: 1px solid var(--border);">Leaflet.js</span>
-                    <span style="background: #1e293b; padding: 0.4rem 0.8rem; border-radius: 6px; border: 1px solid var(--border);">Caddy & DuckDNS</span>
+                    <span style="background: #1e293b; padding: 0.4rem 0.8rem; border-radius: 6px; border: 1px solid var(--border);">Python</span>
+                    <span style="background: #1e293b; padding: 0.4rem 0.8rem; border-radius: 6px; border: 1px solid var(--border);">OpenCV</span>
+                    <span style="background: #1e293b; padding: 0.4rem 0.8rem; border-radius: 6px; border: 1px solid var(--border);">Leaflet</span>
+                    <span style="background: #1e293b; padding: 0.4rem 0.8rem; border-radius: 6px; border: 1px solid var(--border);">Supabase</span>
+                    <span style="background: #1e293b; padding: 0.4rem 0.8rem; border-radius: 6px; border: 1px solid var(--border);">JavaScript</span>
+                    <span style="background: #1e293b; padding: 0.4rem 0.8rem; border-radius: 6px; border: 1px solid var(--border);">HTML5</span>
+                    <span style="background: #1e293b; padding: 0.4rem 0.8rem; border-radius: 6px; border: 1px solid var(--border);">CSS3</span>
+                    <span style="background: #1e293b; padding: 0.4rem 0.8rem; border-radius: 6px; border: 1px solid var(--border);">Docker</span>
+                    <span style="background: #1e293b; padding: 0.4rem 0.8rem; border-radius: 6px; border: 1px solid var(--border);">Caddy</span>
                 </div>
             </div>
         </div>
