@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aplicación de Turnos de Trabajo con Flask y SQLite | Carlos Barba Herrador</title>
+    <meta name="description" content="Aplicación web instalable para consultar los turnos de un equipo: 24 cuentas, roles, importación desde Excel y editor de turnos. Flask, SQLite y JavaScript sin dependencias.">
+    <meta name="author" content="Carlos Barba Herrador">
+    <meta name="robots" content="index, follow, max-image-preview:large">
+    <meta name="theme-color" content="#0b0f19">
+    <meta name="geo.region" content="ES-GR">
+    <meta name="geo.placename" content="Granada">
+    <meta property="profile:first_name" content="Carlos">
+    <meta property="profile:last_name" content="Barba Herrador">
+    <link rel="me" href="https://github.com/CarlosBarbaHerrador">
+    <link rel="me" href="https://www.linkedin.com/in/carlosbarbaherrador">
+    <link rel="canonical" href="https://portfolio-carlos-barba-herrador.duckdns.org/proyecto-turnos.html">
+    <!-- Open Graph -->
+    <meta property="og:site_name" content="Carlos Barba Herrador">
+    <meta property="og:locale" content="es_ES">
+    <meta property="og:type" content="article">
+    <meta property="og:title" content="Aplicación de Turnos de Trabajo con Flask y SQLite | Carlos Barba Herrador">
+    <meta property="og:description" content="Aplicación web instalable para consultar los turnos de un equipo: 24 cuentas, roles, importación desde Excel y editor de turnos. Flask, SQLite y JavaScript sin dependencias.">
+    <meta property="og:url" content="https://portfolio-carlos-barba-herrador.duckdns.org/proyecto-turnos.html">
+    <meta property="og:image" content="https://portfolio-carlos-barba-herrador.duckdns.org/og-image.png">
+    <meta property="og:image:type" content="image/png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Carlos Barba Herrador, técnico en sistemas y desarrollador web en Granada">
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Aplicación de Turnos de Trabajo con Flask y SQLite | Carlos Barba Herrador">
+    <meta name="twitter:description" content="Aplicación web instalable para consultar los turnos de un equipo: 24 cuentas, roles, importación desde Excel y editor de turnos. Flask, SQLite y JavaScript sin dependencias.">
+    <meta name="twitter:image" content="https://portfolio-carlos-barba-herrador.duckdns.org/og-image.png">
+    <!-- Estilos -->
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="stylesheet" href="styles.css?v=2">
+    <script src="i18n.js?v=6"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="icon" type="image/png" href="favicon-64.png">
+    <script type="application/ld+json">
+{
+    "@context":  "https://schema.org",
+    "@graph":  [
+                   {
+                       "@type":  "TechArticle",
+                       "@id":  "https://portfolio-carlos-barba-herrador.duckdns.org/proyecto-turnos.html#article",
+                       "headline":  "Aplicación de Turnos de Trabajo",
+                       "description":  "Aplicación web instalable para consultar los turnos de un equipo: 24 cuentas, roles, importación desde Excel y editor de turnos. Flask, SQLite y JavaScript sin dependencias.",
+                       "url":  "https://portfolio-carlos-barba-herrador.duckdns.org/proyecto-turnos.html",
+                       "mainEntityOfPage":  {
+                                                "@type":  "WebPage",
+                                                "@id":  "https://portfolio-carlos-barba-herrador.duckdns.org/proyecto-turnos.html"
+                                            },
+                       "inLanguage":  "es-ES",
+                       "dateModified":  "2026-12-30",
+                       "image":  "https://portfolio-carlos-barba-herrador.duckdns.org/og-image.png",
+                       "author":  {
+                                      "@type":  "Person",
+                                      "name":  "Carlos Barba Herrador",
+                                      "url":  "https://portfolio-carlos-barba-herrador.duckdns.org/",
+                                      "sameAs":  [
+                                                     "https://github.com/CarlosBarbaHerrador",
+                                                     "https://www.linkedin.com/in/carlosbarbaherrador"
+                                                 ]
+                                  },
+                       "isPartOf":  {
+                                        "@id":  "https://portfolio-carlos-barba-herrador.duckdns.org/#website"
+                                    }
+                   },
+                   {
+                       "@type":  "BreadcrumbList",
+                       "itemListElement":  [
+                                               {
+                                                   "@type":  "ListItem",
+                                                   "position":  1,
+                                                   "name":  "Inicio",
+                                                   "item":  "https://portfolio-carlos-barba-herrador.duckdns.org/"
+                                               },
+                                               {
+                                                   "@type":  "ListItem",
+                                                   "position":  2,
+                                                   "name":  "Aplicación de Turnos de Trabajo",
+                                                   "item":  "https://portfolio-carlos-barba-herrador.duckdns.org/proyecto-turnos.html"
+                                               }
+                                           ]
+                   },
+                   {
+                       "@type":  "WebSite",
+                       "@id":  "https://portfolio-carlos-barba-herrador.duckdns.org/#website",
+                       "url":  "https://portfolio-carlos-barba-herrador.duckdns.org/",
+                       "name":  "Carlos Barba Herrador",
+                       "inLanguage":  "es-ES",
+                       "publisher":  {
+                                         "@id":  "https://portfolio-carlos-barba-herrador.duckdns.org/#person"
+                                     }
+                   }
+               ]
+}
+    </script>
+<style>
+        .capturas { margin-bottom: 2rem; }
+        .capturas-movil { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; margin-bottom: 1.25rem; }
+        .capturas figure { margin: 0; }
+        .capturas img { display: block; width: 100%; height: auto; border: 1px solid var(--border); border-radius: 12px; }
+        .capturas figcaption, .capturas-nota { margin-top: 0.6rem; font-size: 0.85rem; line-height: 1.45; color: var(--text-muted); }
+        .capturas-nota { margin-top: 1rem; font-style: italic; }
+        @media (max-width: 600px) {
+            .capturas-movil { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: 0.5rem; }
+            .capturas-movil figure { flex: 0 0 72%; scroll-snap-align: start; }
+        }
+    </style>
+</head>
+<body>
+    <header class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">CB<span>.</span></a>
+            <nav aria-label="Navegación del proyecto">
+                <ul class="nav-links">
+                    <li><a href="index.html#projects"><i class="fas fa-arrow-left"></i> Volver a Proyectos</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="section" style="padding-top: 8rem;">
+        <div class="container" style="max-width: 800px;">
+            <span class="badge">Aplicación web con usuarios reales</span>
+            <h1>Aplicación de Turnos de Trabajo</h1>
+            <p class="hero-subtitle" style="font-size: 1.1rem; margin-bottom: 2rem;">Convierte el Excel de turnos de un equipo en una web para el móvil. Cada persona ve cuándo trabaja, en qué centro y con quién.</p>
+
+            <section class="capturas" aria-label="Capturas">
+                <div class="capturas-movil">
+                    <figure><img src="img/turnos-hoy.png" alt="Pantalla de hoy, con el turno, el centro y los compañeros" width="780" height="1688" loading="lazy"><figcaption>Hoy: tu turno, el centro y con quién coincides</figcaption></figure>
+                    <figure><img src="img/turnos-detalle.png" alt="Panel con el detalle de un día y los horarios de cada compañero" width="780" height="1688" loading="lazy"><figcaption>Detalle del día, por turnos</figcaption></figure>
+                    <figure><img src="img/turnos-resumen.png" alt="Resumen de horas por semana en modo oscuro" width="780" height="1688" loading="lazy"><figcaption>Resumen de horas por semana, en modo oscuro</figcaption></figure>
+                </div>
+                <figure><img src="img/turnos-editor.png" alt="Tabla del editor con los turnos de ocho personas durante una semana" width="2000" height="940" loading="lazy"><figcaption>Editor de turnos para administradores</figcaption></figure>
+                <p class="capturas-nota">Las capturas usan nombres, centros y turnos inventados.</p>
+            </section>
+
+            <div style="background: var(--bg-secondary); border: 1px solid var(--border); border-radius: 12px; padding: 2rem; margin-bottom: 2rem;">
+                <h3 style="color: #a5b4fc; margin-bottom: 1rem;"><i class="fas fa-circle-question"></i> El problema</h3>
+                <ul style="color: var(--text-muted); line-height: 1.8; padding-left: 1.2rem;">
+                    <li><strong>Un Excel para todos:</strong> los turnos del equipo llegaban en una hoja de cálculo grande, incómoda de leer en el móvil.</li>
+                    <li><strong>La solución:</strong> cada persona entra con su cuenta y ve directamente su turno, su centro y con quién coincide.</li>
+                </ul>
+            </div>
+            <div style="background: var(--bg-secondary); border: 1px solid var(--border); border-radius: 12px; padding: 2rem; margin-bottom: 2rem;">
+                <h3 style="color: #a5b4fc; margin-bottom: 1rem;"><i class="fas fa-list-check"></i> Qué hace</h3>
+                <ul style="color: var(--text-muted); line-height: 1.8; padding-left: 1.2rem;">
+                    <li><strong>Importa el Excel:</strong> lee horas, días libres y el color de cada celda, y avisa de lo que no entiende en lugar de inventarlo.</li>
+                    <li><strong>Pantallas claras:</strong> hoy, semana siguiente, compañeros, resumen de horas y horario del resto del equipo.</li>
+                    <li><strong>Editor opcional:</strong> un administrador puede corregir turnos desde la web y descartar los cambios.</li>
+                    <li><strong>Se instala como una app:</strong> es una PWA, con modo claro y oscuro y seis colores a elegir.</li>
+                </ul>
+            </div>
+            <div style="background: var(--bg-secondary); border: 1px solid var(--border); border-radius: 12px; padding: 2rem; margin-bottom: 2rem;">
+                <h3 style="color: #a5b4fc; margin-bottom: 1rem;"><i class="fas fa-shield-halved"></i> Seguridad</h3>
+                <ul style="color: var(--text-muted); line-height: 1.8; padding-left: 1.2rem;">
+                    <li><strong>Cuentas personales:</strong> contraseñas guardadas con hash y cambio obligatorio de la contraseña temporal en el primer acceso.</li>
+                    <li><strong>Freno a los intentos:</strong> la cuenta se bloquea quince minutos tras varios fallos seguidos.</li>
+                    <li><strong>Defensa en el navegador:</strong> protección CSRF, cookies seguras y una política CSP que solo permite recursos propios.</li>
+                </ul>
+            </div>
+            <div style="background: var(--bg-secondary); border: 1px solid var(--border); border-radius: 12px; padding: 2rem; margin-bottom: 2rem;">
+                <h3 style="color: #a5b4fc; margin-bottom: 1rem;"><i class="fas fa-lightbulb"></i> Retos y soluciones</h3>
+                <ul style="color: var(--text-muted); line-height: 1.8; padding-left: 1.2rem;">
+                    <li><strong>No perder días al cambiar de mes:</strong> subir el Excel nuevo borraba días del anterior que aún no habían llegado. Ahora se combinan por fecha.</li>
+                    <li><strong>Saber con quién coincides:</strong> el Excel no lo dice; se deduce del color de las celdas y del horario de cada persona.</li>
+                    <li><strong>Reutilizable:</strong> las opciones propias de cada negocio van en la configuración, así que otra empresa puede tener su copia sin cambiar el código.</li>
+                </ul>
+            </div>
+            <div style="background: var(--bg-secondary); border: 1px solid var(--border); border-radius: 12px; padding: 2rem; margin-bottom: 2rem;">
+                <h3 style="color: #a5b4fc; margin-bottom: 1rem;"><i class="fas fa-chart-line"></i> Resultados</h3>
+                <ul style="color: var(--text-muted); line-height: 1.8; padding-left: 1.2rem;">
+                    <li><strong>En uso:</strong> 24 cuentas creadas a partir del Excel del equipo.</li>
+                    <li><strong>Con pruebas automáticas:</strong> acceso, importación de Excel, editor y colores de los centros.</li>
+                    <li><strong>En mi servidor:</strong> desplegada con Docker, HTTPS automático y comprobación de estado.</li>
+                </ul>
+            </div>
+            <div style="background: var(--bg-secondary); border: 1px solid var(--border); border-radius: 12px; padding: 2rem;">
+                <h3 style="color: #a5b4fc; margin-bottom: 1rem;"><i class="fas fa-tools"></i> Stack Tecnológico</h3>
+                <div class="tags">
+                    <span>Python</span><span>Flask</span><span>SQLite</span><span>openpyxl</span><span>JavaScript</span><span>PWA</span><span>gunicorn</span><span>Docker</span><span>Caddy</span>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container footer-content">
+            <p>&copy; 2026 Carlos Barba Herrador &middot; <a href="https://github.com/CarlosBarbaHerrador" target="_blank" rel="me noopener noreferrer">GitHub</a> &middot; <a href="https://www.linkedin.com/in/carlosbarbaherrador" target="_blank" rel="me noopener noreferrer">LinkedIn</a> &middot; <a href="index.html">Portfolio</a></p>
+        </div>
+    </footer>
+</body>
+</html>
