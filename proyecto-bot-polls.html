@@ -35,7 +35,7 @@
     <!-- Estilos -->
     <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
     <link rel="stylesheet" href="styles.css?v=3">
-    <script src="i18n.js?v=8"></script>
+    <script src="i18n.js?v=9"></script>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link rel="icon" type="image/png" href="favicon-64.png">
     <script type="application/ld+json">
@@ -116,7 +116,7 @@
             <span class="badge">Automatización & Bot Discord</span>
             <h1>Bot de Encuestas Programadas (Bot-Encuestas)</h1>
             <p class="hero-subtitle" style="font-size: 1.1rem; margin-bottom: 2rem;">
-                Sistema automatizado en Python para crear, enviar y recountar encuestas de disponibilidad semanal dentro de servidores de Discord, con aviso de pago mensual y recuperación automática tras una caída.
+                Sistema automatizado en Python para crear, enviar y recontar encuestas de disponibilidad semanal dentro de servidores de Discord, con aviso de pago mensual y recuperación automática tras una caída.
             </p>
 
             <div style="background: var(--bg-secondary); border: 1px solid var(--border); border-radius: 12px; padding: 2rem; margin-bottom: 2rem;">
@@ -146,7 +146,7 @@
                 <h3 style="color: #a5b4fc; margin-bottom: 1rem;"><i class="fas fa-lightbulb"></i> Retos y soluciones</h3>
                 <ul style="color: var(--text-muted); line-height: 1.8; padding-left: 1.2rem;">
                     <li><strong>Zona horaria:</strong> las publicaciones se programan en hora de Madrid y se recuperan si el proceso arranca tarde.</li>
-                    <li><strong>Sin avisos duplicados:</strong> el recordatorio mensual deduplica por año y mes, también después de un reinicio.</li>
+                    <li><strong>Sin avisos duplicados:</strong> el recordatorio mensual deduplica por año y mes mientras el bot está en marcha.</li>
                     <li><strong>Convivencia con el alojamiento:</strong> un servidor HTTP mínimo hace de healthcheck para la plataforma.</li>
                     <li><strong>Catch-up:</strong> si el bot estaba apagado a la hora exacta, al arrancar comprueba la fecha y lanza la tarea pendiente.</li>
                     <li><strong>Separación de responsabilidades:</strong> el aviso de periodo se delegó al bot de Telegram para no tener dos sistemas enviando lo mismo.</li>
