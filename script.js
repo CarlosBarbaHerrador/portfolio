@@ -9,6 +9,21 @@ document.addEventListener("DOMContentLoaded", () => {
     const sections = document.querySelectorAll("section");
     const navLinks = document.querySelectorAll(".nav-links a");
 
+    // Menú móvil
+    const toggle = document.querySelector(".nav-toggle");
+    if (toggle) {
+        const setMenu = (open) => toggle.setAttribute("aria-expanded", String(open));
+        const isOpen = () => toggle.getAttribute("aria-expanded") === "true";
+        toggle.addEventListener("click", () => setMenu(!isOpen()));
+        navLinks.forEach((link) => link.addEventListener("click", () => setMenu(false)));
+        document.addEventListener("click", (e) => {
+            if (isOpen() && !e.target.closest(".navbar")) setMenu(false);
+        });
+        document.addEventListener("keydown", (e) => {
+            if (e.key === "Escape" && isOpen()) { setMenu(false); toggle.focus(); }
+        });
+    }
+
     window.addEventListener("scroll", () => {
         let current = "";
         sections.forEach((section) => {
