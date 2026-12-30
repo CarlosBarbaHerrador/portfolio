@@ -514,6 +514,22 @@ footer {
         display: none; /* Simplificado para móviles o navegación compacta */
     }
 
+    /* Fichas de proyecto: un solo enlace (volver), que sí cabe */
+    .nav-links:not(:has(li + li)) {
+        display: flex;
+        margin-left: 0.75rem;
+    }
+
+    .nav-links:not(:has(li + li)) a {
+        display: inline-block;
+        padding: 0.6rem 0;
+        font-size: 0.9rem;
+    }
+
+    .navbar nav {
+        gap: 0.85rem;
+    }
+
     .nav-toggle {
         display: inline-flex;
         order: 3;

@@ -165,7 +165,7 @@
         if (lang === DEFAULT) return;
 
         var s = document.createElement('script');
-        s.src = 'lang/' + lang + '.js?v=6';
+        s.src = 'lang/' + lang + '.js?v=7';
         s.onload = function () {
             try { apply(window.I18N_DICT || {}); } catch (e) {}
             unsuspend();
